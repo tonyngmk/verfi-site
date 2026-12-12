@@ -8881,7 +8881,8 @@
               "gives": "",
               "conditions": [
                 "the charge is chromo dining",
-                "you spent at least S$500.00 this period"
+                "you spent at least S$500.00 this period",
+                "you chose '21_29' for holder age band"
               ]
             },
             {
@@ -8890,7 +8891,8 @@
               "gives": "",
               "conditions": [
                 "the charge is chromo travel",
-                "you spent at least S$500.00 this period"
+                "you spent at least S$500.00 this period",
+                "you chose '21_29' for holder age band"
               ]
             },
             {
@@ -8899,7 +8901,8 @@
               "gives": "",
               "conditions": [
                 "the charge is chromo shopping",
-                "you spent at least S$500.00 this period"
+                "you spent at least S$500.00 this period",
+                "you chose '21_29' for holder age band"
               ]
             },
             {
@@ -8908,7 +8911,8 @@
               "gives": "",
               "conditions": [
                 "the charge is chromo transport",
-                "you spent at least S$500.00 this period"
+                "you spent at least S$500.00 this period",
+                "you chose '21_29' for holder age band"
               ]
             },
             {
@@ -8917,7 +8921,8 @@
               "gives": "",
               "conditions": [
                 "the charge is chromo entertainment",
-                "you spent at least S$500.00 this period"
+                "you spent at least S$500.00 this period",
+                "you chose '21_29' for holder age band"
               ]
             },
             {
@@ -8926,7 +8931,16 @@
               "gives": "",
               "conditions": [
                 "the charge is chromo wellness",
-                "you spent at least S$500.00 this period"
+                "you spent at least S$500.00 this period",
+                "you chose '21_29' for holder age band"
+              ]
+            },
+            {
+              "what": "any charge",
+              "rate": "1.7%",
+              "gives": "",
+              "conditions": [
+                "you chose '30_plus' for holder age band"
               ]
             },
             {
@@ -9073,7 +9087,8 @@
             "detail": "",
             "conditions": [
               "the charge is chromo dining",
-              "you spent at least S$500.00 this period"
+              "you spent at least S$500.00 this period",
+              "you chose '21_29' for holder age band"
             ],
             "rule": "bonus_dining_4pct",
             "promotion": null,
@@ -9091,7 +9106,8 @@
             "detail": "",
             "conditions": [
               "the charge is chromo travel",
-              "you spent at least S$500.00 this period"
+              "you spent at least S$500.00 this period",
+              "you chose '21_29' for holder age band"
             ],
             "rule": "bonus_travel_4pct",
             "promotion": null,
@@ -9109,7 +9125,8 @@
             "detail": "",
             "conditions": [
               "the charge is chromo shopping",
-              "you spent at least S$500.00 this period"
+              "you spent at least S$500.00 this period",
+              "you chose '21_29' for holder age band"
             ],
             "rule": "bonus_shopping_4pct",
             "promotion": null,
@@ -9127,7 +9144,8 @@
             "detail": "",
             "conditions": [
               "the charge is chromo transport",
-              "you spent at least S$500.00 this period"
+              "you spent at least S$500.00 this period",
+              "you chose '21_29' for holder age band"
             ],
             "rule": "bonus_transport_4pct",
             "promotion": null,
@@ -9145,7 +9163,8 @@
             "detail": "",
             "conditions": [
               "the charge is chromo entertainment",
-              "you spent at least S$500.00 this period"
+              "you spent at least S$500.00 this period",
+              "you chose '21_29' for holder age band"
             ],
             "rule": "bonus_entertainment_4pct",
             "promotion": null,
@@ -9163,7 +9182,8 @@
             "detail": "",
             "conditions": [
               "the charge is chromo wellness",
-              "you spent at least S$500.00 this period"
+              "you spent at least S$500.00 this period",
+              "you chose '21_29' for holder age band"
             ],
             "rule": "bonus_wellness_4pct",
             "promotion": null,
@@ -9171,6 +9191,23 @@
             "support": {
               "kind": "quoted",
               "text": "16. To qualify for the additional 4% cashback (\u201cBonus cashback\u201d) on the top two (2) Spend Categories, Cardmembers must charge at least S$500 worth of retail transaction(s) that count towards the Minimum Spend Requirement to the Card in the same calendar month.",
+              "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-chromo-tnc.pdf"
+            }
+          },
+          {
+            "what": "any charge",
+            "rate": 0.017,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "you chose '30_plus' for holder age band"
+            ],
+            "rule": "base_cashback_1_7pct",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "a. Cardmembers enrolled in the cashback Rewards Preference will earn 1.7% cashback, with no cap, on the Eligible Spend charged to the Card, and;",
               "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-chromo-tnc.pdf"
             }
           },
@@ -12390,6 +12427,11 @@
           "file": "doc3.txt",
           "source_url": "https://www.dbs.com.sg/iwov-resources/pdf/cards/dbs-agreement-2019.pdf",
           "chars": 65860
+        },
+        {
+          "file": "doc4.txt",
+          "source_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf",
+          "chars": 14825
         }
       ],
       "calculation": [
@@ -13279,179 +13321,6 @@
       "art": null
     },
     {
-      "id": "dcs_cashback_500",
-      "name": "DCS CASHBACK $500 Limit Credit Card",
-      "bank": "DCS",
-      "type": "credit_card",
-      "provenance": "draft",
-      "machine_drafted": true,
-      "completeness": "partial",
-      "documents": [
-        {
-          "file": "doc1.txt",
-          "source_url": "https://cards.dcscc.com/cashback",
-          "chars": 7121
-        },
-        {
-          "file": "doc2.txt",
-          "source_url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf",
-          "chars": 5688
-        },
-        {
-          "file": "doc3.txt",
-          "source_url": "https://dcscc.com/legal/ace-card-tnc",
-          "chars": 2187
-        }
-      ],
-      "calculation": [
-        {
-          "n": 1,
-          "kind": "gate",
-          "do": "Check the minimum: min monthly spend",
-          "formula": "S$500.00 of spending in each calendar month",
-          "note": "if this is not reached, the rates below do not apply",
-          "lines": [],
-          "support": {
-            "kind": "quoted",
-            "text": "To qualify for the cash rebate, the CM, including supplementary CM(s) must charge at least S$500 \nin a calendar month (excluding any unposted transactions in the month).",
-            "detail": "doc2.txt",
-            "who": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
-          }
-        },
-        {
-          "n": 2,
-          "kind": "multiply",
-          "do": "Multiply what you spent by its rate",
-          "formula": "",
-          "note": "",
-          "lines": [
-            {
-              "what": "the first S$1,000.00",
-              "rate": "5%",
-              "gives": "S$50.00"
-            },
-            {
-              "what": "everything after that",
-              "rate": "0%",
-              "gives": "no limit"
-            }
-          ],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        },
-        {
-          "n": 3,
-          "kind": "cost",
-          "do": "Subtract what the card costs you",
-          "formula": "annual fee spread over the months held, plus any foreign currency fee",
-          "note": "annual fees are not charged unless you tick the box",
-          "lines": [],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        }
-      ],
-      "rate_map": {
-        "bands": [
-          {
-            "from": 0.0,
-            "to": 1000.0,
-            "rate": 0.05,
-            "label": "until the S$50.00 of cashback is used up",
-            "rule": "cash_rebate_5pct",
-            "period": "statement_month"
-          },
-          {
-            "from": 1000.0,
-            "to": null,
-            "rate": 0.0,
-            "label": "everything after that",
-            "rule": null,
-            "period": "statement_month"
-          }
-        ],
-        "rates": [
-          {
-            "what": "any charge",
-            "rate": 0.05,
-            "kind": "banded",
-            "detail": "5% on until the S$50.00 of cashback is used up, then 0% with no limit",
-            "conditions": [],
-            "rule": "cash_rebate_5pct",
-            "stacks_with": null,
-            "then_rate": 0.0,
-            "promotion": null,
-            "support": {
-              "kind": "quoted",
-              "text": "awards the cardmember \n(the \u201cCM\u201d) a cash rebate of 5% when CM, including supplementary CM(s), use the Card in \naccordance with the terms set out below.",
-              "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
-            },
-            "support_all": [
-              {
-                "kind": "quoted",
-                "text": "awards the cardmember \n(the \u201cCM\u201d) a cash rebate of 5% when CM, including supplementary CM(s), use the Card in \naccordance with the terms set out below.",
-                "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
-              },
-              {
-                "kind": "quoted",
-                "text": "awards the cardmember \n(the \u201cCM\u201d) a cash rebate of 5% when CM, including supplementary CM(s), use the Card in \naccordance with the terms set out below.",
-                "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf",
-                "part": "base"
-              }
-            ]
-          }
-        ],
-        "excluded": [
-          {
-            "what": "Online spending",
-            "emoji": "\ud83d\udecd\ufe0f",
-            "detail": "Direct Marketing - Insurance Services (5960)"
-          },
-          {
-            "what": "Other",
-            "emoji": "\ud83e\uddfe",
-            "detail": "Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
-          },
-          {
-            "what": "Cash, wallets and money movement",
-            "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
-          },
-          {
-            "what": "Charges described as",
-            "emoji": "",
-            "detail": "AXS \u00b7 ROAD TAX \u00b7 LTA \u00b7 SINGAPORE POST \u00b7 READYCA$H \u00b7 DCA$H \u00b7 EFC \u00b7 ESSO FLEET"
-          },
-          {
-            "what": "Kinds of transaction",
-            "emoji": "",
-            "detail": "annual fee \u00b7 fee \u00b7 late payment charge \u00b7 interest \u00b7 instalment \u00b7 balance transfer \u00b7 cash advance \u00b7 quasi cash \u00b7 reversal"
-          }
-        ],
-        "excluded_support": {
-          "kind": "quoted",
-          "text": "the following charges and/or fees and/or entries as reflected in the monthly SoA for the promotion \nperiod shall not be qualified as eligible spendings of the CM:",
-          "detail": "doc2.txt",
-          "who": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
-        },
-        "highest_rate": 0.05,
-        "unit": "cashback_fraction"
-      },
-      "art": {
-        "file": "4c4afa2a928c1022ad0786bfdd8db3f368812bd39233cdc40a6b207d7c947ea5.png",
-        "source_url": "https://cards.dcscc.com/cashback",
-        "width": 600,
-        "height": 379
-      }
-    },
-    {
       "id": "dcs_ultimate_platinum_mastercard",
       "name": "DCS Ultimate Platinum Mastercard",
       "bank": "DCS",
@@ -14006,214 +13875,6 @@
         "width": 1790,
         "height": 1145
       }
-    },
-    {
-      "id": "dcs_diners_club_international_ace",
-      "name": "DCS Diners Club International ACE Credit Card",
-      "bank": "DCS Card Centre Pte Ltd",
-      "type": "credit_card",
-      "provenance": "draft",
-      "machine_drafted": true,
-      "completeness": "partial",
-      "documents": [
-        {
-          "file": "doc1.txt",
-          "source_url": "https://dcscc.com/en/clubrewards/tnc_cr.asp",
-          "chars": 13816
-        },
-        {
-          "file": "doc2.txt",
-          "source_url": "https://dcscc.com/legal/ace-card-tnc",
-          "chars": 2187
-        }
-      ],
-      "calculation": [
-        {
-          "n": 1,
-          "kind": "multiply",
-          "do": "Multiply what you spent by its rate",
-          "formula": "",
-          "note": "",
-          "lines": [
-            {
-              "what": "everything else",
-              "rate": "1 points per S$1",
-              "gives": "",
-              "conditions": []
-            }
-          ],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        },
-        {
-          "n": 2,
-          "kind": "cost",
-          "do": "Subtract what the card costs you",
-          "formula": "annual fee spread over the months held, plus any foreign currency fee",
-          "note": "annual fees are not charged unless you tick the box",
-          "lines": [],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        }
-      ],
-      "rate_map": {
-        "bands": [],
-        "rates": [
-          {
-            "what": "everything else",
-            "rate": 1.0,
-            "kind": "base",
-            "detail": "",
-            "conditions": [],
-            "rule": null,
-            "stacks_with": null,
-            "promotion": null,
-            "support": {
-              "kind": "quoted",
-              "text": "6. Under the CRP, only every S$1.00 spending as defined in Rule (4) & (5) herein in any statement month during the promotion period by the CM and processed by DCS will be awarded one Club Reward point (\"Point\"). Any fraction of spending below or less than S$1.00 will be discarded for the purpose of the CRP and shall not be carried forward to the next spending of the CM to form S$1.00 spending to be entitled to 1 point.",
-              "url": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
-            }
-          }
-        ],
-        "excluded": [
-          {
-            "what": "Cash, wallets and money movement",
-            "emoji": "\ud83d\udeab",
-            "detail": "Betting/Casino Gambling (7995)"
-          },
-          {
-            "what": "Charges described as",
-            "emoji": "",
-            "detail": "AXS \u00b7 ROAD TAX \u00b7 LTA \u00b7 SINGAPORE POST \u00b7 READYCA$H \u00b7 DCA$H \u00b7 ESSO FLEET \u00b7 EFC \u00b7 TRAVEL MANAGEMENT PLAN \u00b7 TMP"
-          },
-          {
-            "what": "Kinds of transaction",
-            "emoji": "",
-            "detail": "fee \u00b7 annual fee \u00b7 late payment charge \u00b7 reversal \u00b7 instalment \u00b7 balance transfer \u00b7 quasi cash"
-          }
-        ],
-        "excluded_support": {
-          "kind": "quoted",
-          "text": "4. For the purpose of computing the Club Rewards point eligibility of the CM based on such CM\u0092s spendings, the following charges and/or fees and/or entries as reflected in the monthly SOA for the promotion period shall not be classified as spendings of the CM: i) Charges incurred under the Travel Management Plan (\"TMP\"). ii) Entrance and/or subscription and/or renewal fees. iii) Service charges and/or late payment charges. iv) All disputed charges unresolved as at DCS\u0092s processing date of the monthly SOA during the promotion period. v) All debit and credit journal entries. vi) Casino/access charges and/or cheque encashing charges. vii) Stolen/lost/fraud Card charges. viii) AXS bill payments. ix) Road Tax payment. x) All transactions at LTA. xi) All transactions at Singapore Post. xii) 0% Interest-free Installment Payment Plan. xiii) ReadyCA$H. xiv) DCA$H xv) Balance Transfer xvi) Cobrand Card transactions at the respective cobrand/affiliated outlets. xvii) Cash advance withdrawals at Mustafa with the DCS Mustafa Card. xviii) SME Corporate Card Accounts. xix) Transactions made with Esso Fleet Card (EFC).",
-          "detail": "doc1.txt",
-          "who": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
-        },
-        "highest_rate": 1.0,
-        "unit": "points_per_dollar"
-      },
-      "art": null
-    },
-    {
-      "id": "dcs_diners_club_international_charge",
-      "name": "DCS Diners Club International Charge Card",
-      "bank": "DCS Card Centre Pte Ltd",
-      "type": "credit_card",
-      "provenance": "draft",
-      "machine_drafted": true,
-      "completeness": "partial",
-      "documents": [
-        {
-          "file": "doc1.txt",
-          "source_url": "https://static.dcscc.com/pdf/dcscc/legal/DCS%20Diners%20Club%20Charge%20Card%20Terms%20%20Conditions%20(1%20April%202025).pdf",
-          "chars": 52324
-        },
-        {
-          "file": "doc2.txt",
-          "source_url": "https://dcscc.com/en/clubrewards/tnc_cr.asp",
-          "chars": 13816
-        }
-      ],
-      "calculation": [
-        {
-          "n": 1,
-          "kind": "multiply",
-          "do": "Multiply what you spent by its rate",
-          "formula": "",
-          "note": "",
-          "lines": [
-            {
-              "what": "everything else",
-              "rate": "1 points per S$1",
-              "gives": "",
-              "conditions": []
-            }
-          ],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        },
-        {
-          "n": 2,
-          "kind": "cost",
-          "do": "Subtract what the card costs you",
-          "formula": "annual fee spread over the months held, plus any foreign currency fee",
-          "note": "annual fees are not charged unless you tick the box",
-          "lines": [],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        }
-      ],
-      "rate_map": {
-        "bands": [],
-        "rates": [
-          {
-            "what": "everything else",
-            "rate": 1.0,
-            "kind": "base",
-            "detail": "",
-            "conditions": [],
-            "rule": null,
-            "stacks_with": null,
-            "promotion": null,
-            "support": {
-              "kind": "quoted",
-              "text": "6. Under the CRP, only every S$1.00 spending as defined in Rule (4) & (5) herein in any statement month during the promotion period by the CM and processed by DCS will be awarded one Club Reward point (\"Point\"). Any fraction of spending below or less than S$1.00 will be discarded for the purpose of the CRP and shall not be carried forward to the next spending of the CM to form S$1.00 spending to be entitled to 1 point.",
-              "url": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
-            }
-          }
-        ],
-        "excluded": [
-          {
-            "what": "Cash, wallets and money movement",
-            "emoji": "\ud83d\udeab",
-            "detail": "Betting/Casino Gambling (7995)"
-          },
-          {
-            "what": "Charges described as",
-            "emoji": "",
-            "detail": "AXS \u00b7 LTA \u00b7 ROAD TAX \u00b7 SINGAPORE POST \u00b7 READYCA$H \u00b7 DCA$H \u00b7 ESSO FLEET \u00b7 EFC \u00b7 TRAVEL MANAGEMENT PLAN \u00b7 TMP"
-          },
-          {
-            "what": "Kinds of transaction",
-            "emoji": "",
-            "detail": "annual fee \u00b7 fee \u00b7 late payment charge \u00b7 reversal \u00b7 quasi cash \u00b7 cash advance \u00b7 instalment \u00b7 balance transfer"
-          }
-        ],
-        "excluded_support": {
-          "kind": "quoted",
-          "text": "4. For the purpose of computing the Club Rewards point eligibility of the CM based on such CM\u0092s spendings, the following charges and/or fees and/or entries as reflected in the monthly SOA for the promotion period shall not be classified as spendings of the CM: i) Charges incurred under the Travel Management Plan (\"TMP\"). ii) Entrance and/or subscription and/or renewal fees. iii) Service charges and/or late payment charges. iv) All disputed charges unresolved as at DCS\u0092s processing date of the monthly SOA during the promotion period. v) All debit and credit journal entries. vi) Casino/access charges and/or cheque encashing charges. vii) Stolen/lost/fraud Card charges. viii) AXS bill payments. ix) Road Tax payment. x) All transactions at LTA. xi) All transactions at Singapore Post. xii) 0% Interest-free Installment Payment Plan. xiii) ReadyCA$H. xiv) DCA$H xv) Balance Transfer xvi) Cobrand Card transactions at the respective cobrand/affiliated outlets. xvii) Cash advance withdrawals at Mustafa with the DCS Mustafa Card. xviii) SME Corporate Card Accounts. xix) Transactions made with Esso Fleet Card (EFC).",
-          "detail": "doc2.txt",
-          "who": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
-        },
-        "highest_rate": 1.0,
-        "unit": "points_per_dollar"
-      },
-      "art": null
     },
     {
       "id": "dcs_diners_club_international_credit",
@@ -37346,150 +37007,6 @@
         "width": 720,
         "height": 480
       }
-    },
-    {
-      "id": "uob_professionals_platinum",
-      "name": "UOB Professionals Platinum Card",
-      "bank": "United Overseas Bank",
-      "type": "credit_card",
-      "provenance": "draft",
-      "machine_drafted": true,
-      "completeness": "partial",
-      "documents": [
-        {
-          "file": "doc1.txt",
-          "source_url": "https://www.uob.com.sg/personal/cards/rewards/professionals-platinum-card.page",
-          "chars": 21936
-        },
-        {
-          "file": "doc2.txt",
-          "source_url": "https://pib.uob.com.sg/assets/pdfs/cma.pdf",
-          "chars": 52632
-        },
-        {
-          "file": "doc3.txt",
-          "source_url": "https://www.uob.com.sg/personal/cards/credit-cards/terms-and-conditions.page",
-          "chars": 76671
-        },
-        {
-          "file": "doc4.txt",
-          "source_url": "https://www.uob.com.sg/assets/pdfs/personal/cards/rewardsplus_tnc.pdf",
-          "chars": 29828
-        },
-        {
-          "file": "doc5.txt",
-          "source_url": "https://www.uob.com.sg/assets/web-resources/personal/pdf/cards/news-and-announcements/customer-notice-faq.pdf",
-          "chars": 10742
-        },
-        {
-          "file": "doc6.txt",
-          "source_url": "https://www.uob.com.sg/personal/cards/rewards/professionals-platinum-card.page",
-          "chars": 18420
-        }
-      ],
-      "calculation": [
-        {
-          "n": 1,
-          "kind": "multiply",
-          "do": "Multiply what you spent by its rate",
-          "formula": "",
-          "note": "",
-          "lines": [
-            {
-              "what": "everything else",
-              "rate": "0.4 miles per S$1",
-              "gives": "",
-              "conditions": []
-            }
-          ],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        },
-        {
-          "n": 2,
-          "kind": "cost",
-          "do": "Subtract what the card costs you",
-          "formula": "annual fee spread over the months held, plus any foreign currency fee",
-          "note": "annual fees are not charged unless you tick the box",
-          "lines": [],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        }
-      ],
-      "rate_map": {
-        "bands": [],
-        "rates": [
-          {
-            "what": "everything else",
-            "rate": 0.4,
-            "kind": "base",
-            "detail": "",
-            "conditions": [],
-            "rule": null,
-            "stacks_with": null,
-            "promotion": null,
-            "support": {
-              "kind": "quoted",
-              "text": "Cardmembers will earn UNI$1 for every S$5 charged to their Credit Card account for Card \ntransactions effected using the Credit Card with the exception of the following:",
-              "url": "https://www.uob.com.sg/assets/pdfs/personal/cards/rewardsplus_tnc.pdf"
-            }
-          }
-        ],
-        "excluded": [
-          {
-            "what": "Online spending",
-            "emoji": "\ud83d\udecd\ufe0f",
-            "detail": "Direct Marketing - Insurance Services (5960) \u00b7 Direct Marketing - Combination Catalog and Retail Merchant (5965)"
-          },
-          {
-            "what": "Public transport and travel on the ground",
-            "emoji": "\ud83d\ude8c",
-            "detail": "Parking Lots, Garages (7523)"
-          },
-          {
-            "what": "Shops",
-            "emoji": "\ud83c\udfec",
-            "detail": "Cigar Stores and Stands (5993)"
-          },
-          {
-            "what": "Other",
-            "emoji": "\ud83e\uddfe",
-            "detail": "Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Membership Organizations (8699) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
-          },
-          {
-            "what": "Cash, wallets and money movement",
-            "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
-          },
-          {
-            "what": "Charges described as",
-            "emoji": "",
-            "detail": "AMAZE* \u00b7 TRANSIT* \u00b7 EZ Link Transport \u00b7 EZ Link Pte Ltd (FEVO) \u00b7 EZ Link (Imagine Card) \u00b7 EZLink \u00b7 EZ-Link \u00b7 EZ-Reload (ATU) \u00b7 FlashPay ATU \u00b7 MB * Moneybookers.com \u00b7 Oandaasiapa \u00b7 Oanda Asia Pac \u00b7 Paypal * Bizconsulta \u00b7 Paypal * Oandaasiapa \u00b7 Paypal * Capitalroya \u00b7 Saxo Cap Mkts Pts Ltd \u00b7 SKR * Skrill.com \u00b7 www.igmarkets.com.sg \u00b7 IPAYMY* \u00b7 RWS-LEVY* \u00b7 SMOOVE PAY* \u00b7 SINGPOST-SAM* \u00b7 RazerPay* \u00b7 NORWDS* \u00b7 norewards \u00b7 AXS \u00b7 SHELL \u00b7 SPC \u00b7 UOB Payment Facility \u00b7 SmartPay \u00b7 LuxePay"
-          },
-          {
-            "what": "Kinds of transaction",
-            "emoji": "",
-            "detail": "fee \u00b7 annual fee \u00b7 late payment charge \u00b7 interest \u00b7 cash advance \u00b7 instalment \u00b7 reversal"
-          }
-        ],
-        "excluded_support": {
-          "kind": "quoted",
-          "text": "20.2 any payments made with any one of the following Merchant Category Codes (\u201cMCC\u201d): \n \nMerchant \nDescription \nCode (MCC) \nDescription \n4829 Wire Transfer/Remittance \n4900 Utilities (For UOB Reserve Card only) \n5199  Nondurable Goods \n5960 Direct Marketing - Insurance Services \n5965 Direct Marketing \u2013 Combination Catalog and Retail Merchants (wef 1 Oct \n2024) \n5993 Cigar Store and Stands (wef 1 Oct 2024) \n6012  Member Financial Institution\u2013Merchandise and Services  \n6050 Quasi Cash\u2013Financial Institutions, Merchandise and Services \n6051 Quasi Cash\u2013Merchant (Non-Financial Institutions \u2013 Foreign Currency, Non-\nFiat Currency, Cryptocurrency) \n6211 Securities\u2013Brokers and Dealers  \n6300  Insurance Sales/Underwrite \n6513 Real Estate Agents & Managers \u2013 Rentals \n6529 Quasi Cash-Remote Stored Value Load-Financial Institute Rentals \n6530 Quasi Cash-Remote Stored Value Load-Merchant Rentals \n6534 Quasi Cash-Remote Money Transfers \n6540 Stored Value Card Purchase/Load  \n7349 Clean/Maint/Janitorial Serv aka Property Management \n7511 Quasi Cash \u2013 Truck Stop Trxns \n7523 Automobile Parking Lots and Garages (wef 1 Feb 2021) \n7995 Gambling - Betting, including Lottery Tickets, Casino Gaming Chips, Off-\nTrack Betting, and Wagers at Race Tracks  \n8062 Hospitals (For UOB Reserve Card and UOB Visa Infinite Metal Card only) \n(wef 1 Oct 2024) \n8211  Schools, Elementary and Secondary  \n8220 Colleges, Universities, Professional Schools and Junior Colleges \n8241 Schools, Correspondence \n8244 Schools, Business and Secretarial \n8249 Schools, Trade and Vocational \n8299 Schools and Educational Services\u2013Not Elsewhere Classified \n8398 Organizations, Charitable and Social Service \n8661 Organizations, Religious \n8651 Organisations, Political  \n8699 Membership Organizations (Not Elsewhere Classified) (wef 1 Oct 2024)  \n8999 Professional Services (Not Elsewhere Classified) (wef 1 Oct 2024) \n9211 Court Costs including Alimony and Child Support \n9222 Fines \n9223 Bail and Bond Payments \n9311 Tax Payment \n9402 Postal Services\u2014Government Only \n9405 Intra-Government Purchases\u2014Government Only \n9399 Government Services\u2014not elsewhere classified",
-          "detail": "doc4.txt",
-          "who": "https://www.uob.com.sg/assets/pdfs/personal/cards/rewardsplus_tnc.pdf"
-        },
-        "highest_rate": 0.4,
-        "unit": "miles_per_dollar"
-      },
-      "art": null
     }
   ]
 }
