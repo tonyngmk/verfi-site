@@ -796,6 +796,16 @@
           "file": "doc5.txt",
           "source_url": "https://www.americanexpress.com/sg/credit-cards/platinum-reserve-credit-card/",
           "chars": 14284
+        },
+        {
+          "file": "doc6.txt",
+          "source_url": "https://www.americanexpress.com/en-sg/rewards/membership-rewards/terms",
+          "chars": 87746
+        },
+        {
+          "file": "doc7.txt",
+          "source_url": "https://www.americanexpress.com/en-sg/rewards/membership-rewards/travel/airlines",
+          "chars": 18038
         }
       ],
       "calculation": [
@@ -2661,6 +2671,11 @@
           "file": "doc3.txt",
           "source_url": "https://go.amex/sgexclusions",
           "chars": 8522
+        },
+        {
+          "file": "doc4.txt",
+          "source_url": "https://www.americanexpress.com/en-sg/rewards/membership-rewards/travel/airlines",
+          "chars": 18038
         }
       ],
       "calculation": [
@@ -8099,6 +8114,11 @@
           "file": "doc5.txt",
           "source_url": "https://www.citibank.com.sg/credit-cards/rewards/citi-rewards-card/pdf/card-members-agreement.pdf",
           "chars": 109557
+        },
+        {
+          "file": "doc6.txt",
+          "source_url": "https://www.citibank.com.sg/credit-cards/privileges-programs/credit-card-rewards-redemption/points-transfer.html",
+          "chars": 5264
         }
       ],
       "calculation": [
@@ -28168,6 +28188,11 @@
           "file": "doc4.txt",
           "source_url": "https://av.sc.com/sg/content/docs/sc_sg_Important_Information_DocumentEC3.pdf",
           "chars": 18332
+        },
+        {
+          "file": "doc5.txt",
+          "source_url": "https://av.sc.com/sg/content/docs/scb-cc-tc.pdf",
+          "chars": 312262
         }
       ],
       "calculation": [
@@ -28388,6 +28413,11 @@
           "file": "doc4.txt",
           "source_url": "https://av.sc.com/sg/content/docs/sc_sg_Important_Information_DocumentEC3.pdf",
           "chars": 18332
+        },
+        {
+          "file": "doc5.txt",
+          "source_url": "https://av.sc.com/sg/content/docs/scb-cc-tc.pdf",
+          "chars": 312262
         }
       ],
       "calculation": [
