@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DB8d13SmBICc+2AXZGHXC3X4aHfZXcRKkbqT8b43fVk=' 'sha256-Um6jNotLfQ6UqfuEW/FgK9rp2+MJzfC5Ji3ptAW9i8M=' 'sha256-Rn2xqNrBOQVb70EjZA+C+wQFJIJYNfq/6G2i9NBJdng=' 'sha256-bbQnQBs7R7n669pLFHWN2JuxSfGrQrntVSp3AEbKCHA=' 'sha256-L+VgeZHUmpJNfkJ0UYj1fujVIkVRV2RB9BNLFGaKNvE=' 'sha256-80Qw9IC1ClOyCeVwS31WHZKTdlof5TMwvve5EH9y8BY=' 'sha256-T11h+3IaZHCLE4shnHu+/U1FdwvK6Cm0DEEJt3C/1Sk=' 'sha256-aFbeqSAcm9V2GAgSgWYFGwWo9WtMov6sKk/dPrKsQYE=' 'sha256-imK4ojJq+41UJXThYVdCDubXfC5LsSSBkos0FMQ/D7s='; style-src 'unsafe-inline' 'self'; font-src 'self'; connect-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DB8d13SmBICc+2AXZGHXC3X4aHfZXcRKkbqT8b43fVk=' 'sha256-Um6jNotLfQ6UqfuEW/FgK9rp2+MJzfC5Ji3ptAW9i8M=' 'sha256-Rn2xqNrBOQVb70EjZA+C+wQFJIJYNfq/6G2i9NBJdng=' 'sha256-bbQnQBs7R7n669pLFHWN2JuxSfGrQrntVSp3AEbKCHA=' 'sha256-L+VgeZHUmpJNfkJ0UYj1fujVIkVRV2RB9BNLFGaKNvE=' 'sha256-80Qw9IC1ClOyCeVwS31WHZKTdlof5TMwvve5EH9y8BY=' 'sha256-T11h+3IaZHCLE4shnHu+/U1FdwvK6Cm0DEEJt3C/1Sk=' 'sha256-aFbeqSAcm9V2GAgSgWYFGwWo9WtMov6sKk/dPrKsQYE=' 'sha256-NEi1OY7Araqmy3+UGwj36RPt32qwh3OiZtjvkhS+8BY='; style-src 'unsafe-inline' 'self'; font-src 'self'; connect-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
 <meta charset="utf-8">
 <meta name="robots" content="noai, noimageai">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24273,7 +24273,7 @@ var STATIC_BRIEFS = "briefs.json";
       b.querySelector(".popular__name").textContent = name;
       b.setAttribute("aria-label", "Check " + name);
       b.addEventListener("click", function () { ask(name, true); });
-      shopAnswer(name).then(function (d) { fillTile(b, d); }, function () { fillTile(b, null); });
+      shopAnswer(name, true).then(function (d) { fillTile(b, d); }, function () { fillTile(b, null); });
       return b;
     }));
     $("popular").hidden = names.length === 0;
@@ -24295,9 +24295,21 @@ var STATIC_BRIEFS = "briefs.json";
     if (wait) wait.replaceWith(best); else b.appendChild(best);
   }
   // One answer per shop, shared by the shelf and the field.
-  function shopAnswer(name) {
+  //
+  // THE SHELF ASKS ONE SHOP AT A TIME, AND THE READER'S OWN SHOP GOES FIRST (2026-11-13). Locally each answer is a
+  // CPU-bound engine pricing on one Python server, so eight shelf requests sent together are worked in turns and every
+  // one of them, the shop the reader then picks included, lands only when nearly all eight are done. Since Check a shop
+  // orders by the typical month (owner 2026-11-10) the top rows' two rates are dearer cards to price, and the eight
+  // shelf shops took 38 s of server time against 22 s before (measured 2026-11-13, one process, warm typical table),
+  // so a reader's pick waited the whole 38 s behind tiles they had not asked for. `background` (the shelf) queues its
+  // request behind the previous shelf request; a foreground ask (the field, a tile press, ?shop=) starts at once, and
+  // starts a queued shelf request for the same shop at once too. Nothing a row shows changes; the static site asks
+  // no server and is unaffected.
+  var SHELF_QUEUE = Promise.resolve();
+  function shopAnswer(name, background) {
     var key = shopKey(name) + "|" + (STATIC_MERCHANTS ? 100 : SHOP_AMOUNT) + "|" + (STATIC_MERCHANTS ? "" : (SHOP_CHANNEL || "")) + "|m" + MILES + "|p" + PROFILE;
-    if (SHOP.answers[key]) return SHOP.answers[key];
+    var had = SHOP.answers[key];
+    if (had) { if (!background && had.start) had.start(); return had; }
     var p;
     if (STATIC_MERCHANTS) {
       p = Promise.all([shopLoad(), (PICKS_READY || Promise.resolve()).catch(function () {})]).then(function () {
@@ -24306,7 +24318,27 @@ var STATIC_BRIEFS = "briefs.json";
         return at == null ? { status: "unknown" } : shopStatic(SHOP.index.merchants[at]);
       });
     } else {
-      p = Promise.reject(new Error("no server"));
+      var url = "/server/which_card?merchant=" + encodeURIComponent(name) + "&amount=" + SHOP_AMOUNT + (SHOP_CHANNEL ? "&channel=" + encodeURIComponent(SHOP_CHANNEL) : "") + "&miles_valuation=" + MILES + "&profile=" + encodeURIComponent(PROFILE);
+      var go, started = false;
+      p = new Promise(function (resolve) { go = resolve; }).then(function () { return getJSON(url); }).then(function (d) {
+        // Owner 2026-11-10: a row prints and is ordered by the TYPICAL month. The server sends it beside the
+        // one-charge amount; the row code reads `amount_earned`, so it is swapped in here, once, for every row.
+        // `top` and `cards` arrive as separate copies of the same rows, so both are swapped.
+        [d.cards || [], d.top || []].forEach(function (rows) {
+          rows.forEach(function (c) {
+            if (c.typical_earned == null) return;
+            c.one_charge_earned = c.amount_earned; c.amount_earned = c.typical_earned;
+            c.typical = true; c.promotion = c.typical_promotion || "";
+          });
+        });
+        return d;
+      });
+      p.start = function () { if (!started) { started = true; go(); } };
+      if (background) {
+        SHELF_QUEUE = SHELF_QUEUE.then(function () { p.start(); return p.catch(function () {}); });
+      } else {
+        p.start();
+      }
     }
     SHOP.answers[key] = p;
     p.catch(function () { delete SHOP.answers[key]; });
@@ -24423,7 +24455,10 @@ var STATIC_BRIEFS = "briefs.json";
     a.querySelector(".finder__face").innerHTML = finFace(c);
     a.querySelector(".finder__name").textContent = item.name || c.name;
     a.querySelector(".finder__bank").textContent = item.bank || c.bank || "";
-    a.querySelector(".finder__num small").textContent = (item.rate > 0 ? pctText(item.rate) + " · " : "") + "on S$" + SHOP_AMOUNT;
+    // The published site orders and prices a row on the TYPICAL month (owner 2026-11-10), and says so; a rate that is
+    // a live promotion's carries its end date (O23).
+    a.querySelector(".finder__num small").textContent = (item.rate > 0 ? pctText(item.rate) + " · " : "") + "on S$" + SHOP_AMOUNT +
+      (item.typical ? ", typical month" : "") + (item.promotion ? " · " + item.promotion : "");
     if (quote) {
       // A <details> inside a link: the summary toggles it and must not follow the link or open the sheet.
       var det = a.querySelector(".shop__src");
@@ -24827,6 +24862,7 @@ var STATIC_BRIEFS = "briefs.json";
       var rid = ((e.rules || {})[id]) || (capped ? "cap" : "");
       var quote = (e.quotes || {})[id] || "";
       return { card_id: id, name: c.name, bank: c.bank, amount_earned: amount || 0,
+        typical: e.basis === "typical", promotion: (e.promos || {})[id] || "",
         earns_nothing: !capped && !amount, rules: rid ? [rid] : [],
         evidence: quote ? [{ evidence: [{ kind: "quoted", text: quote }] }] : [] };
     }
