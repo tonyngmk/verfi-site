@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DB8d13SmBICc+2AXZGHXC3X4aHfZXcRKkbqT8b43fVk=' 'sha256-Um6jNotLfQ6UqfuEW/FgK9rp2+MJzfC5Ji3ptAW9i8M=' 'sha256-Rn2xqNrBOQVb70EjZA+C+wQFJIJYNfq/6G2i9NBJdng=' 'sha256-bbQnQBs7R7n669pLFHWN2JuxSfGrQrntVSp3AEbKCHA=' 'sha256-L+VgeZHUmpJNfkJ0UYj1fujVIkVRV2RB9BNLFGaKNvE=' 'sha256-JXsLXxXnDX5BJX4TyEaZGCQEfH4pqCv1AHS3lOeZDLU=' 'sha256-U6LlE6zxqMiMywyBiwfHsJCG7DFVvrXWHnK0hDTKazY='; style-src 'unsafe-inline' 'self'; font-src 'self'; connect-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DB8d13SmBICc+2AXZGHXC3X4aHfZXcRKkbqT8b43fVk=' 'sha256-Um6jNotLfQ6UqfuEW/FgK9rp2+MJzfC5Ji3ptAW9i8M=' 'sha256-Rn2xqNrBOQVb70EjZA+C+wQFJIJYNfq/6G2i9NBJdng=' 'sha256-bbQnQBs7R7n669pLFHWN2JuxSfGrQrntVSp3AEbKCHA=' 'sha256-L+VgeZHUmpJNfkJ0UYj1fujVIkVRV2RB9BNLFGaKNvE=' 'sha256-JXsLXxXnDX5BJX4TyEaZGCQEfH4pqCv1AHS3lOeZDLU=' 'sha256-SeOA8ycL8l79Ou9xo7e/f1Dr4UpnynsIrczQjPb/h18='; style-src 'unsafe-inline' 'self'; font-src 'self'; connect-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
 <meta charset="utf-8">
 <meta name="robots" content="noai, noimageai">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -738,7 +738,7 @@ html:active-view-transition-type(back)::view-transition-new(root) { animation-na
               <div class="prod__body"><div><p>Then what decides it: a minimum spend, a monthly cap, shops that don&rsquo;t count, a bonus that resets each quarter. Each one is true. Tangled together, they make the headline hard to reach and easy to sell.</p></div></div></div></li>
             <li class="prod" data-tint="#F2D145"><span class="prod__n">03</span><div>
               <div class="prod__head">What reaches you <span class="tag tag--live">Measured</span></div>
-              <div class="prod__body"><div><p>Run a real month through the knot. The six cashback cards with the biggest headlines, <b>10% to 20%</b>, pay a median <b>1%</b> on a typical S$3,000 month.</p></div></div></div></li>
+              <div class="prod__body"><div><p>Run a real month through the knot. The six cashback cards with the biggest headlines, <b>10% to 20%</b>, pay a median <b>0.5%</b> on a typical S$3,000 month.</p></div></div></div></li>
           </ol>
           <p class="spin-note">Each card&rsquo;s best named rate, against what it pays on VerFi&rsquo;s typical month, from its own terms. Measured 21 Oct 2026.</p>
         </div>
@@ -1107,7 +1107,7 @@ function(t,e){"object"==typeof exports&&"undefined"!=typeof module?e(exports):"f
   function truthSamples() {
     // WHAT REACHES YOU: the number a real month earns, on a straight line, and
     // under it the rest of the glyphs, fallen flat: everything that was in the way.
-    return textSamples([["1", false, 1], ["%", true, 1]], .5, function () {
+    return textSamples([["0.5", false, 1], ["%", true, 1]], .5, function () {
       return [(rnd() - .5) * 7.2, -1.42 - rnd() * .05, (rnd() - .5) * 3.8 - .4, -1];
     });
   }

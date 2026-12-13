@@ -3111,6 +3111,154 @@
       }
     },
     {
+      "id": "boc_chill_debit",
+      "name": "BOC Chill Debit Card",
+      "bank": "BOC",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": false,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://www.bankofchina.com/sg/bcservice/bc1/202611/t20261116_25706601.html",
+          "chars": 2326
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://pic.bankofchina.com/bocappd/singapore/201906/P020190628606319091690.pdf",
+          "chars": 46673
+        },
+        {
+          "file": "doc3.txt",
+          "source_url": "https://www.bankofchina.com/sg/bocinfo/bi5/201710/P020171026413620165740.pdf",
+          "chars": 7084
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "gate",
+          "do": "Check the minimum: min qualifying spend",
+          "formula": "S$100.00 of spending in each calendar month",
+          "note": "if this is not reached, the rates below do not apply",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "The minimum Qualifying Spend for the BOC MasterCard Debit Card is S$100.",
+            "detail": "doc3.txt",
+            "who": "https://www.bankofchina.com/sg/bocinfo/bi5/201710/P020171026413620165740.pdf"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "the first S$10,000.00",
+              "rate": "0.1%",
+              "gives": "S$10.00"
+            },
+            {
+              "what": "everything after that",
+              "rate": "0%",
+              "gives": "no limit"
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 3,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [
+          {
+            "from": 0.0,
+            "to": 10000.0,
+            "rate": 0.001,
+            "label": "until the S$10.00 of cashback is used up",
+            "rule": "debit_cash_rebate_0_1pct",
+            "period": "calendar_month"
+          },
+          {
+            "from": 10000.0,
+            "to": null,
+            "rate": 0.0,
+            "label": "everything after that",
+            "rule": null,
+            "period": "calendar_month"
+          }
+        ],
+        "rates": [
+          {
+            "what": "any charge",
+            "rate": 0.001,
+            "kind": "banded",
+            "detail": "0.1% on until the S$10.00 of cashback is used up, then 0% with no limit",
+            "conditions": [],
+            "rule": "debit_cash_rebate_0_1pct",
+            "stacks_with": null,
+            "then_rate": 0.0,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "Subject to a Cash Rebate cap of S$10 per calendar month, the Cardholder may enjoy 0.1% Cash Rebate on the Qualifying Spend.",
+              "url": "https://www.bankofchina.com/sg/bocinfo/bi5/201710/P020171026413620165740.pdf"
+            },
+            "support_all": [
+              {
+                "kind": "quoted",
+                "text": "Subject to a Cash Rebate cap of S$10 per calendar month, the Cardholder may enjoy 0.1% Cash Rebate on the Qualifying Spend.",
+                "url": "https://www.bankofchina.com/sg/bocinfo/bi5/201710/P020171026413620165740.pdf"
+              },
+              {
+                "kind": "quoted",
+                "text": "Subject to a Cash Rebate cap of S$10 per calendar month, the Cardholder may enjoy 0.1% Cash Rebate on the Qualifying Spend.",
+                "url": "https://www.bankofchina.com/sg/bocinfo/bi5/201710/P020171026413620165740.pdf",
+                "part": "base"
+              }
+            ]
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 interest \u00b7 bill payment \u00b7 fee \u00b7 late payment charge \u00b7 funds transfer \u00b7 cash advance"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "excluding annual fees, interests, bill payments, finance charges, fund transfers, cash withdrawals",
+          "detail": "doc3.txt",
+          "who": "https://www.bankofchina.com/sg/bocinfo/bi5/201710/P020171026413620165740.pdf"
+        },
+        "highest_rate": 0.001,
+        "unit": "cashback_fraction"
+      },
+      "art": null
+    },
+    {
       "id": "boc_chinese_cultural_debit",
       "name": "BOC Chinese Cultural Debit Card",
       "bank": "BOC",
@@ -3400,6 +3548,135 @@
         },
         "highest_rate": 2.8,
         "unit": "miles_per_dollar"
+      },
+      "art": null
+    },
+    {
+      "id": "boc_f1rst",
+      "name": "BOC F1RST Card",
+      "bank": "BOC",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": false,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://www.bankofchina.com/sg/bocinfo/bi5/201612/t20161231_8670239.html",
+          "chars": 6241
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://www.bankofchina.com/sg/bcservice/bc1/201407/t20140721_3653053.html",
+          "chars": 1496
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "the first S$500.00",
+              "rate": "0.5%",
+              "gives": "S$2.50"
+            },
+            {
+              "what": "everything after that",
+              "rate": "0%",
+              "gives": "no limit"
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 2,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [
+          {
+            "from": 0.0,
+            "to": 500.0,
+            "rate": 0.005,
+            "label": "until the S$2.50 of cashback is used up",
+            "rule": "f1rst_cash_rebate_0_5pct",
+            "period": "statement_month"
+          },
+          {
+            "from": 500.0,
+            "to": null,
+            "rate": 0.0,
+            "label": "everything after that",
+            "rule": null,
+            "period": "statement_month"
+          }
+        ],
+        "rates": [
+          {
+            "what": "any charge",
+            "rate": 0.005,
+            "kind": "banded",
+            "detail": "0.5% on until the S$2.50 of cashback is used up, then 0% with no limit",
+            "conditions": [],
+            "rule": "f1rst_cash_rebate_0_5pct",
+            "stacks_with": null,
+            "then_rate": 0.0,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "2. Cardmembers will be awarded a 0.5% cash rebate on the total spending made on the Card within the billing cycle of the Card.",
+              "url": "https://www.bankofchina.com/sg/bocinfo/bi5/201612/t20161231_8670239.html"
+            },
+            "support_all": [
+              {
+                "kind": "quoted",
+                "text": "2. Cardmembers will be awarded a 0.5% cash rebate on the total spending made on the Card within the billing cycle of the Card.",
+                "url": "https://www.bankofchina.com/sg/bocinfo/bi5/201612/t20161231_8670239.html"
+              },
+              {
+                "kind": "quoted",
+                "text": "2. Cardmembers will be awarded a 0.5% cash rebate on the total spending made on the Card within the billing cycle of the Card.",
+                "url": "https://www.bankofchina.com/sg/bocinfo/bi5/201612/t20161231_8670239.html",
+                "part": "base"
+              }
+            ]
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 tax payment \u00b7 wallet topup"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "excludes interest, annual fees, finance charges, cash advances, balance transfer, purchases made through Instalment Payment Plans, Purchase Instalment Plan, Tax Payment Facility, IRAS processing fee, goods and services taxes, loading of prepaid accounts, cards and merchants, all fees charged by BOC or any other third parties (if any)",
+          "detail": "doc1.txt",
+          "who": "https://www.bankofchina.com/sg/bocinfo/bi5/201612/t20161231_8670239.html"
+        },
+        "highest_rate": 0.005,
+        "unit": "cashback_fraction"
       },
       "art": null
     },
@@ -8688,6 +8965,161 @@
       }
     },
     {
+      "id": "dbs_altitude_amex",
+      "name": "Altitude American Express",
+      "bank": "DBS",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": true,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-altitude-cards",
+          "chars": 17233
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://www.dbs.com.sg/iwov-resources/pdf/cards/altitude-card-tnc.pdf",
+          "chars": 8760
+        },
+        {
+          "file": "doc3.txt",
+          "source_url": "https://www.dbs.com.sg/iwov-resources/pdf/cards/rewards_programme_tnc.pdf",
+          "chars": 42408
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "any charge",
+              "rate": "2.2 miles per S$1",
+              "gives": "",
+              "conditions": []
+            },
+            {
+              "what": "everything else",
+              "rate": "1.3 miles per S$1",
+              "gives": "",
+              "conditions": []
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 2,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [],
+        "rates": [
+          {
+            "what": "any charge",
+            "rate": 2.2,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [],
+            "rule": "overseas_spend_2_2mpd",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "DBS Points awarded are calculated based on the total transaction amount divided by S$5 and multiplied by 5.5 DBS Points, rounded down to the nearest whole number. Equivalent to 2.2 miles for every S$1 overseas spend",
+              "url": "https://www.dbs.com.sg/iwov-resources/pdf/cards/altitude-card-tnc.pdf"
+            }
+          },
+          {
+            "what": "everything else",
+            "rate": 1.3,
+            "kind": "base",
+            "detail": "",
+            "conditions": [],
+            "rule": null,
+            "stacks_with": null,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "DBS Points awarded are calculated based on the total transaction amount divided by S$5 and multiplied by 3.25 DBS Points, rounded down to the nearest whole number. Equivalent to 1.3 miles for every S$1 local spend",
+              "url": "https://www.dbs.com.sg/iwov-resources/pdf/cards/altitude-card-tnc.pdf"
+            }
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Tolls/Bridge Fees (4784) \u00b7 Parking Lots, Garages (7523)"
+          },
+          {
+            "what": "Shops",
+            "emoji": "\ud83c\udfec",
+            "detail": "Cigar Stores and Stands (5993)"
+          },
+          {
+            "what": "Other",
+            "emoji": "\ud83e\uddfe",
+            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Membership Organizations (8699) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AMAZE \u00b7 AXS \u00b7 AXS BizPay \u00b7 AXS PTE LTD \u00b7 BAGUS \u00b7 CANTINE \u00b7 EZLINK \u00b7 EZ-LINK \u00b7 PAYPAL \u00b7 RAZERPAY \u00b7 SAM \u00b7 SAM PAYMENTS \u00b7 SEDAP \u00b7 SGEBIZ \u00b7 SHOPEEPAY \u00b7 SINGAPORE E-BUSINESS \u00b7 SINGTEL DASH \u00b7 SMOOVPAY \u00b7 TRANSIT 3 \u00b7 YOUTRIP"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "cash advance \u00b7 annual fee \u00b7 fee \u00b7 interest \u00b7 late payment charge \u00b7 balance transfer \u00b7 funds transfer \u00b7 instalment \u00b7 preferred payment plan \u00b7 bill payment \u00b7 wallet topup \u00b7 tax payment \u00b7 quasi cash \u00b7 refund \u00b7 reversal"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "DBS Points will not be awarded for: a) Payments made with the following Merchant Category Codes (\u201cMCC\u201d) listed in Table 1; b) Transactions matching the terms listed in Table 2; c) Posted 0% Interest Instalment Payment Plan monthly transactions; d) Posted My Preferred Payment Plan monthly transactions; e) Interest, finance charges, cash advances, cash withdrawal, balance transfer, smart cash, AXS payments, SAM online bill payments, bill payments via internet banking, and all fees charged by DBS; and f) Any other transactions determined by DBS from time to time.",
+          "detail": "doc3.txt",
+          "who": "https://www.dbs.com.sg/iwov-resources/pdf/cards/rewards_programme_tnc.pdf"
+        },
+        "highest_rate": 2.2,
+        "unit": "miles_per_dollar"
+      },
+      "art": null
+    },
+    {
       "id": "dbs_altitude_visa_signature",
       "name": "Altitude Visa Signature",
       "bank": "DBS",
@@ -9357,6 +9789,11 @@
           "file": "doc6.txt",
           "source_url": "https://www.dbs.com.sg/documents/276102/283095/Rewards-Points-Programme-TnCs.pdf/845d1684-47ad-ca38-3bd5-1d9bdc5f1b47?t=1709884251572",
           "chars": 6868
+        },
+        {
+          "file": "doc7.txt",
+          "source_url": "https://www.dbs.com.sg/documents/276102/283095/rewards-redemption-form.pdf/d27ae30d-b44c-22d5-4762-cc0c03698512?t=1670246053592",
+          "chars": 2125
         }
       ],
       "calculation": [
@@ -11192,6 +11629,289 @@
       }
     },
     {
+      "id": "dbs_passion_posb_debit",
+      "name": "PAssion POSB Debit Card",
+      "bank": "DBS",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": false,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/posb-passion-yuu-faq.pdf",
+          "chars": 5931
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://www.posb.com.sg/personal/cards/debit-cards/passion-posb-debit-card",
+          "chars": 17171
+        },
+        {
+          "file": "doc3.txt",
+          "source_url": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf",
+          "chars": 15260
+        },
+        {
+          "file": "doc4.txt",
+          "source_url": "https://www.posb.com.sg/personal/cards/debit-cards/passion-posb-debit-card",
+          "chars": 17886
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "gate",
+          "do": "Check the minimum: tier1 msr",
+          "formula": "S$500.00 of spending in each calendar month",
+          "note": "if this is not reached, the rates below do not apply",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "Charge a minimum of S$500 Qualified Spend to a PAssion Card per Qualifying Month Bonus Eligible Spend Transact at minimum 3 of the following",
+            "detail": "doc3.txt",
+            "who": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "gate",
+          "do": "Check the minimum: tier2 msr",
+          "formula": "S$500.00 of spending in each calendar month",
+          "note": "if this is not reached, the rates below do not apply",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "Charge a minimum of S$500 Qualified Spend to a PAssion Card per Qualifying Month Bonus Eligible Spend Transact at minimum 3 of the following per Qualifying Month: i. Malaysian Ringgit spend ii. Cold Storage / CS Fresh /Jasons iii. Giant iv. Guardian v. 7-Eleven vi. Singtel vii. Gojek viii. foodpanda Singapore ix. Charge+ x. CHAGEE Bonus Eligible Spend Transact at minimum 5 of the following",
+            "detail": "doc3.txt",
+            "who": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+          }
+        },
+        {
+          "n": 3,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "participating stores",
+              "rate": "7.5%",
+              "gives": "",
+              "conditions": [
+                "the charge is participating stores",
+                "you reached the minimum called 'tier1 msr' this period",
+                "you reached the minimum called 'tier2 msr' this period"
+              ]
+            },
+            {
+              "what": "participating stores",
+              "rate": "1.5%",
+              "gives": "",
+              "conditions": [
+                "the charge is participating stores"
+              ]
+            },
+            {
+              "what": "participating stores",
+              "rate": "1.5%",
+              "gives": "",
+              "conditions": [
+                "the charge is participating stores",
+                "you reached the minimum called 'tier1 msr' this period"
+              ]
+            },
+            {
+              "what": "everything else",
+              "rate": "0%",
+              "gives": "",
+              "conditions": []
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 4,
+          "kind": "cap",
+          "do": "Cap it: tier1 bonus cap",
+          "formula": "at most S$10.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "Rewards Cap S$10 or 2,000 yuu Points per Qualifying Month",
+            "detail": "doc3.txt",
+            "who": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+          }
+        },
+        {
+          "n": 5,
+          "kind": "cap",
+          "do": "Cap it: tier2 bonus cap",
+          "formula": "at most S$38.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "S$38 or 7,600 yuu Points",
+            "detail": "doc3.txt",
+            "who": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [
+          {
+            "from": 0.0,
+            "to": 666.6666666666667,
+            "rate": 0.015,
+            "label": "until the S$10.00 of cashback is used up",
+            "rule": "tier1_bonus_participating_1_5pct",
+            "period": "calendar_month"
+          },
+          {
+            "from": 666.6666666666667,
+            "to": null,
+            "rate": 0.0,
+            "label": "everything after that",
+            "rule": null,
+            "period": "calendar_month"
+          }
+        ],
+        "rates": [
+          {
+            "what": "participating stores",
+            "rate": 0.075,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is participating stores",
+              "you reached the minimum called 'tier1 msr' this period",
+              "you reached the minimum called 'tier2 msr' this period"
+            ],
+            "rule": "tier2_bonus_participating_7_5pct",
+            "promotion": "promotion to 31 Dec 2026",
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "POSB Bonus Points \u2022 1.5% cash rebates (3X yuu Points) on Participating Stores spend \u2022 3% cash rebates (6X yuu Points) on Malaysian Ringgit spend \u2022 7.5% cash rebates (15X yuu Points) on Participating Stores spend \u2022 9% cash rebates (18X yuu Points) on Malaysian Ringgit spend Rewards Cap S$10 or 2,000 yuu Points per Qualifying Month",
+              "url": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+            }
+          },
+          {
+            "what": "participating stores",
+            "rate": 0.015,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is participating stores"
+            ],
+            "rule": "participating_base_1_5pct",
+            "promotion": "promotion to 31 Dec 2026",
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "9. Base Points \u2013 1.5% cash rebates (3X yuu Points) a. Cardmember can earn 3X yuu points on every S$1 Bonus Eligible Spend made at Participating Stores charged to a PAssion Card.",
+              "url": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+            }
+          },
+          {
+            "what": "participating stores",
+            "rate": 0.015,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is participating stores",
+              "you reached the minimum called 'tier1 msr' this period"
+            ],
+            "rule": "tier1_bonus_participating_1_5pct",
+            "promotion": "promotion to 31 Dec 2026",
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "POSB Bonus Points \u2022 1.5% cash rebates (3X yuu Points) on Participating Stores spend \u2022 3% cash rebates (6X yuu Points) on Malaysian Ringgit spend \u2022 7.5% cash rebates (15X yuu Points) on Participating Stores spend \u2022 9% cash rebates (18X yuu Points) on Malaysian Ringgit spend Rewards Cap S$10 or 2,000 yuu Points per Qualifying Month",
+              "url": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+            }
+          },
+          {
+            "what": "everything else",
+            "rate": 0.0,
+            "kind": "base",
+            "detail": "",
+            "conditions": [],
+            "rule": null,
+            "stacks_with": null,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "3. The Promotion is valid from 1 October 2025 to 31 December 2026 (\u201cPromotion Period\u201d).",
+              "url": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+            }
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Tolls/Bridge Fees (4784) \u00b7 Parking Lots, Garages (7523)"
+          },
+          {
+            "what": "Other",
+            "emoji": "\ud83e\uddfe",
+            "detail": "Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Religious Organizations (8661) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AMAZE \u00b7 AXS BizPay \u00b7 AXS PTE LTD \u00b7 BAGUS \u00b7 CANTINE \u00b7 EZLINK \u00b7 EZ-LINK \u00b7 PAYPAL AXS PTE LTD \u00b7 RAZERPAY \u00b7 SAM PAYMENTS \u00b7 SEDAP \u00b7 Sgebiz \u00b7 SGeBiz \u00b7 SHOPEEPAY \u00b7 Singapore E-Business \u00b7 SINGTEL DASH \u00b7 TRANSIT \u00b7 YOUTRIP \u00b7 PAYPAL \u00b7 SINGTEL \u00b7 SINGTELSHOP \u00b7 COLD STORAGE ON THE GO \u00b7 CHANGI AIRPORT \u00b7 CHANGI \u00b7 VENDING"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "fee \u00b7 annual fee \u00b7 late payment charge \u00b7 interest"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "4. \u201cQualified Spend\u201d refers to retail transactions charged to the PAssion Card within the Promotion Period, and posted into the Card account at the point of computation of yuu Points. It includes only retail transactions charged to Mastercard, and successfully posted to the Card account. It excludes the following: i. Any transaction that is subsequently cancelled, voided, refunded or reversed (\u201cRefunded Transactions\u201d) for any reason; ii. pre-authorisation transactions on the Card account, e.g. hotel bookings; iii. any fees and charges; iv. all other bill payments via internet banking and fees charged by DBS; v. any payment made with the following Merchant Category Codes (\u201cMCC\u201d);",
+          "detail": "doc3.txt",
+          "who": "https://www.posb.com.sg/iwov-resources/media/pdf/cards/promotions/posb-debit-mc/posb-passion-yuu-tncs-2026.pdf"
+        },
+        "highest_rate": 0.075,
+        "unit": "cashback_fraction"
+      },
+      "art": null
+    },
+    {
       "id": "dbs_posb_everyday",
       "name": "POSB Everyday Card",
       "bank": "DBS",
@@ -12425,6 +13145,361 @@
       "art": null
     },
     {
+      "id": "dbs_yuu_amex",
+      "name": "yuu American Express Card",
+      "bank": "DBS",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": true,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-yuu-cards",
+          "chars": 17395
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf",
+          "chars": 14825
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "gate",
+          "do": "Check the minimum: cl7b msr",
+          "formula": "S$800.00 of spending in each calendar month",
+          "note": "if this is not reached, the rates below do not apply",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "i. Minimum S$800 worth of Eligible Spend charged and posted to your Card, and ii. Transact at 4 Participating Merchants",
+            "detail": "doc2.txt",
+            "who": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "yuu merchant",
+              "rate": "13%",
+              "gives": "",
+              "conditions": [
+                "the charge is yuu merchant",
+                "you reached the minimum called 'cl7b msr' this period"
+              ]
+            },
+            {
+              "what": "simplygo",
+              "rate": "13%",
+              "gives": "",
+              "conditions": [
+                "the charge is simplygo",
+                "you reached the minimum called 'cl7b msr' this period"
+              ]
+            },
+            {
+              "what": "yuu merchant",
+              "rate": "13%",
+              "gives": "",
+              "conditions": [
+                "the charge is yuu merchant",
+                "you reached the minimum called 'cl7b msr' this period"
+              ]
+            },
+            {
+              "what": "simplygo",
+              "rate": "4.75%",
+              "gives": "",
+              "conditions": [
+                "the charge is simplygo"
+              ]
+            },
+            {
+              "what": "yuu merchant",
+              "rate": "4.5%",
+              "gives": "",
+              "conditions": [
+                "the charge is yuu merchant"
+              ]
+            },
+            {
+              "what": "yuu merchant",
+              "rate": "4.5%",
+              "gives": "",
+              "conditions": [
+                "the charge is yuu merchant"
+              ]
+            },
+            {
+              "what": "yuu merchant",
+              "rate": "0.5%",
+              "gives": "",
+              "conditions": [
+                "the charge is yuu merchant"
+              ]
+            },
+            {
+              "what": "everything else",
+              "rate": "0.25%",
+              "gives": "",
+              "conditions": []
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 3,
+          "kind": "cap",
+          "do": "Cap it: bonus cap 144",
+          "formula": "at most S$144.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "Total Bonus Rewards is capped at 28,800 yuu Points (worth up to S$144 cash rebates or 8,000 miles) per calendar month",
+            "detail": "doc2.txt",
+            "who": ""
+          }
+        },
+        {
+          "n": 4,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [
+          {
+            "from": 0.0,
+            "to": 3200.0,
+            "rate": 0.045,
+            "label": "until the S$144.00 of cashback is used up",
+            "rule": "yuu_bonus_4_5pct",
+            "period": "calendar_month"
+          },
+          {
+            "from": 3200.0,
+            "to": null,
+            "rate": 0.0025,
+            "label": "everything after that",
+            "rule": null,
+            "period": "calendar_month"
+          }
+        ],
+        "rates": [
+          {
+            "what": "yuu merchant",
+            "rate": 0.13,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is yuu merchant",
+              "you reached the minimum called 'cl7b msr' this period"
+            ],
+            "rule": "yuu_bonus_13pct_cl7b",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "yuu Merchant Spend 26 yuu Points (13% cash rebates)",
+              "url": ""
+            }
+          },
+          {
+            "what": "simplygo",
+            "rate": 0.13,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is simplygo",
+              "you reached the minimum called 'cl7b msr' this period"
+            ],
+            "rule": "simplygo_bonus_13pct_cl7b",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "SimplyGo 26 yuu Points (13% cash rebates)",
+              "url": ""
+            }
+          },
+          {
+            "what": "yuu merchant",
+            "rate": 0.13,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is yuu merchant",
+              "you reached the minimum called 'cl7b msr' this period"
+            ],
+            "rule": "yuu_bonus_7_eleven_13pct_cl7b_from_2026_08_13",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "yuu Merchant Spend 26 yuu Points (13% cash rebates)",
+              "url": ""
+            }
+          },
+          {
+            "what": "simplygo",
+            "rate": 0.0475,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is simplygo"
+            ],
+            "rule": "yuu_bonus_4_75pct",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "SimplyGo 9.5 yuu Points (4.75% cash rebates)",
+              "url": ""
+            }
+          },
+          {
+            "what": "yuu merchant",
+            "rate": 0.045,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is yuu merchant"
+            ],
+            "rule": "yuu_bonus_4_5pct",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "yuu Merchant Spend 9 yuu Points (4.5% cash rebates)",
+              "url": ""
+            }
+          },
+          {
+            "what": "yuu merchant",
+            "rate": 0.045,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is yuu merchant"
+            ],
+            "rule": "yuu_bonus_7_eleven_4_5pct_from_2026_08_13",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "yuu Merchant Spend 9 yuu Points (4.5% cash rebates)",
+              "url": ""
+            }
+          },
+          {
+            "what": "yuu merchant",
+            "rate": 0.005,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is yuu merchant"
+            ],
+            "rule": "yuu_base_0_5pct",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "yuu Merchant Spend 1 yuu Point (0.5% cash rebates)",
+              "url": ""
+            }
+          },
+          {
+            "what": "everything else",
+            "rate": 0.0025,
+            "kind": "base",
+            "detail": "",
+            "conditions": [],
+            "rule": null,
+            "stacks_with": null,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "Non-yuu Merchant Spend 0.5 yuu Point (0.25% cash rebates)",
+              "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf"
+            }
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Tolls/Bridge Fees (4784) \u00b7 Parking Lots, Garages (7523)"
+          },
+          {
+            "what": "Shops",
+            "emoji": "\ud83c\udfec",
+            "detail": "Cigar Stores and Stands (5993)"
+          },
+          {
+            "what": "Other",
+            "emoji": "\ud83e\uddfe",
+            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Membership Organizations (8699) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AMAZE \u00b7 AXS \u00b7 AXS BizPay \u00b7 BAGUS \u00b7 CANTINE \u00b7 CHAGEE \u00b7 EZLINK \u00b7 EZ-LINK \u00b7 PAYPAL AXS PTE LTD \u00b7 RAZERPAY \u00b7 SAM PAYMENTS \u00b7 SEDAP \u00b7 Sgebiz \u00b7 SGeBiz \u00b7 SINGTEL DASH \u00b7 SINGTEL \u00b7 SINGTELSHOP \u00b7 Singapore E-Business \u00b7 SHOPEEPAY \u00b7 SmoovPay \u00b7 TRANSIT 3 \u00b7 YOUTRIP \u00b7 PAYPAL \u00b7 SIMPLYGO TOP-UP \u00b7 CHANGI AIRPORT \u00b7 CHANGI \u00b7 VENDING"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 balance transfer \u00b7 bill payment \u00b7 cash advance \u00b7 instalment \u00b7 preferred payment plan \u00b7 interest \u00b7 fee \u00b7 late payment charge"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "10. \u201cEligible Spend\u201d refers to qualified spend charged on your DBS yuu Card but excludes the following types of transactions: a) Any transaction that is subsequently cancelled, voided, refunded or reversed (\u201cRefunded Transactions\u201d) for any reason; b) Pre-authorisation transactions on the Card account, e.g. hotel bookings; c) Balance transfers, cash advance, My Preferred Payment Plan (\u201cMP3\u201d) monthly transactions, and any fees and charges (including annual fees, interest charges, cheque processing fees, administrative fees, cash advance fees, finance charges and/or late payment charges and other miscellaneous fees and charges); d) 0% interest-free Instalment Payment Plan (\u201cIPP\u201d) transaction(s); e) All other bill payments via internet banking and fees charged by DBS; f) Any payment made with the following Merchant Category Codes (\u201cMCC\u201d); MCC Description 4784 Toll and Bridge Fees 4829 Money Transfer 4900 Utilities \u2013 Electric, Gas, Water, Sanitary 5047 Dental/Laboratory/Medical/Ophthalmic Hospital Equipment and Supplies* 5199 Non-Durable Goods \u2013 Not Elsewhere Classified* 5960 Direct Marketing \u2013 Insurance Services* 5993 Cigar Stores and Stands* 6010 Financial Institutions \u2013 Manual Cash Disbursements 6011 Financial Institutions \u2013 Automated Cash Disbursements 6012 Financial Institutions \u2013 Merchandise, Services and Debt Repayment 6050 Quasi Cash \u2013 Financial institutions, Merchandise, Services* 6051 Non-Financial Institutions \u2013 Foreign Currency, Liquid and Cryptocurrency Assets, Money Orders (not Money Transfer), Account Funding (not Stored Value Load), Travelers Cheques, and Debt Repayment 6211 Security Brokers/Dealers 6300 Insurance Sales, Underwriting, and Premiums 6381 Insurance Premiums 6399 Insurance, Not Elsewhere Classified 6513 Real Estate Agents and Managers \u2013 Rentals* 6529 Quasi Cash \u2013 Remote Stored Value Load \u2013 Financial Institute* 6530 Quasi Cash \u2013 Remote Stored Value Load \u2013 Merchant* 6534 Quasi Cash \u2013 Money Transfer \u2013 Member Financial Institution* 6540 Non-Financial Institutions \u2013 Stored Value Card Purchase/Load 7349 Cleaning and Maintenance, Janitorial Services* Updated on 30 October 2026 DBS yuu Card 7511 Quasi Cash \u2013 Truck Stop Transactions* 7523 Parking Lots, Parking Meters and Garages 7995 Betting including Lottery Tickets, Casino Gaming Chips, Off-track Betting, Wagers at Race Tracks and games of chance to win prizes of monetary value 8062 Hospitals 8211 Elementary and Secondary Schools 8220 Colleges, Universities, Professional Schools, and Junior Colleges 8241 Correspondence Schools 8244 Business and Secretarial Schools 8249 Vocational Schools and Trade Schools 8299 Schools and Educational Services (Not Elsewhere Classified) 8398 Charitable and Social Service Organizations 8651 Political Organizations* 8661 Religious Organizations 8699 Membership Organizations \u2013 Not Elsewhere Classified* 8999 Professional Services (Not Elsewhere Classified)* 9211 Court Costs, Including Alimony and Child Support 9222 Fines 9223 Bail and Bond Payments 9311 Tax Payments 9399 Government Services (Not Elsewhere Classified) 9402 Postal Services \u2013 Government Only 9405 Intra-Government Purchases \u2013 Government Only *With effect from 1 May 2026 i. Any transactions matching the terms below: \u2022 AMAZE \u2022 AXS (with effect from 1 May 2026) \u2022 AXS BizPay \u2022 BAGUS \u2022 CANTINE \u2022 EZLINK \u2022 EZ-LINK \u2022 PAYPAL AXS PTE LTD \u2022 RAZERPAY \u2022 SAM PAYMENTS \u2022 SEDAP \u2022 Sgebiz \u2022 SGeBiz \u2022 SINGTEL DASH \u2022 Singapore E-Business \u2022 SHOPEEPAY \u2022 SmoovPay (with effect from 1 May 2026) \u2022 TRANSIT 3 \u2022 YOUTRIP ii. Any other transactions determined by DBS from time to time;",
+          "detail": "doc2.txt",
+          "who": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/promotions/dbs-yuu-cards/dbs-yuu-card-promotion-tncs.pdf"
+        },
+        "highest_rate": 0.13,
+        "unit": "cashback_fraction"
+      },
+      "art": null
+    },
+    {
       "id": "dbs_yuu_card",
       "name": "yuu Card",
       "bank": "DBS",
@@ -13041,6 +14116,137 @@
       }
     },
     {
+      "id": "dbs_takashimaya_amex",
+      "name": "DBS Takashimaya American Express Card",
+      "bank": "DBS Bank",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": true,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://www.dbs.com.sg/personal/cards/credit-cards/dbs-takashimaya-card",
+          "chars": 14235
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-takashimya-cc-tnc.pdf",
+          "chars": 4104
+        },
+        {
+          "file": "doc3.txt",
+          "source_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-takashimaya-cc-faq.pdf",
+          "chars": 8588
+        },
+        {
+          "file": "doc4.txt",
+          "source_url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-taka-paylah-tnc.pdf",
+          "chars": 6118
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "takashimaya shopping centre",
+              "rate": "1%",
+              "gives": "",
+              "conditions": [
+                "the charge is takashimaya shopping centre",
+                "it was paid card present chip, contactless physical, contactless mobile wallet"
+              ]
+            },
+            {
+              "what": "everything else",
+              "rate": "0%",
+              "gives": "",
+              "conditions": []
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 2,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [],
+        "rates": [
+          {
+            "what": "takashimaya shopping centre",
+            "rate": 0.01,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is takashimaya shopping centre",
+              "it was paid card present chip, contactless physical, contactless mobile wallet"
+            ],
+            "rule": "shopping_centre_1pct",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "1% voucher rebates is awarded with every S$30 charged on DBS Takashimaya Visa or American Express\u00ae Credit Cards.",
+              "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-takashimya-cc-tnc.pdf"
+            }
+          },
+          {
+            "what": "everything else",
+            "rate": 0.0,
+            "kind": "base",
+            "detail": "",
+            "conditions": [],
+            "rule": null,
+            "stacks_with": null,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "Bonus Points awarded for Takashimaya Department Store in-store and online purchases",
+              "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-takashimya-cc-tnc.pdf"
+            }
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AMAZE \u00b7 FAVEPAY \u00b7 SINGTEL DASH \u00b7 SHOPEE PAY \u00b7 SHOPBACK \u00b7 ATOME \u00b7 YOUTRIP \u00b7 RAZORPAY \u00b7 KRIS"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "spend made at Takashimaya Shopping Centre. The crediting of Takashimaya Bonus Point(s) for spend made at Takashimaya Shopping Centre may take up to 90 days. AMAZE* FAVEPAY * SINGTEL DASH* SHOPEE PAY* SHOPBACK* ATOME* YOUTRIP* RAZORPAY* KRIS+*",
+          "detail": "doc2.txt",
+          "who": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-takashimya-cc-tnc.pdf"
+        },
+        "highest_rate": 0.01,
+        "unit": "cashback_fraction"
+      },
+      "art": null
+    },
+    {
       "id": "dbs_takashimaya_visa",
       "name": "DBS Takashimaya Card",
       "bank": "DBS Bank",
@@ -13341,6 +14547,374 @@
       "art": null
     },
     {
+      "id": "dcs_cashback",
+      "name": "DCS CASHBACK Credit Card",
+      "bank": "DCS",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": true,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://cards.dcscc.com/cashback",
+          "chars": 7121
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf",
+          "chars": 5688
+        },
+        {
+          "file": "doc3.txt",
+          "source_url": "https://dcscc.com/legal/credit-card-tnc",
+          "chars": 52834
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "gate",
+          "do": "Check the minimum: min monthly spend",
+          "formula": "S$500.00 of spending in each calendar month",
+          "note": "if this is not reached, the rates below do not apply",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "To qualify for the cash rebate, the CM, including supplementary CM(s) must charge at least S$500 \nin a calendar month (excluding any unposted transactions in the month).",
+            "detail": "doc2.txt",
+            "who": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "the first S$1,000.00",
+              "rate": "5%",
+              "gives": "S$50.00"
+            },
+            {
+              "what": "everything after that",
+              "rate": "0%",
+              "gives": "no limit"
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 3,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [
+          {
+            "from": 0.0,
+            "to": 1000.0,
+            "rate": 0.05,
+            "label": "until the S$50.00 of cashback is used up",
+            "rule": "cash_rebate_5pct",
+            "period": "statement_month"
+          },
+          {
+            "from": 1000.0,
+            "to": null,
+            "rate": 0.0,
+            "label": "everything after that",
+            "rule": null,
+            "period": "statement_month"
+          }
+        ],
+        "rates": [
+          {
+            "what": "any charge",
+            "rate": 0.05,
+            "kind": "banded",
+            "detail": "5% on until the S$50.00 of cashback is used up, then 0% with no limit",
+            "conditions": [],
+            "rule": "cash_rebate_5pct",
+            "stacks_with": null,
+            "then_rate": 0.0,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "awards the cardmember \n(the \u201cCM\u201d) a cash rebate of 5% when CM, including supplementary CM(s), use the Card in \naccordance with the terms set out below.",
+              "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
+            },
+            "support_all": [
+              {
+                "kind": "quoted",
+                "text": "awards the cardmember \n(the \u201cCM\u201d) a cash rebate of 5% when CM, including supplementary CM(s), use the Card in \naccordance with the terms set out below.",
+                "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
+              },
+              {
+                "kind": "quoted",
+                "text": "awards the cardmember \n(the \u201cCM\u201d) a cash rebate of 5% when CM, including supplementary CM(s), use the Card in \naccordance with the terms set out below.",
+                "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf",
+                "part": "base"
+              }
+            ]
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Other",
+            "emoji": "\ud83e\uddfe",
+            "detail": "Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Wires, Money Orders (4829) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AXS \u00b7 ROAD TAX \u00b7 LTA \u00b7 SINGAPORE POST \u00b7 READYCA$H \u00b7 DCA$H \u00b7 EFC \u00b7 ESSO FLEET"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 fee \u00b7 late payment charge \u00b7 interest \u00b7 instalment \u00b7 balance transfer \u00b7 cash advance \u00b7 quasi cash \u00b7 reversal"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "the following charges and/or fees and/or entries as reflected in the monthly SoA for the promotion \nperiod shall not be qualified as eligible spendings of the CM:",
+          "detail": "doc2.txt",
+          "who": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Cashback%20Credit%20Card%20TCs.pdf"
+        },
+        "highest_rate": 0.05,
+        "unit": "cashback_fraction"
+      },
+      "art": null
+    },
+    {
+      "id": "dcs_imperium",
+      "name": "DCS Imperium World Elite Card",
+      "bank": "DCS",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": true,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://cards.dcscc.com/imperium",
+          "chars": 33611
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://dcscc.com/legal/imperium-tnc",
+          "chars": 40235
+        },
+        {
+          "file": "doc3.txt",
+          "source_url": "https://dcscc.com/legal/imperium-benefits",
+          "chars": 18675
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "gate",
+          "do": "Check the minimum: min fcy 4000",
+          "formula": "S$4,000.00 of spending in each calendar month",
+          "note": "if this is not reached, the rates below do not apply",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "every S$1 overseas Card Transaction is eligible for 10 times Imperium Points (equivalent to 4 miles), provided that Cardmember meet a minimum spend of S$4,000 (\u201cMinimum Monthly Spend\u201d) on Card Transactions made in foreign currencies within the same calendar month.",
+            "detail": "doc2.txt",
+            "who": "https://dcscc.com/legal/imperium-tnc"
+          }
+        },
+        {
+          "n": 2,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "foreign currency",
+              "rate": "4 miles per S$1",
+              "gives": "",
+              "conditions": [
+                "the charge is foreign currency",
+                "you reached the minimum called 'min fcy 4000' this period"
+              ]
+            },
+            {
+              "what": "foreign currency",
+              "rate": "2.4 miles per S$1",
+              "gives": "",
+              "conditions": [
+                "the charge is foreign currency"
+              ]
+            },
+            {
+              "what": "everything else",
+              "rate": "1.6 miles per S$1",
+              "gives": "",
+              "conditions": []
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 3,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [],
+        "rates": [
+          {
+            "what": "foreign currency",
+            "rate": 4.0,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is foreign currency",
+              "you reached the minimum called 'min fcy 4000' this period"
+            ],
+            "rule": "fcy_10x_4mpd",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "every S$1 overseas Card Transaction is eligible for 10 times Imperium Points (equivalent to 4 miles), provided that Cardmember meet a minimum spend of S$4,000 (\u201cMinimum Monthly Spend\u201d) on Card Transactions made in foreign currencies within the same calendar month.",
+              "url": "https://dcscc.com/legal/imperium-tnc"
+            }
+          },
+          {
+            "what": "foreign currency",
+            "rate": 2.4,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is foreign currency"
+            ],
+            "rule": "fcy_6x_2_4mpd",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "In the event if the Minimum Monthly Spend is not met, Cardmember will earn 6 Imperium Points (equivalent to 2.4 miles) for every S$1 spent on overseas Card Transactions.",
+              "url": "https://dcscc.com/legal/imperium-tnc"
+            }
+          },
+          {
+            "what": "everything else",
+            "rate": 1.6,
+            "kind": "base",
+            "detail": "",
+            "conditions": [],
+            "rule": null,
+            "stacks_with": null,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "every S$1 local (Singapore) Card Transaction is eligible for 4 times Imperium Points (equivalent to 1.6 miles)",
+              "url": "https://dcscc.com/legal/imperium-tnc"
+            }
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Tolls/Bridge Fees (4784) \u00b7 Parking Lots, Garages (7523)"
+          },
+          {
+            "what": "Other",
+            "emoji": "\ud83e\uddfe",
+            "detail": "Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Cleaning and Maintenance (7349) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6535 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AMAZE \u00b7 AXS \u00b7 ROAD TAX \u00b7 LTA \u00b7 SINGAPORE POST \u00b7 READYCA$H \u00b7 DCA$H \u00b7 ESSO FLEET \u00b7 EFC \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 IPAYMY \u00b7 SIMPLYGO \u00b7 SKRILL.COM \u00b7 TRANSIT"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 fee \u00b7 late payment charge \u00b7 quasi cash \u00b7 reversal \u00b7 instalment \u00b7 balance transfer \u00b7 cash advance \u00b7 tax payment \u00b7 interest \u00b7 funds transfer \u00b7 wallet topup"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "The following transactions shall not be deemed as Card Transactions and do not qualify to earn any Imperium Points (collectively referred to as the \u201cExclusions\u201d):-",
+          "detail": "doc2.txt",
+          "who": "https://dcscc.com/legal/imperium-tnc"
+        },
+        "highest_rate": 4.0,
+        "unit": "miles_per_dollar"
+      },
+      "art": null
+    },
+    {
       "id": "dcs_ultimate_platinum_mastercard",
       "name": "DCS Ultimate Platinum Mastercard",
       "bank": "DCS",
@@ -13503,6 +15077,170 @@
         "width": 300,
         "height": 192
       }
+    },
+    {
+      "id": "dcs_gain_city_mastercard",
+      "name": "Gain City DCS Mastercard",
+      "bank": "DCS",
+      "type": "credit_card",
+      "provenance": "draft",
+      "machine_drafted": true,
+      "completeness": "partial",
+      "documents": [
+        {
+          "file": "doc1.txt",
+          "source_url": "https://cards.dcscc.com/gain-city-master",
+          "chars": 6353
+        },
+        {
+          "file": "doc2.txt",
+          "source_url": "https://dcscc.com/legal/gain-city-card-tnc",
+          "chars": 45692
+        }
+      ],
+      "calculation": [
+        {
+          "n": 1,
+          "kind": "multiply",
+          "do": "Multiply what you spent by its rate",
+          "formula": "",
+          "note": "",
+          "lines": [
+            {
+              "what": "the first S$10,000.00",
+              "rate": "2%",
+              "gives": "S$200.00"
+            },
+            {
+              "what": "everything after that",
+              "rate": "0%",
+              "gives": "no limit"
+            }
+          ],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        },
+        {
+          "n": 2,
+          "kind": "cost",
+          "do": "Subtract what the card costs you",
+          "formula": "annual fee spread over the months held, plus any foreign currency fee",
+          "note": "annual fees are not charged unless you tick the box",
+          "lines": [],
+          "support": {
+            "kind": "none",
+            "text": "",
+            "detail": "",
+            "who": ""
+          }
+        }
+      ],
+      "rate_map": {
+        "bands": [
+          {
+            "from": 0.0,
+            "to": 10000.0,
+            "rate": 0.02,
+            "label": "until the S$200.00 of cashback is used up",
+            "rule": "base_2pct",
+            "period": "calendar_month"
+          },
+          {
+            "from": 10000.0,
+            "to": null,
+            "rate": 0.0,
+            "label": "everything after that",
+            "rule": null,
+            "period": "calendar_month"
+          }
+        ],
+        "rates": [
+          {
+            "what": "any charge",
+            "rate": 0.02,
+            "kind": "banded",
+            "detail": "2% on until the S$200.00 of cashback is used up, then 0% with no limit",
+            "conditions": [],
+            "rule": "base_2pct",
+            "stacks_with": null,
+            "then_rate": 0.0,
+            "promotion": null,
+            "support": {
+              "kind": "quoted",
+              "text": "every Card Transaction is eligible for a 2% Cashback up to a monthly spend of S$10,000 (capped at S$200 cashback per calendar month).",
+              "url": "https://dcscc.com/legal/gain-city-card-tnc"
+            },
+            "support_all": [
+              {
+                "kind": "quoted",
+                "text": "every Card Transaction is eligible for a 2% Cashback up to a monthly spend of S$10,000 (capped at S$200 cashback per calendar month).",
+                "url": "https://dcscc.com/legal/gain-city-card-tnc"
+              },
+              {
+                "kind": "quoted",
+                "text": "every Card Transaction is eligible for a 2% Cashback up to a monthly spend of S$10,000 (capped at S$200 cashback per calendar month).",
+                "url": "https://dcscc.com/legal/gain-city-card-tnc",
+                "part": "base"
+              }
+            ]
+          }
+        ],
+        "excluded": [
+          {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Tolls/Bridge Fees (4784) \u00b7 Parking Lots, Garages (7523)"
+          },
+          {
+            "what": "Other",
+            "emoji": "\ud83e\uddfe",
+            "detail": "Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Cleaning and Maintenance (7349) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AMAZE \u00b7 AXS \u00b7 ROAD TAX \u00b7 LTA \u00b7 SINGAPORE POST \u00b7 READYCA$H \u00b7 DCA$H \u00b7 ESSO FLEET \u00b7 EFC \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 IPAYMY \u00b7 SIMPLYGO \u00b7 SKRILL.COM \u00b7 TRANSIT"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 fee \u00b7 late payment charge \u00b7 quasi cash \u00b7 reversal \u00b7 instalment \u00b7 balance transfer \u00b7 cash advance \u00b7 tax payment \u00b7 interest \u00b7 funds transfer \u00b7 wallet topup"
+          }
+        ],
+        "excluded_support": {
+          "kind": "quoted",
+          "text": "The following transactions shall not be deemed as Card Transactions and do not qualify to earn any Cashback (collectively referred to as the \u201cExclusions\u201d):-",
+          "detail": "doc2.txt",
+          "who": "https://dcscc.com/legal/gain-city-card-tnc"
+        },
+        "highest_rate": 0.02,
+        "unit": "cashback_fraction"
+      },
+      "art": null
     },
     {
       "id": "dcs_ultimate_platinum_unionpay",
@@ -16210,268 +17948,6 @@
         "unit": "points_per_dollar"
       },
       "art": null
-    },
-    {
-      "id": "hsbc_visa_platinum",
-      "name": "HSBC Visa Platinum Credit Card",
-      "bank": "HSBC",
-      "type": "credit_card",
-      "provenance": "draft",
-      "machine_drafted": true,
-      "completeness": "partial",
-      "documents": [
-        {
-          "file": "doc1.txt",
-          "source_url": "https://www.hsbc.com.sg/credit-cards/products/visa-platinum/",
-          "chars": 14995
-        },
-        {
-          "file": "doc2.txt",
-          "source_url": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf",
-          "chars": 12822
-        }
-      ],
-      "calculation": [
-        {
-          "n": 1,
-          "kind": "gate",
-          "do": "Check the minimum: month 600",
-          "formula": "S$600.00 of spending in each calendar month",
-          "note": "if this is not reached, the rates below do not apply",
-          "lines": [],
-          "support": {
-            "kind": "quoted",
-            "text": "a. Subject to Clause 9b below, to be eligible to receive the Rebate, each Eligible Cardholder will need to charge a minimum amount of S$600 in Eligible Purchases per month for all 3 months in any given Quarter (as defined in Clause 10 below) on his/her HSBC Card, excluding any transactions that are subsequently cancelled, voided, disputed or reversed for any reason.",
-            "detail": "doc2.txt",
-            "who": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf"
-          }
-        },
-        {
-          "n": 2,
-          "kind": "multiply",
-          "do": "Multiply what you spent by its rate",
-          "formula": "",
-          "note": "",
-          "lines": [
-            {
-              "what": "groceries",
-              "rate": "5%",
-              "gives": "",
-              "conditions": [
-                "the charge is groceries",
-                "you reached the minimum called 'month 600' this period"
-              ]
-            },
-            {
-              "what": "petrol",
-              "rate": "5%",
-              "gives": "",
-              "conditions": [
-                "the charge is petrol",
-                "the merchant category number is one of [5541]",
-                "you reached the minimum called 'month 600' this period"
-              ]
-            },
-            {
-              "what": "dining",
-              "rate": "5%",
-              "gives": "",
-              "conditions": [
-                "the charge is dining",
-                "you reached the minimum called 'month 600' this period"
-              ]
-            },
-            {
-              "what": "everything else",
-              "rate": "0%",
-              "gives": "",
-              "conditions": []
-            }
-          ],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        },
-        {
-          "n": 3,
-          "kind": "cap",
-          "do": "Cap it: cap 0",
-          "formula": "at most S$250.00 of cashback, each calendar quarter",
-          "note": "",
-          "lines": [],
-          "support": {
-            "kind": "quoted",
-            "text": "c. The Rebate will be subject to a maximum cap of S$250 per Quarter (as defined in Clause 10a below) per HSBC Card account.",
-            "detail": "doc2.txt",
-            "who": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf"
-          }
-        },
-        {
-          "n": 4,
-          "kind": "cost",
-          "do": "Subtract what the card costs you",
-          "formula": "annual fee spread over the months held, plus any foreign currency fee",
-          "note": "annual fees are not charged unless you tick the box",
-          "lines": [],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        }
-      ],
-      "rate_map": {
-        "bands": [
-          {
-            "from": 0.0,
-            "to": 5000.0,
-            "rate": 0.05,
-            "label": "until the S$250.00 of cashback is used up",
-            "rule": "groceries_5pct",
-            "period": "calendar_quarter"
-          },
-          {
-            "from": 5000.0,
-            "to": null,
-            "rate": 0.0,
-            "label": "everything after that",
-            "rule": null,
-            "period": "calendar_quarter"
-          }
-        ],
-        "rates": [
-          {
-            "what": "groceries",
-            "rate": 0.05,
-            "kind": "layer",
-            "detail": "",
-            "conditions": [
-              "the charge is groceries",
-              "you reached the minimum called 'month 600' this period"
-            ],
-            "rule": "groceries_5pct",
-            "promotion": null,
-            "stacks_with": null,
-            "support": {
-              "kind": "quoted",
-              "text": "9. Eligible Cardholders will, subject to eligibility, receive a 5% Rebate on Eligible Purchases made with Groceries Merchants, Petrol Merchants and/or Dining Merchants (each such category of Eligible Purchases, a \"Rebate Category\")",
-              "url": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf"
-            }
-          },
-          {
-            "what": "petrol",
-            "rate": 0.05,
-            "kind": "layer",
-            "detail": "",
-            "conditions": [
-              "the charge is petrol",
-              "the merchant category number is one of [5541]",
-              "you reached the minimum called 'month 600' this period"
-            ],
-            "rule": "petrol_5pct",
-            "promotion": null,
-            "stacks_with": null,
-            "support": {
-              "kind": "quoted",
-              "text": "9. Eligible Cardholders will, subject to eligibility, receive a 5% Rebate on Eligible Purchases made with Groceries Merchants, Petrol Merchants and/or Dining Merchants (each such category of Eligible Purchases, a \"Rebate Category\")",
-              "url": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf"
-            }
-          },
-          {
-            "what": "dining",
-            "rate": 0.05,
-            "kind": "layer",
-            "detail": "",
-            "conditions": [
-              "the charge is dining",
-              "you reached the minimum called 'month 600' this period"
-            ],
-            "rule": "dining_5pct",
-            "promotion": null,
-            "stacks_with": null,
-            "support": {
-              "kind": "quoted",
-              "text": "9. Eligible Cardholders will, subject to eligibility, receive a 5% Rebate on Eligible Purchases made with Groceries Merchants, Petrol Merchants and/or Dining Merchants (each such category of Eligible Purchases, a \"Rebate Category\")",
-              "url": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf"
-            }
-          },
-          {
-            "what": "everything else",
-            "rate": 0.0,
-            "kind": "base",
-            "detail": "",
-            "conditions": [],
-            "rule": null,
-            "stacks_with": null,
-            "promotion": null,
-            "support": {
-              "kind": "quoted",
-              "text": "9. Eligible Cardholders will, subject to eligibility, receive a 5% Rebate on Eligible Purchases made with Groceries Merchants, Petrol Merchants and/or Dining Merchants (each such category of Eligible Purchases, a \"Rebate Category\")",
-              "url": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf"
-            }
-          }
-        ],
-        "excluded": [
-          {
-            "what": "Bills and utilities",
-            "emoji": "\ud83d\udca1",
-            "detail": "Utilities (4900)"
-          },
-          {
-            "what": "Going out",
-            "emoji": "\ud83c\udfac",
-            "detail": "Government-Licensed On-Line Casinos (On-Line Gambling) (7801)"
-          },
-          {
-            "what": "Online spending",
-            "emoji": "\ud83d\udecd\ufe0f",
-            "detail": "Direct Marketing - Insurance Services (5960)"
-          },
-          {
-            "what": "Public transport and travel on the ground",
-            "emoji": "\ud83d\ude8c",
-            "detail": "Parking Lots, Garages (7523)"
-          },
-          {
-            "what": "Other",
-            "emoji": "\ud83e\uddfe",
-            "detail": "Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Miscellaneous General Services (7299) \u00b7 Advertising Services (7311) \u00b7 Cleaning and Maintenance (7349) \u00b7 Computer Programming (7372) \u00b7 Consulting, Public Relations (7392) \u00b7 Miscellaneous Business Services (7399) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Legal Services, Attorneys (8111) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Civic, Social, Fraternal Associations (8641) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Architectural/Surveying Services (8911) \u00b7 Accounting/Bookkeeping Services (8931) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405) \u00b7 category number 9754"
-          },
-          {
-            "what": "Cash, wallets and money movement",
-            "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6532 \u00b7 category number 6533 \u00b7 category number 6534 \u00b7 category number 6536 \u00b7 category number 6537 \u00b7 category number 6538 \u00b7 category number 6540 \u00b7 category number 6555 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
-          },
-          {
-            "what": "Charges described as",
-            "emoji": "",
-            "detail": "FOREX.COM \u00b7 GOOGLE ADS \u00b7 FACEBOOK ADS \u00b7 AMAZON WEB SERVICES \u00b7 MEDIA TRAFFIC AGENCY INC \u00b7 EZLINK \u00b7 TRANSITLINK \u00b7 NETS FLASHPAY \u00b7 YOUTRIP \u00b7 AXS \u00b7 PAYPAL \u00b7 SKR SKRILL.COM \u00b7 CARDUP \u00b7 SMOOVPAY \u00b7 IPAYMY \u00b7 EZ-LINK \u00b7 SKRILL \u00b7 SKR \u00b7 SKRSKILL.COM \u00b7 ATM"
-          },
-          {
-            "what": "Kinds of transaction",
-            "emoji": "",
-            "detail": "annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 tax payment \u00b7 wallet topup"
-          }
-        ],
-        "excluded_support": {
-          "kind": "quoted",
-          "text": "HSBC does not determine the merchant\u2019s MCC. For the avoidance of doubt, transactions made at merchants with the following MCCs will not earn Rebate.",
-          "detail": "doc2.txt",
-          "who": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/visa-platinum/terms-and-conditions-cash-rebate.pdf"
-        },
-        "highest_rate": 0.05,
-        "unit": "cashback_fraction"
-      },
-      "art": {
-        "file": "69d0d657257735d7c0a661c1332840f692b62acc70d7dbb6cbc02a32f3e091ac.jpg",
-        "source_url": "manual:69d0d657257735d7c0a661c1332840f692b62acc70d7dbb6cbc02a32f3e091ac.jpg",
-        "width": 1600,
-        "height": 900
-      }
     },
     {
       "id": "hsbc_live",
