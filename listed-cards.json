@@ -1,0 +1,54 @@
+{
+ "cards": [
+  {
+   "id": "dcs_decard_luminaries_visa",
+   "name": "DCS DeCard Luminaries Visa Card",
+   "bank": "DCS",
+   "network": "Visa",
+   "kind": "credit",
+   "url": "https://cards.dcscc.com/products",
+   "label": "Apply on DCS",
+   "why": "DCS states no earn rate in its terms; its help page lists US$ cashback tiers, which VerFi does not price."
+  },
+  {
+   "id": "dcs_decard_visa",
+   "name": "DCS DeCard Visa Card",
+   "bank": "DCS",
+   "network": "Visa",
+   "kind": "credit",
+   "url": "https://cards.dcscc.com/products",
+   "label": "Apply on DCS",
+   "why": "DCS states no standing earn rate for this card in its terms, so VerFi shows none."
+  },
+  {
+   "id": "dcs_decard_mastercard",
+   "name": "DCS DeCard Mastercard Card",
+   "bank": "DCS",
+   "network": "Mastercard",
+   "kind": "credit",
+   "url": "https://cards.dcscc.com/products",
+   "label": "Apply on DCS",
+   "why": "DCS states no standing earn rate for this card in its terms, so VerFi shows none."
+  },
+  {
+   "id": "dbs_takashimaya_debit",
+   "name": "DBS Takashimaya Debit Card",
+   "bank": "DBS",
+   "network": "",
+   "kind": "debit",
+   "url": "https://www.dbs.com.sg/personal/cards/cards-comparator.page",
+   "label": "See on DBS",
+   "why": "DBS states a voucher rebate only on its product page, not in a standing term, so VerFi does not price it."
+  },
+  {
+   "id": "dbs_travellah_debit",
+   "name": "DBS TravelLah! Debit Card",
+   "bank": "DBS",
+   "network": "",
+   "kind": "debit",
+   "url": "https://www.dbs.com.sg/personal/cards/cards-comparator.page",
+   "label": "See on DBS",
+   "why": "DBS states no earn rate for this card, so VerFi shows none."
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DB8d13SmBICc+2AXZGHXC3X4aHfZXcRKkbqT8b43fVk=' 'sha256-Um6jNotLfQ6UqfuEW/FgK9rp2+MJzfC5Ji3ptAW9i8M=' 'sha256-Rn2xqNrBOQVb70EjZA+C+wQFJIJYNfq/6G2i9NBJdng=' 'sha256-bbQnQBs7R7n669pLFHWN2JuxSfGrQrntVSp3AEbKCHA=' 'sha256-L+VgeZHUmpJNfkJ0UYj1fujVIkVRV2RB9BNLFGaKNvE=' 'sha256-bo7E/WhMNKBHKoCCjH5UUKvtjuC6ihXrcVIeV5DmzdI='; style-src 'unsafe-inline' 'self'; font-src 'self'; connect-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
+<meta charset="utf-8">
+<meta name="robots" content="noai, noimageai">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VerFi — A card with no published rate</title>
+<meta name="description" content="A Singapore card whose own terms state no earn rate. VerFi lists it, links to the bank, and shows no figure.">
+<style>
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); }
+  @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 100 800; font-display: swap; src: url("fonts/jetbrains-mono-latin.woff2") format("woff2"); }
+  @font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/instrument-serif-latin.woff2") format("woff2"); }
+  :root {
+    color-scheme: dark;
+    --bg: #050507; --fg: #FFFFFF; --soft: #D4D4DB; --muted: #8B8B95;
+    --line: rgba(255,255,255,.08); --line-2: rgba(255,255,255,.14);
+    --serif: "Instrument Serif", Georgia, serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --gutter: clamp(18px, 5vw, 80px);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0; color: var(--fg); font-family: var(--sans); font-size: 16px; line-height: 1.55; background: linear-gradient(180deg, #0D0D14 0%, #060609 50%, #09090E 100%); min-height: 100vh; }
+  a { color: inherit; text-decoration: none; }
+  [hidden] { display: none !important; }
+  .vf-topnav { position: fixed; top: 0; left: 0; right: 0; z-index: 30; height: 64px; display: grid; grid-template-columns: 1fr auto 1fr;
+    align-items: center; gap: 24px; padding: 0 var(--gutter); background: rgba(5,5,7,.72); border-bottom: 1px solid var(--line); }
+  .vf-topnav__brand { font-family: var(--serif); font-size: 28px; line-height: 1; }
+  .vf-topnav__links { display: flex; gap: 28px; justify-content: center; }
+  .vf-topnav__link { font-size: 14px; color: var(--soft); white-space: nowrap; }
+  .vf-topnav__link:hover, .vf-topnav__link--active { color: var(--fg); }
+  .vf-topnav__end { display: flex; justify-content: flex-end; }
+  @media (max-width: 760px) { .vf-topnav { grid-template-columns: auto 1fr; } .vf-topnav__links { justify-content: flex-end; gap: 16px; } .vf-topnav__end { display: none; } }
+  main { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 112px var(--gutter) 80px; }
+  .kicker { margin: 0 0 10px; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  h1 { margin: 0 0 24px; font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 5vw, 56px); line-height: 1.02; }
+  .face { width: min(340px, 100%); aspect-ratio: 1.586; border-radius: 16px; border: 1px solid var(--line-2); margin: 0 0 28px;
+    background: linear-gradient(135deg, #1A1A24, #0B0B10); display: flex; align-items: flex-end; padding: 16px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  .norate { margin: 0 0 12px; font-family: var(--serif); font-size: 28px; }
+  .why { margin: 0 0 28px; color: var(--soft); max-width: 60ch; }
+  .btn { display: inline-flex; align-items: center; height: 44px; padding: 0 22px; border-radius: 999px; background: #fff; color: #050507; font-size: 14px; font-weight: 500; }
+  .back { display: block; margin-top: 28px; font-size: 14px; color: var(--muted); }
+</style>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"></head>
+<body>
+<header class="vf-topnav">
+  <a class="vf-topnav__brand" href="./">Ver<i>Fi</i></a>
+  <nav class="vf-topnav__links vf-nav" aria-label="Primary">
+    <div class="vf-nav__menu is-section" data-section="credit-cards">
+      <a class="vf-topnav__link vf-nav__top" href="credit-cards.html" data-key="credit-cards">Credit cards</a>
+      <button class="vf-nav__caret" type="button" aria-expanded="false" aria-controls="vf-nav-cc" aria-label="Open the Credit cards menu">
+        <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="vf-nav__panel" id="vf-nav-cc">
+        <a class="vf-nav__sub" href="card.html" data-key="card" aria-current="page">
+          <span class="vf-nav__icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="5" y="9" width="20" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 6h18.5A2.5 2.5 0 0 1 29 8.5V19" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".55"/><rect x="8" y="12.5" width="4.5" height="3.4" rx=".8" fill="currentColor" opacity=".8"/></svg></span>
+          <span class="vf-nav__text"><b>All cards</b><span>The catalogue: every Singapore card and its rules</span></span>
+        </a>
+        <a class="vf-nav__sub" href="best-card.html" data-key="best-card">
+          <span class="vf-nav__icon" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="16" cy="16" r="5.2" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".6"/><circle cx="16" cy="16" r="1.7" fill="currentColor"/></svg></span>
+          <span class="vf-nav__text"><b>Find my best card</b><span>Who you are, how you spend: your top cards</span></span>
+        </a>
+        <a class="vf-nav__sub" href="compare.html" data-key="compare">
+          <span class="vf-nav__icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="11" width="15" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.3" transform="rotate(-8 11.5 16)"/><rect x="13" y="11" width="15" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".6" transform="rotate(8 20.5 16)"/><path d="M16 6v20" stroke="currentColor" stroke-width="1.1" stroke-dasharray="2 2.4" opacity=".55"/></svg></span>
+          <span class="vf-nav__text"><b>Compare cards</b><span>Up to three, side by side, on one month</span></span>
+        </a>
+        <a class="vf-nav__sub" href="check-a-shop.html" data-key="check-a-shop">
+          <span class="vf-nav__icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 13 8 7h16l3 6M5 13v12h22V13M5 13h22" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M9 25v-7h5v7M18 18h5v4h-5z" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".6"/><path d="M5 13c1.8 2 3.7 2 5.5 0 1.8 2 3.7 2 5.5 0 1.8 2 3.7 2 5.5 0 1.8 2 3.7 2 5.5 0" fill="none" stroke="currentColor" stroke-width="1.1" opacity=".55"/></svg></span>
+          <span class="vf-nav__text"><b>Check a shop</b><span>How a shop is filed, and which card pays most there</span></span>
+        </a>
+      </div>
+    </div>
+    <!-- Phones hide the right-hand slot, so Sign in rides in the links there (site-nav.css). -->
+    
+    
+  </nav>
+  <div class="vf-topnav__end"></div>
+  <script>
+  // Between pages (site-nav.css): which way the page moves. Forward slides in from
+  // the right; the browser's Back from the left. A browser without cross-page
+  // transitions gets the arrival animation on the page itself instead.
+  (function () {
+    if (!("onpagereveal" in window)) { document.documentElement.classList.add("vf-arrive"); return; }
+    window.addEventListener("pagereveal", function (e) {
+      if (!e.viewTransition) return;
+      var a = window.navigation && navigation.activation, back = false;
+      try { back = a && a.navigationType === "traverse" && a.from && a.entry && a.from.index > a.entry.index; } catch (err) { back = false; }
+      try { e.viewTransition.types.add(back ? "back" : "forward"); } catch (err) { /* types are newer than transitions */ }
+    });
+  })();
+  </script>
+  <script>
+  // Small motion shared by every product page (styles in site-nav.css).
+  // glide(box): one pill slides under whichever chip in `box` is pressed, so a
+  //   choice moves rather than jumps. The pill sits just before `box`, outside it,
+  //   so chips may be rebuilt freely; a toggle chip (one with aria-controls) keeps
+  //   its own look.
+  // count(el, text, from): `el` holds `text` at once (what tests and screen readers
+  //   read); on screen the figure runs from its old value to the new one.
+  (function () {
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)");
+    function calm() { return still && still.matches; }
+    function glide(box) {
+      if (!box || box.__glide) return;
+      var pill = document.createElement("span");
+      pill.className = "vf-glide__pill"; pill.setAttribute("aria-hidden", "true");
+      box.classList.add("vf-glide"); box.__glide = pill;
+      var placed = false, raf = 0;
+      function place() {
+        raf = 0;
+        if (pill.nextSibling !== box && box.parentNode) box.parentNode.insertBefore(pill, box);
+        var on = box.querySelector('.chip[aria-pressed="true"]:not([aria-controls])');
+        if (!on || !on.offsetWidth || on.offsetParent !== pill.offsetParent) { pill.classList.remove("is-on"); return; }
+        var animate = placed && pill.classList.contains("is-on") && !calm();
+        pill.classList.toggle("is-still", !animate);
+        pill.style.width = on.offsetWidth + "px"; pill.style.height = on.offsetHeight + "px";
+        pill.style.transform = "translate3d(" + on.offsetLeft + "px," + on.offsetTop + "px,0)";
+        if (!animate) void pill.offsetWidth;
+        pill.classList.add("is-on"); placed = true;
+      }
+      function soon() { if (!raf) raf = requestAnimationFrame(place); }
+      new MutationObserver(soon).observe(box, { childList: true, subtree: true, attributes: true, attributeFilter: ["aria-pressed"] });
+      if (window.ResizeObserver) new ResizeObserver(function () { placed = false; soon(); }).observe(box);
+      soon();
+    }
+    function parse(t) {
+      var m = /-?\d[\d,]*(?:\.(\d+))?/.exec(String(t || ""));
+      if (!m) return null;
+      return { n: Number(m[0].replace(/,/g, "")), dp: m[1] ? m[1].length : 0, pre: t.slice(0, m.index), post: t.slice(m.index + m[0].length) };
+    }
+    function count(el, text, from) {
+      if (!el) return;
+      // Interrupted mid-run, it carries on from the number on screen.
+      var old = from != null ? from : el.getAttribute("data-run") || el.textContent;
+      el.textContent = text;
+      if (el.__count) { cancelAnimationFrame(el.__count); el.__count = 0; el.classList.remove("vf-counting"); el.removeAttribute("data-run"); }
+      var a = parse(old), b = parse(text);
+      if (calm() || !a || !b || a.n === b.n || a.pre !== b.pre || a.post !== b.post || document.hidden) return;
+      var r = el.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight || !r.width) return;
+      // The clock starts on the first frame drawn, so work that follows the click
+      // (the rest of the page repainting) cannot eat the run.
+      var t0 = 0, ms = 520;
+      el.style.setProperty("--vf-run-color", getComputedStyle(el).color);
+      el.classList.add("vf-counting");
+      (function step() {
+        var now = performance.now();
+        if (!t0) t0 = now;
+        var k = Math.min(1, (now - t0) / ms), e = 1 - Math.pow(1 - k, 4), v = a.n + (b.n - a.n) * e;
+        el.setAttribute("data-run", b.pre + v.toLocaleString("en-SG", { minimumFractionDigits: b.dp, maximumFractionDigits: b.dp }) + b.post);
+        if (k < 1) el.__count = requestAnimationFrame(step);
+        else { el.__count = 0; el.classList.remove("vf-counting"); el.removeAttribute("data-run"); }
+      })();
+    }
+    window.VfMotion = { glide: glide, count: count };
+  })();
+  </script>
+  <script>
+  // A card's detail over the page you are on (Find my best card, Compare cards). A link to
+  // /card#/card/<id> opens the All cards sheet in a frame above the page, so the page's
+  // own state (answers, profile, shops, slots) is never left: Esc or the sheet's close
+  // brings you back. A modified click (new tab, new window) and a link the frame cannot
+  // serve still go where the link says. Owner 2026-10-31.
+  (function () {
+    var CARD = /^#\/card\/[\w-]+$/, box = null, opener = null, was = "";
+    function isCard(a) {
+      if (!a || !a.getAttribute) return false;
+      var raw = a.getAttribute("href") || "";
+      if (raw.indexOf("#/card/") < 0) return false;
+      var u; try { u = new URL(a.href, location.href); } catch (e) { return false; }
+      return u.origin === location.origin && CARD.test(u.hash) && /\/card(\.html)?$/.test(u.pathname);
+    }
+    function close() {
+      if (!box) return;
+      box.remove(); box = null; document.body.style.overflow = was;
+      if (opener && opener.focus) { try { opener.focus(); } catch (e) { /* gone */ } }
+      opener = null;
+    }
+    function open(href, from) {
+      if (box) close();
+      var u = new URL(href, location.href);
+      u.searchParams.set("embed", "1");
+      opener = from || null; was = document.body.style.overflow;
+      box = document.createElement("div");
+      box.className = "vf-cs"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-label", "Card details");
+      var f = document.createElement("iframe");
+      f.className = "vf-cs__frame"; f.title = "Card details"; f.src = u.pathname + u.search + u.hash;
+      f.addEventListener("load", function () { try { f.contentWindow.focus(); } catch (e) { /* cross-origin */ } });
+      box.appendChild(f); document.body.appendChild(box); document.body.style.overflow = "hidden";
+      try { f.focus(); } catch (e) { /* not yet */ }
+    }
+    window.addEventListener("message", function (e) {
+      if (e.origin === location.origin && e.data && e.data.vf === "close-card") close();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && box) { e.preventDefault(); close(); return; }
+      if (e.key === " " && isCard(document.activeElement) && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        e.preventDefault(); open(document.activeElement.href, document.activeElement);
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest("a");
+      if (!isCard(a)) return;
+      e.preventDefault(); open(a.href, a);
+    });
+    window.VfCardSheet = { open: open, close: close };
+  })();
+  </script>
+  <!-- A page you point at is fetched before you click, so it opens at once. -->
+  <script type="speculationrules">
+  {"prefetch": [{"where": {"and": [{"href_matches": "/*"}, {"not": {"href_matches": "/__none__/*"}}]}, "eagerness": "moderate"}]}
+  </script>
+  <script>
+  // The Credit cards menu: hover and keyboard focus open it with CSS alone;
+  // the caret opens it on touch, Escape and a click elsewhere close it.
+  (function () {
+    var menus = document.querySelectorAll(".vf-nav__menu");
+    function set(menu, open) {
+      menu.classList.toggle("is-open", open);
+      var b = menu.querySelector(".vf-nav__caret");
+      if (b) b.setAttribute("aria-expanded", String(open));
+    }
+    menus.forEach(function (menu) {
+      var caret = menu.querySelector(".vf-nav__caret");
+      caret.addEventListener("click", function (e) {
+        e.stopPropagation();
+        set(menu, !menu.classList.contains("is-open"));
+      });
+      menu.addEventListener("mouseleave", function () { menu.classList.remove("is-shut"); set(menu, false); });
+      menu.addEventListener("focusout", function (e) { if (!menu.contains(e.relatedTarget)) menu.classList.remove("is-shut"); });
+      menu.querySelectorAll(".vf-nav__panel a").forEach(function (a) {
+        a.addEventListener("click", function () { set(menu, false); });
+      });
+    });
+    // Escape closes a menu opened by hover, focus or tap; it stays shut until
+    // the pointer or focus leaves it.
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      menus.forEach(function (menu) {
+        var inside = menu.contains(document.activeElement);
+        set(menu, false);
+        menu.classList.add("is-shut");
+        if (inside) menu.querySelector(".vf-nav__caret").focus();
+      });
+    });
+    document.addEventListener("click", function (e) {
+      menus.forEach(function (menu) { if (!menu.contains(e.target)) set(menu, false); });
+    });
+  })();
+  </script>
+
+</header>
+<main>
+  <p class="kicker" id="l-kicker">Credit cards</p>
+  <h1 id="l-name">This card</h1>
+  <div class="face" id="l-face" aria-hidden="true"></div>
+  <p class="norate" id="l-norate">No rate published</p>
+  <p class="why" id="l-why"></p>
+  <a class="btn" id="l-apply" href="#" rel="noopener" hidden>See on the bank</a>
+  <a class="back" href="card.html">Back to every card</a>
+  <p class="why" id="l-missing" hidden>VerFi has no card by that name.</p>
+</main>
+<footer class="vf-footer-site" data-vf-footer>
+  <style>
+    .vf-page-note { max-width: var(--max, 1240px); margin: 0 auto; padding: 24px var(--gutter, 24px) 0; font-size: 12px; line-height: 1.5; color: var(--muted, #8b8b96); }
+    .vf-footer-site { position: relative; z-index: 1; border-top: 1px solid var(--line, rgba(255,255,255,.1)); clear: both; }
+    .vf-footer-site__row { max-width: var(--max, 1240px); margin: 0 auto; padding: 32px var(--gutter, 24px) 40px; display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+    .vf-footer-site__brand { font-family: var(--serif, Georgia, serif); font-size: 20px; line-height: 1; color: var(--muted, #8b8b96); }
+    .vf-footer-site__brand i { font-style: italic; }
+    .vf-footer-site__links { display: flex; gap: 24px; font-size: 13px; }
+    .vf-footer-site__links a { color: var(--muted, #8b8b96); text-decoration: none; }
+    .vf-footer-site__links a:hover { color: var(--fg, #f2f2f5); }
+    @media (max-width: 600px) { .vf-page-note { font-size: 14px; } .vf-footer-site__links { font-size: 14px; gap: 12px; } .vf-footer-site__links a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 6px; } .vf-footer-site__brand { display: inline-flex; align-items: center; min-height: 40px; min-width: 40px; } }
+  </style>
+  <p class="vf-page-note">Not financial advice. Rates are read from each bank&rsquo;s published terms; check the bank&rsquo;s current terms before applying.</p>
+  <div class="vf-footer-site__row">
+    <a class="vf-footer-site__brand" href="./" aria-label="VerFi home">Ver<i>Fi</i></a>
+    <nav class="vf-footer-site__links" aria-label="Footer"><a href="about.html">About</a><a href="card.html#/terms">Terms</a></nav>
+  </div>
+</footer>
+<script>
+var STATIC_LISTED = "listed-cards.json";
+(function () {
+  function $(id) { return document.getElementById(id); }
+  var id = new URLSearchParams(location.search).get("id");
+  fetch(STATIC_LISTED).then(function (r) { return r.json(); }).then(function (d) {
+    var c = (d.cards || []).filter(function (x) { return x.id === id; })[0];
+    if (!c) { $("l-norate").hidden = true; $("l-missing").hidden = false; return; }
+    document.title = "VerFi — " + c.name;
+    $("l-name").textContent = c.name;
+    $("l-kicker").textContent = c.bank + " · " + (c.network ? c.network + " " : "") + c.kind + " card";
+    $("l-face").textContent = c.bank + (c.network ? " · " + c.network : "");
+    $("l-why").textContent = c.why;
+    if (c.url) { $("l-apply").href = c.url; $("l-apply").textContent = c.label || "See on the bank"; $("l-apply").hidden = false; }
+  }).catch(function () { $("l-norate").hidden = true; $("l-missing").hidden = false; });
+})();
+</script>
+</body>
+</html>

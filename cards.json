@@ -9100,7 +9100,7 @@
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "AMAZE \u00b7 AXS \u00b7 AXS BizPay \u00b7 AXS PTE LTD \u00b7 BAGUS \u00b7 CANTINE \u00b7 EZLINK \u00b7 EZ-LINK \u00b7 PAYPAL \u00b7 RAZERPAY \u00b7 SAM \u00b7 SAM PAYMENTS \u00b7 SEDAP \u00b7 SGEBIZ \u00b7 SHOPEEPAY \u00b7 SINGAPORE E-BUSINESS \u00b7 SINGTEL DASH \u00b7 SMOOVPAY \u00b7 TRANSIT 3 \u00b7 YOUTRIP"
+            "detail": "AMAZE \u00b7 AXS \u00b7 AXS BizPay \u00b7 AXS PTE LTD \u00b7 BAGUS \u00b7 CANTINE \u00b7 EZLINK \u00b7 EZ-LINK \u00b7 PAYPAL *AXS PTE LTD \u00b7 RAZERPAY \u00b7 SAM \u00b7 SAM PAYMENTS \u00b7 SEDAP \u00b7 SGEBIZ \u00b7 SHOPEEPAY \u00b7 SINGAPORE E-BUSINESS \u00b7 SINGTEL DASH \u00b7 SMOOVPAY \u00b7 TRANSIT 3 \u00b7 YOUTRIP"
           },
           {
             "what": "Kinds of transaction",
@@ -9270,7 +9270,7 @@
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "AMAZE \u00b7 AXS \u00b7 AXS BizPay \u00b7 AXS PTE LTD \u00b7 BAGUS \u00b7 CANTINE \u00b7 EZLINK \u00b7 EZ-LINK \u00b7 PAYPAL \u00b7 RAZERPAY \u00b7 SAM \u00b7 SAM PAYMENTS \u00b7 SEDAP \u00b7 SGEBIZ \u00b7 SHOPEEPAY \u00b7 SINGAPORE E-BUSINESS \u00b7 SINGTEL DASH \u00b7 SMOOVPAY \u00b7 TRANSIT 3 \u00b7 YOUTRIP"
+            "detail": "AMAZE \u00b7 AXS \u00b7 AXS BizPay \u00b7 AXS PTE LTD \u00b7 BAGUS \u00b7 CANTINE \u00b7 EZLINK \u00b7 EZ-LINK \u00b7 PAYPAL *AXS PTE LTD \u00b7 RAZERPAY \u00b7 SAM \u00b7 SAM PAYMENTS \u00b7 SEDAP \u00b7 SGEBIZ \u00b7 SHOPEEPAY \u00b7 SINGAPORE E-BUSINESS \u00b7 SINGTEL DASH \u00b7 SMOOVPAY \u00b7 TRANSIT 3 \u00b7 YOUTRIP"
           },
           {
             "what": "Kinds of transaction",
@@ -16691,35 +16691,22 @@
       "calculation": [
         {
           "n": 1,
-          "kind": "gate",
-          "do": "Check the minimum: yearly spend 1200",
-          "formula": "S$1,200.00 of spending in membership_year",
-          "note": "if this is not reached, the rates below do not apply",
-          "lines": [],
-          "support": {
-            "kind": "quoted",
-            "text": "To qualify for a yearly Rebate of 26 VICOM$ to redeem for VICOM services, a \nminimum card spend of S$1,200 a year is required.",
-            "detail": "doc1.txt",
-            "who": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Vicom%20Credit%20Card%20TCs%20(Final).pdf"
-          }
-        },
-        {
-          "n": 2,
           "kind": "multiply",
           "do": "Multiply what you spent by its rate",
           "formula": "",
           "note": "",
           "lines": [
             {
-              "what": "everything else",
-              "rate": "0%",
+              "what": "any charge",
+              "rate": "1 points per S$1",
               "gives": "",
               "conditions": []
             },
             {
-              "what": "any charge",
-              "rate": "a flat sum",
-              "gives": "a flat S$26.00"
+              "what": "everything else",
+              "rate": "0 points per S$1",
+              "gives": "",
+              "conditions": []
             }
           ],
           "support": {
@@ -16730,7 +16717,7 @@
           }
         },
         {
-          "n": 3,
+          "n": 2,
           "kind": "cost",
           "do": "Subtract what the card costs you",
           "formula": "annual fee spread over the months held, plus any foreign currency fee",
@@ -16748,6 +16735,21 @@
         "bands": [],
         "rates": [
           {
+            "what": "any charge",
+            "rate": 1.0,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [],
+            "rule": "club_rewards_1_point",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "6. Under the CRP, only every S$1.00 spending as defined in Rule (4) & (5) herein in any statement month during the promotion period by the CM and processed by DCS will be awarded one Club Reward point (\"Point\").",
+              "url": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
+            }
+          },
+          {
             "what": "everything else",
             "rate": 0.0,
             "kind": "base",
@@ -16758,37 +16760,36 @@
             "promotion": null,
             "support": {
               "kind": "quoted",
-              "text": "To qualify for a yearly Rebate of 26 VICOM$ to redeem for VICOM services, a \nminimum card spend of S$1,200 a year is required.",
-              "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Vicom%20Credit%20Card%20TCs%20(Final).pdf"
-            }
-          },
-          {
-            "what": "any charge",
-            "rate": null,
-            "kind": "flat",
-            "detail": "a flat S$26.00",
-            "conditions": [
-              "you reached the minimum called 'yearly spend 1200' this period"
-            ],
-            "rule": "yearly_rebate_26",
-            "promotion": null,
-            "stacks_with": null,
-            "support": {
-              "kind": "quoted",
-              "text": "To qualify for a yearly Rebate of 26 VICOM$ to redeem for VICOM services, a \nminimum card spend of S$1,200 a year is required.",
-              "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Vicom%20Credit%20Card%20TCs%20(Final).pdf"
+              "text": "6. Under the CRP, only every S$1.00 spending as defined in Rule (4) & (5) herein in any statement month during the promotion period by the CM and processed by DCS will be awarded one Club Reward point (\"Point\").",
+              "url": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
             }
           }
         ],
-        "excluded": [],
+        "excluded": [
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Betting/Casino Gambling (7995)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AXS \u00b7 DCA$H \u00b7 EFC \u00b7 ESSO FLEET \u00b7 LTA \u00b7 READYCA$H \u00b7 ROAD TAX \u00b7 SINGAPORE POST \u00b7 TMP \u00b7 TRAVEL MANAGEMENT PLAN \u00b7 VICOM"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 fee \u00b7 late payment charge \u00b7 instalment \u00b7 cash advance \u00b7 balance transfer \u00b7 quasi cash \u00b7 reversal"
+          }
+        ],
         "excluded_support": {
-          "kind": "none",
-          "text": "",
-          "detail": "",
-          "who": ""
+          "kind": "quoted",
+          "text": "4. For the purpose of computing the Club Rewards point eligibility of the CM based on such CM\u0092s spendings, the following charges and/or fees and/or entries as reflected in the monthly SOA for the promotion period shall not be classified as spendings of the CM: i) Charges incurred under the Travel Management Plan (\"TMP\"). ii) Entrance and/or subscription and/or renewal fees. iii) Service charges and/or late payment charges. iv) All disputed charges unresolved as at DCS\u0092s processing date of the monthly SOA during the promotion period. v) All debit and credit journal entries. vi) Casino/access charges and/or cheque encashing charges. vii) Stolen/lost/fraud Card charges. viii) AXS bill payments. ix) Road Tax payment. x) All transactions at LTA. xi) All transactions at Singapore Post. xii) 0% Interest-free Installment Payment Plan. xiii) ReadyCA$H. xiv) DCA$H xv) Balance Transfer xvi) Cobrand Card transactions at the respective cobrand/affiliated outlets. xvii) Cash advance withdrawals at Mustafa with the DCS Mustafa Card. xviii) SME Corporate Card Accounts. xix) Transactions made with Esso Fleet Card (EFC).",
+          "detail": "doc2.txt",
+          "who": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
         },
-        "highest_rate": 0.0,
-        "unit": "cashback_fraction"
+        "highest_rate": 1.0,
+        "unit": "points_per_dollar"
       },
       "art": {
         "file": "cde4f19e069a90bd0f7894a396072e965fd05ec7651e31207c1398c651a17118.png",
@@ -16830,35 +16831,22 @@
       "calculation": [
         {
           "n": 1,
-          "kind": "gate",
-          "do": "Check the minimum: yearly spend 1200",
-          "formula": "S$1,200.00 of spending in membership_year",
-          "note": "if this is not reached, the rates below do not apply",
-          "lines": [],
-          "support": {
-            "kind": "quoted",
-            "text": "To qualify for a yearly Rebate of 26 VICOM$ to redeem for VICOM services, a \nminimum card spend of S$1,200 a year is required.",
-            "detail": "doc1.txt",
-            "who": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Vicom%20Credit%20Card%20TCs%20(Final).pdf"
-          }
-        },
-        {
-          "n": 2,
           "kind": "multiply",
           "do": "Multiply what you spent by its rate",
           "formula": "",
           "note": "",
           "lines": [
             {
-              "what": "everything else",
-              "rate": "0%",
+              "what": "any charge",
+              "rate": "1 points per S$1",
               "gives": "",
               "conditions": []
             },
             {
-              "what": "any charge",
-              "rate": "a flat sum",
-              "gives": "a flat S$26.00"
+              "what": "everything else",
+              "rate": "0 points per S$1",
+              "gives": "",
+              "conditions": []
             }
           ],
           "support": {
@@ -16869,7 +16857,7 @@
           }
         },
         {
-          "n": 3,
+          "n": 2,
           "kind": "cost",
           "do": "Subtract what the card costs you",
           "formula": "annual fee spread over the months held, plus any foreign currency fee",
@@ -16887,6 +16875,21 @@
         "bands": [],
         "rates": [
           {
+            "what": "any charge",
+            "rate": 1.0,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [],
+            "rule": "club_rewards_1_point",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "6. Under the CRP, only every S$1.00 spending as defined in Rule (4) & (5) herein in any statement month during the promotion period by the CM and processed by DCS will be awarded one Club Reward point (\"Point\").",
+              "url": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
+            }
+          },
+          {
             "what": "everything else",
             "rate": 0.0,
             "kind": "base",
@@ -16897,37 +16900,36 @@
             "promotion": null,
             "support": {
               "kind": "quoted",
-              "text": "To qualify for a yearly Rebate of 26 VICOM$ to redeem for VICOM services, a \nminimum card spend of S$1,200 a year is required.",
-              "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Vicom%20Credit%20Card%20TCs%20(Final).pdf"
-            }
-          },
-          {
-            "what": "any charge",
-            "rate": null,
-            "kind": "flat",
-            "detail": "a flat S$26.00",
-            "conditions": [
-              "you reached the minimum called 'yearly spend 1200' this period"
-            ],
-            "rule": "yearly_rebate_26",
-            "promotion": null,
-            "stacks_with": null,
-            "support": {
-              "kind": "quoted",
-              "text": "To qualify for a yearly Rebate of 26 VICOM$ to redeem for VICOM services, a \nminimum card spend of S$1,200 a year is required.",
-              "url": "https://cards.dcscc.com/dcscc/v2/pdf/DCS%20Vicom%20Credit%20Card%20TCs%20(Final).pdf"
+              "text": "6. Under the CRP, only every S$1.00 spending as defined in Rule (4) & (5) herein in any statement month during the promotion period by the CM and processed by DCS will be awarded one Club Reward point (\"Point\").",
+              "url": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
             }
           }
         ],
-        "excluded": [],
+        "excluded": [
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Betting/Casino Gambling (7995)"
+          },
+          {
+            "what": "Charges described as",
+            "emoji": "",
+            "detail": "AXS \u00b7 DCA$H \u00b7 EFC \u00b7 ESSO FLEET \u00b7 LTA \u00b7 READYCA$H \u00b7 ROAD TAX \u00b7 SINGAPORE POST \u00b7 TMP \u00b7 TRAVEL MANAGEMENT PLAN \u00b7 VICOM"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "annual fee \u00b7 fee \u00b7 late payment charge \u00b7 instalment \u00b7 cash advance \u00b7 balance transfer \u00b7 quasi cash \u00b7 reversal"
+          }
+        ],
         "excluded_support": {
-          "kind": "none",
-          "text": "",
-          "detail": "",
-          "who": ""
+          "kind": "quoted",
+          "text": "4. For the purpose of computing the Club Rewards point eligibility of the CM based on such CM\u0092s spendings, the following charges and/or fees and/or entries as reflected in the monthly SOA for the promotion period shall not be classified as spendings of the CM: i) Charges incurred under the Travel Management Plan (\"TMP\"). ii) Entrance and/or subscription and/or renewal fees. iii) Service charges and/or late payment charges. iv) All disputed charges unresolved as at DCS\u0092s processing date of the monthly SOA during the promotion period. v) All debit and credit journal entries. vi) Casino/access charges and/or cheque encashing charges. vii) Stolen/lost/fraud Card charges. viii) AXS bill payments. ix) Road Tax payment. x) All transactions at LTA. xi) All transactions at Singapore Post. xii) 0% Interest-free Installment Payment Plan. xiii) ReadyCA$H. xiv) DCA$H xv) Balance Transfer xvi) Cobrand Card transactions at the respective cobrand/affiliated outlets. xvii) Cash advance withdrawals at Mustafa with the DCS Mustafa Card. xviii) SME Corporate Card Accounts. xix) Transactions made with Esso Fleet Card (EFC).",
+          "detail": "doc4.txt",
+          "who": "https://dcscc.com/en/clubrewards/tnc_cr.asp"
         },
-        "highest_rate": 0.0,
-        "unit": "cashback_fraction"
+        "highest_rate": 1.0,
+        "unit": "points_per_dollar"
       },
       "art": {
         "file": "cde4f19e069a90bd0f7894a396072e965fd05ec7651e31207c1398c651a17118.png",
@@ -20022,7 +20024,7 @@
           "lines": [
             {
               "what": "any charge",
-              "rate": "2%",
+              "rate": "8%",
               "gives": "",
               "conditions": [
                 "you spent at least S$500.00 this period",
@@ -20050,13 +20052,13 @@
         {
           "n": 3,
           "kind": "cap",
-          "do": "Cap it: tiered month 50",
-          "formula": "at most S$50.00 of cashback, each calendar month",
+          "do": "Cap it: tiered month 80",
+          "formula": "at most S$80.00 of cashback, each calendar month",
           "note": "",
           "lines": [],
           "support": {
             "kind": "quoted",
-            "text": "0.50% 2% S$50",
+            "text": "0.50% 8% \n \nS$80",
             "detail": "doc1.txt",
             "who": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/singapore/download/2025/dualcurrency_tc.pdf"
           }
@@ -20098,19 +20100,19 @@
         "rates": [
           {
             "what": "any charge",
-            "rate": 0.02,
+            "rate": 0.08,
             "kind": "layer",
             "detail": "",
             "conditions": [
               "you spent at least S$500.00 this period",
               "you reached 'qualifying month' in 3 periods running"
             ],
-            "rule": "tiered_above_500_2pct",
+            "rule": "tiered_above_500_8pct",
             "promotion": null,
             "stacks_with": null,
             "support": {
               "kind": "quoted",
-              "text": "0.50% 2% S$50",
+              "text": "0.50% 8% \n \nS$80",
               "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/singapore/download/2025/dualcurrency_tc.pdf"
             }
           },
@@ -20187,7 +20189,7 @@
           "detail": "doc1.txt",
           "who": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/singapore/download/2025/dualcurrency_tc.pdf"
         },
-        "highest_rate": 0.02,
+        "highest_rate": 0.08,
         "unit": "cashback_fraction"
       },
       "art": {
@@ -20230,11 +20232,34 @@
       "calculation": [
         {
           "n": 1,
+          "kind": "gate",
+          "do": "Check the minimum: qualifying month",
+          "formula": "S$500.01 of spending in each calendar month",
+          "note": "if this is not reached, the rates below do not apply",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "1.3 Tiered Cashback: Cardmembers who spend more than S$500 for three (3) consecutive months \nwithin the Promotion Period will be entitled to earn up ",
+            "detail": "doc1.txt",
+            "who": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/singapore/download/2025/dualcurrency_tc.pdf"
+          }
+        },
+        {
+          "n": 2,
           "kind": "multiply",
           "do": "Multiply what you spent by its rate",
           "formula": "",
           "note": "",
           "lines": [
+            {
+              "what": "any charge",
+              "rate": "8%",
+              "gives": "",
+              "conditions": [
+                "you spent at least S$500.00 this period",
+                "you reached 'qualifying month' in 3 periods running"
+              ]
+            },
             {
               "what": "the first S$500.00",
               "rate": "0.5%",
@@ -20254,7 +20279,21 @@
           }
         },
         {
-          "n": 2,
+          "n": 3,
+          "kind": "cap",
+          "do": "Cap it: tiered month 60",
+          "formula": "at most S$60.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "Visa  \nCredit Card \nS$30 \nS$40 \nS$60",
+            "detail": "doc1.txt",
+            "who": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/singapore/download/2025/dualcurrency_tc.pdf"
+          }
+        },
+        {
+          "n": 4,
           "kind": "cost",
           "do": "Subtract what the card costs you",
           "formula": "annual fee spread over the months held, plus any foreign currency fee",
@@ -20288,6 +20327,24 @@
           }
         ],
         "rates": [
+          {
+            "what": "any charge",
+            "rate": 0.08,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "you spent at least S$500.00 this period",
+              "you reached 'qualifying month' in 3 periods running"
+            ],
+            "rule": "tiered_above_500_8pct",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "0.50% 8% \n \nS$80",
+              "url": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/singapore/download/2025/dualcurrency_tc.pdf"
+            }
+          },
           {
             "what": "any charge",
             "rate": 0.005,
@@ -20361,7 +20418,7 @@
           "detail": "doc1.txt",
           "who": "https://v.icbc.com.cn/userfiles/resources/icbc/haiwai/singapore/download/2025/dualcurrency_tc.pdf"
         },
-        "highest_rate": 0.005,
+        "highest_rate": 0.08,
         "unit": "cashback_fraction"
       },
       "art": {
@@ -22489,115 +22546,6 @@
         "source_url": "manual:maybank_horizon_visa_signature.png",
         "width": 366,
         "height": 231
-      }
-    },
-    {
-      "id": "maybank_duo_platinum_mastercard",
-      "name": "Maybank DUO Platinum Mastercard",
-      "bank": "Maybank",
-      "type": "credit_card",
-      "provenance": "draft",
-      "machine_drafted": false,
-      "completeness": "partial",
-      "documents": [
-        {
-          "file": "doc1.txt",
-          "source_url": "https://www.maybank2u.com.sg/iwov-resources/sg/pdf/cards/duo-tnc.pdf",
-          "chars": 9932
-        }
-      ],
-      "calculation": [
-        {
-          "n": 1,
-          "kind": "multiply",
-          "do": "Multiply what you spent by its rate",
-          "formula": "",
-          "note": "",
-          "lines": [
-            {
-              "what": "everything else",
-              "rate": "0%",
-              "gives": "",
-              "conditions": []
-            }
-          ],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        },
-        {
-          "n": 2,
-          "kind": "cost",
-          "do": "Subtract what the card costs you",
-          "formula": "annual fee spread over the months held, plus any foreign currency fee",
-          "note": "annual fees are not charged unless you tick the box",
-          "lines": [],
-          "support": {
-            "kind": "none",
-            "text": "",
-            "detail": "",
-            "who": ""
-          }
-        }
-      ],
-      "rate_map": {
-        "bands": [],
-        "rates": [
-          {
-            "what": "everything else",
-            "rate": 0.0,
-            "kind": "base",
-            "detail": "",
-            "conditions": [],
-            "rule": null,
-            "stacks_with": null,
-            "promotion": null,
-            "support": {
-              "kind": "quoted",
-              "text": "\n[Valid till 31 July 2025] Maybank DUO Platinum Mastercard 1.5% Foreign Spend Cashback, 5% Petrol \nCashback and TREATS Points Programme Terms and Conditions \n ",
-              "url": "https://www.maybank2u.com.sg/iwov-resources/sg/pdf/cards/duo-tnc.pdf"
-            }
-          }
-        ],
-        "excluded": [
-          {
-            "what": "Cash, wallets and money movement",
-            "emoji": "\ud83d\udeab",
-            "detail": "Financial Institutions (6012) \u00b7 Non-FI, Money Orders (6051) \u00b7 category number 6540"
-          },
-          {
-            "what": "Charges described as",
-            "emoji": "",
-            "detail": "EZ LINK PTE LTD (FEVO) \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 EZLINKS.COM \u00b7 EZ LINK TRANSPORT \u00b7 EZ-LINK (IMAGINE CARD) \u00b7 EZ-LINK EZ-RELOAD (ATU) \u00b7 BANC DE BINARY \u00b7 BANCDEBINARY.COM \u00b7 FLASHPAY ATU \u00b7 MB * MONEYBOOKERS.COM \u00b7 NETS \u00b7 eNETS \u00b7 AXS \u00b7 SAM \u00b7 NETS VCASHCARD \u00b7 OANDA ASIA PAC \u00b7 PAYPAL* BIZCONSULTA \u00b7 PAYPAL* CAPITALROYA \u00b7 SKR*Skrill.com \u00b7 SKR*XGLOBALMARKETS.COM* \u00b7 SKYFX.COM \u00b7 TRANSIT \u00b7 TRANSITLINK \u00b7 TRANSIT LINK \u00b7 WWW.IGMARKETS.COM.SG \u00b7 WWW.PLUS500.CO.UK \u00b7 WWW.MYEZLINK.COM.SG \u00b7 YOUTRIP"
-          },
-          {
-            "what": "Kinds of transaction",
-            "emoji": "",
-            "detail": "cash advance \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 annual fee \u00b7 reversal \u00b7 refund \u00b7 wallet topup \u00b7 quasi cash \u00b7 fee"
-          },
-          {
-            "what": "Merchant groups",
-            "emoji": "",
-            "detail": "government institutions \u00b7 insurance companies \u00b7 brokerages \u00b7 gambling \u00b7 non profit organisations"
-          }
-        ],
-        "excluded_support": {
-          "kind": "quoted",
-          "text": "The following transactions will be excluded from Cashback and TREATS Points \nissuance (\u201cExcluded Transactions\u201d) mentioned in these Terms and Conditions \n \no NETS and eNETS transactions \no Payments made to government institutions and services (court cases, fines, \nbail and bonds, tax payment, postal services, parking lots and garages, \nintra-government purchases and any other government services not \nclassified here) \no Betting or gambling transactions \no Brokerage/securities transactions \no Charitable, Religious and Political Organisations \no Payment to insurance \no Transactions classified under the following Merchant Category Codes (\u201cMCC\u201d): \n\uf0b7 Financial Institutions \u2013 Merchandise, Services, and Debt Repayment (MCC \n6012) \n\uf0b7 Non-Financial Institutions \u2013 Foreign Currency, Non-Fiat Currency(for \nexample: Cryptocurrency), Money Orders (Not Money Transfer), \n \nInformation is updated and correct as at 30 June 2025 \nMaybank Singapore Limited (UEN: 201804195C) \nAccount Funding (not Stored Value Load), Travelers Cheques, and \nDebt Repayment (MCC6051) \n\uf0b7 Non-Financial Institutions \u2013 Stored Value Card Purchase/Load (MCC6540) \no Transactions made via AXS and  SAM \no FlexiCash, FlexiPay, 0% Interest Instalment Plans, funds transfers, cash advances, \nfinance charges, late payment charges, annual fees, reversals, Interest charges, \nany other miscellaneous charges charged by the Cardmember, or payment of \nfunds to prepaid accounts listed below. The following examples are not \nexhaustive and Maybank reserves the right to amend the list from time to time \nwithout giving prior notice or reason to any party:  \n \n \n\uf0b7 EZ LINK PTE LTD (FEVO) \n\uf0b7 EZ Link \n\uf0b7 EZ\u2010LINK* \n\uf0b7 EZLINK \n\uf0b7 EZ\u2010Link \n\uf0b7 EzLink \n\uf0b7 EZLINKS.COM \n\uf0b7 EZ Link transport \n\uf0b7 EZ\u2010LINK (IMAGINE CARD) \n\uf0b7 EZ\u2010Link EZ\u2010Reload (ATU) \n\uf0b7 BANC DE BINARY \n\uf0b7 BANCDEBINARY.COM \n\uf0b7 Flashpay ATU \n\uf0b7 MB * MONEYBOOKERS.COM \n\uf0b7 NETS VCASHCARD \n\uf0b7 OANDA ASIA PAC* \n\uf0b7 PAYPAL* BIZCONSULTA \n\uf0b7 PAYPAL* CAPITALROYA \n\uf0b7 SKR*Skrill.com \n\uf0b7 SKR*xglobalmarkets.com* \n\uf0b7 SKYFX.COM* \n\uf0b7 TRANSIT* \n\uf0b7 TRANSITLINK* \n\uf0b7 TRANSIT LINK* \n\uf0b7 WWW.IGMARKETS.COM.S\nG \n\uf0b7 WWW.PLUS500.CO.UK \n\uf0b7 WWW.MYEZLINK.COM.SG \n\uf0b7 YOUTRIP* ",
-          "detail": "doc1.txt",
-          "who": "https://www.maybank2u.com.sg/iwov-resources/sg/pdf/cards/duo-tnc.pdf"
-        },
-        "highest_rate": 0.0,
-        "unit": "cashback_fraction"
-      },
-      "art": {
-        "file": "f378a5b34836f292e09edaa5619697d0483238cb845a2b2dba1ffbea318e559b.png",
-        "source_url": "manual:maybank_duo_platinum_mastercard.png",
-        "width": 360,
-        "height": 226
       }
     },
     {
@@ -31869,6 +31817,11 @@
           "file": "doc5.txt",
           "source_url": "https://trustbank.sg/freedom-credit-card/",
           "chars": 3429
+        },
+        {
+          "file": "doc6.txt",
+          "source_url": "https://images.ctfassets.net/qje1q22sway2/5pc0Bj513kLNqReyZEQDLm/137bcfa1825920a3d4a8a0b2645687a2/Freedom_Card_KFS_5.png",
+          "chars": 1629
         }
       ],
       "calculation": [
@@ -31881,9 +31834,17 @@
           "lines": [
             {
               "what": "everything else",
-              "rate": "0%",
+              "rate": "1.5%",
               "gives": "",
               "conditions": []
+            },
+            {
+              "what": "foreign currency",
+              "rate": "0.5%",
+              "gives": "",
+              "conditions": [
+                "the charge is foreign currency"
+              ]
             }
           ],
           "support": {
@@ -31913,7 +31874,7 @@
         "rates": [
           {
             "what": "everything else",
-            "rate": 0.0,
+            "rate": 0.015,
             "kind": "base",
             "detail": "",
             "conditions": [],
@@ -31922,8 +31883,25 @@
             "promotion": null,
             "support": {
               "kind": "quoted",
-              "text": "3. Eligible Spend means Local Eligible Spend and Foreign Eligible Spend. Local Eligible Spend refers to all Visa transactions on your Freedom credit card in Singapore Dollars, and where the transaction is processed in Singapore, excluding ineligible transactions. Foreign Eligible Spend refers to all Visa transactions made on your Freedom credit card that are not in Singapore Dollars, or where the transaction is processed outside of Singapore (including transactions that are converted into Singapore dollars via Dynamic Currency Conversion (DCC)), excluding ineligible transactions.",
-              "url": "https://trustbank.sg/legal/trust-freedom-credit-card-key-facts-sheet/"
+              "text": "Local Eligible Spend\nForeign Eligible Spend\nRate\n1.5%\n0.5%",
+              "url": "https://images.ctfassets.net/qje1q22sway2/5pc0Bj513kLNqReyZEQDLm/137bcfa1825920a3d4a8a0b2645687a2/Freedom_Card_KFS_5.png"
+            }
+          },
+          {
+            "what": "foreign currency",
+            "rate": 0.005,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is foreign currency"
+            ],
+            "rule": "foreign_eligible_spend_half_percent",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "Local Eligible Spend\nForeign Eligible Spend\nRate\n1.5%\n0.5%",
+              "url": "https://images.ctfassets.net/qje1q22sway2/5pc0Bj513kLNqReyZEQDLm/137bcfa1825920a3d4a8a0b2645687a2/Freedom_Card_KFS_5.png"
             }
           }
         ],
@@ -31970,7 +31948,7 @@
           "detail": "doc3.txt",
           "who": "https://trustbank.sg/legal/trust-freedom-credit-card-product-terms/"
         },
-        "highest_rate": 0.0,
+        "highest_rate": 0.015,
         "unit": "cashback_fraction"
       },
       "art": null
@@ -35948,6 +35926,90 @@
         },
         {
           "n": 3,
+          "kind": "cap",
+          "do": "Cap it: cap solitaire beauty wellness 1350",
+          "formula": "at most S$2,700.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "with each Preferred Rewards Category capped at 1,350 UNI$ (which is equivalent to S$750 spent)",
+            "detail": "doc4.txt",
+            "who": "https://www.uob.com.sg/assets/pdfs/ladys-cards-tcs.pdf"
+          }
+        },
+        {
+          "n": 4,
+          "kind": "cap",
+          "do": "Cap it: cap solitaire dining 1350",
+          "formula": "at most S$2,700.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "with each Preferred Rewards Category capped at 1,350 UNI$ (which is equivalent to S$750 spent)",
+            "detail": "doc4.txt",
+            "who": "https://www.uob.com.sg/assets/pdfs/ladys-cards-tcs.pdf"
+          }
+        },
+        {
+          "n": 5,
+          "kind": "cap",
+          "do": "Cap it: cap solitaire entertainment 1350",
+          "formula": "at most S$2,700.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "with each Preferred Rewards Category capped at 1,350 UNI$ (which is equivalent to S$750 spent)",
+            "detail": "doc4.txt",
+            "who": "https://www.uob.com.sg/assets/pdfs/ladys-cards-tcs.pdf"
+          }
+        },
+        {
+          "n": 6,
+          "kind": "cap",
+          "do": "Cap it: cap solitaire family 1350",
+          "formula": "at most S$2,700.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "with each Preferred Rewards Category capped at 1,350 UNI$ (which is equivalent to S$750 spent)",
+            "detail": "doc4.txt",
+            "who": "https://www.uob.com.sg/assets/pdfs/ladys-cards-tcs.pdf"
+          }
+        },
+        {
+          "n": 7,
+          "kind": "cap",
+          "do": "Cap it: cap solitaire fashion 1350",
+          "formula": "at most S$2,700.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "with each Preferred Rewards Category capped at 1,350 UNI$ (which is equivalent to S$750 spent)",
+            "detail": "doc4.txt",
+            "who": "https://www.uob.com.sg/assets/pdfs/ladys-cards-tcs.pdf"
+          }
+        },
+        {
+          "n": 8,
+          "kind": "cap",
+          "do": "Cap it: cap solitaire transport 1350",
+          "formula": "at most S$2,700.00 of cashback, each calendar month",
+          "note": "",
+          "lines": [],
+          "support": {
+            "kind": "quoted",
+            "text": "with each Preferred Rewards Category capped at 1,350 UNI$ (which is equivalent to S$750 spent)",
+            "detail": "doc4.txt",
+            "who": "https://www.uob.com.sg/assets/pdfs/ladys-cards-tcs.pdf"
+          }
+        },
+        {
+          "n": 9,
           "kind": "cost",
           "do": "Subtract what the card costs you",
           "formula": "annual fee spread over the months held, plus any foreign currency fee",
