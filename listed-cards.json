@@ -49,6 +49,76 @@
    "url": "https://www.dbs.com.sg/personal/cards/cards-comparator.page",
    "label": "See on DBS",
    "why": "DBS states no earn rate for this card, so VerFi shows none."
+  },
+  {
+   "id": "hsbc_debit",
+   "name": "HSBC Debit Card",
+   "bank": "HSBC",
+   "network": "Visa",
+   "kind": "debit",
+   "url": "https://www.hsbc.com.sg/debit-cards/",
+   "label": "See on HSBC",
+   "why": "HSBC states no earn rate for this card, so VerFi shows none."
+  },
+  {
+   "id": "hsbc_everyday_global_debit",
+   "name": "HSBC Everyday Global Debit Card",
+   "bank": "HSBC",
+   "network": "Visa",
+   "kind": "debit",
+   "url": "https://www.hsbc.com.sg/debit-card/products/everyday-global/",
+   "label": "See on HSBC",
+   "why": "HSBC's account page still states a cashback on this card's spend, but its notices say the Everyday+ Rewards programme behind it was to conclude on 30 November 2026, so VerFi shows no rate."
+  },
+  {
+   "id": "citi_debit",
+   "name": "Citi Debit Mastercard",
+   "bank": "CITI",
+   "network": "Mastercard",
+   "kind": "debit",
+   "url": "https://citibank.com.sg/personal-banking/debit-card",
+   "label": "See on Citi",
+   "why": "Citi states no standing earn rate for this card, only offers at participating merchants, so VerFi shows none."
+  },
+  {
+   "id": "icbc_unionpay_kylin_debit",
+   "name": "ICBC UnionPay Kylin Dual Currency Debit Card",
+   "bank": "ICBC",
+   "network": "UnionPay",
+   "kind": "debit",
+   "url": "https://singapore.icbc.com.cn/en/column/1438058793715253346.html",
+   "label": "See on ICBC",
+   "why": "ICBC states no earn rate for this card, so VerFi shows none."
+  },
+  {
+   "id": "icbc_unionpay_dual_debit",
+   "name": "ICBC UnionPay Dual Currency Debit Card",
+   "bank": "ICBC",
+   "network": "UnionPay",
+   "kind": "debit",
+   "url": "https://singapore.icbc.com.cn/en/column/1438059017468788759.html",
+   "label": "See on ICBC",
+   "why": "ICBC states no earn rate for this card, so VerFi shows none."
+  },
+  {
+   "id": "icbc_visa_dual_debit",
+   "name": "ICBC VISA Dual Currency Debit Card",
+   "bank": "ICBC",
+   "network": "Visa",
+   "kind": "debit",
+   "url": "https://singapore.icbc.com.cn/en/column/1438059017535897635.html",
+   "label": "See on ICBC",
+   "why": "ICBC states no earn rate for this card, so VerFi shows none."
+  },
+  {
+   "id": "sc_bonussaver_debit",
+   "name": "SC Bonus$aver World Mastercard Debit Card",
+   "bank": "SC",
+   "network": "Mastercard",
+   "kind": "debit",
+   "url": "https://www.sc.com/sg/save/current-accounts/bonussaver/",
+   "label": "See on SC",
+   "why": "SC states no earn rate for this debit card, so VerFi shows none."
   }
  ]
 }

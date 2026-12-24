@@ -488,19 +488,44 @@
         ],
         "excluded": [
           {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
+          },
+          {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
             "detail": "Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Civic, Social, Fraternal Associations (8641) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Membership Organizations (8699)"
           },
           {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 category number 6540"
+          },
+          {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 PAY + POINTS \u00b7 MEMBERSHIP REWARDS POINT \u00b7 MEMBERSHIP REWARDS POINTS \u00b7 SINGPOST \u00b7 SAM KIOSK \u00b7 INSURANCE \u00b7 SPC \u00b7 BUS/MRT \u00b7 BUS \u00b7 MRT \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 UTILITIES \u00b7 POLYCLINIC"
+            "detail": "TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 PAY + POINTS \u00b7 MEMBERSHIP REWARDS POINT \u00b7 MEMBERSHIP REWARDS POINTS \u00b7 SINGPOST \u00b7 SAM KIOSK \u00b7 INSURANCE \u00b7 SPC \u00b7 BUS/MRT \u00b7 BUS \u00b7 MRT \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 UTILITIES \u00b7 POLYCLINIC \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
             "detail": "annual fee \u00b7 balance transfer \u00b7 bill payment \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 tax refund \u00b7 wallet topup"
+          },
+          {
+            "what": "Merchant groups",
+            "emoji": "",
+            "detail": "insurance companies \u00b7 utilities"
           }
         ],
         "excluded_support": {
@@ -719,7 +744,7 @@
           {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
-            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Taxicabs/Limousines (4121) \u00b7 Bus Lines (4131) \u00b7 Tolls/Bridge Fees (4784)"
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
           },
           {
             "what": "Other",
@@ -729,12 +754,12 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Insurance Underwriting, Premiums (6300)"
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "ATU TRANSIT \u00b7 BUS MRT \u00b7 BUS/MRT \u00b7 CITYLINK BUS \u00b7 EZ LINK \u00b7 EZ LINK PTE LTD \u00b7 EZ LINK PTE LTD (FEVO) \u00b7 EZ-LINK (IMAGINE CARD) \u00b7 EZ-LINK PTE LTD SINGAPORE \u00b7 EZ-LINK TOP-UP KIOSK \u00b7 EZLINK \u00b7 EZLINKS.COM \u00b7 FLASHPAY \u00b7 GRABPAY \u00b7 HIGHFLYER POINT \u00b7 HIGHFLYER POINTS \u00b7 KRISFLYER \u00b7 MRT TRAIN TICKET \u00b7 SHOPEEPAY \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM \u00b7 SINGPOST \u00b7 SMRT BUS \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 TRACER BUS \u00b7 TRANSIT LINK \u00b7 TRANSIT LINK PL \u00b7 TRANSITLINK \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC"
+            "detail": "SPC \u00b7 SAM KIOSK \u00b7 SAM KIOSKS \u00b7 ATU TRANSIT \u00b7 BUS MRT \u00b7 BUS/MRT \u00b7 CITYLINK BUS \u00b7 EZ LINK \u00b7 EZ LINK PTE LTD \u00b7 EZ LINK PTE LTD (FEVO) \u00b7 EZ-LINK (IMAGINE CARD) \u00b7 EZ-LINK PTE LTD SINGAPORE \u00b7 EZ-LINK TOP-UP KIOSK \u00b7 EZLINK \u00b7 EZLINKS.COM \u00b7 FLASHPAY \u00b7 GRABPAY \u00b7 HIGHFLYER POINT \u00b7 HIGHFLYER POINTS \u00b7 KRISFLYER \u00b7 MRT TRAIN TICKET \u00b7 SHOPEEPAY \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM \u00b7 SINGPOST \u00b7 SMRT BUS \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 TRACER BUS \u00b7 TRANSIT LINK \u00b7 TRANSIT LINK PL \u00b7 TRANSITLINK \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGAPORE POST"
           },
           {
             "what": "Kinds of transaction",
@@ -891,14 +916,44 @@
         ],
         "excluded": [
           {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
+          },
+          {
+            "what": "Other",
+            "emoji": "\ud83e\uddfe",
+            "detail": "Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Civic, Social, Fraternal Associations (8641) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Membership Organizations (8699)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 category number 6540"
+          },
+          {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "BUS \u00b7 BUS/MRT \u00b7 GRABPAY \u00b7 INSURANCE \u00b7 MEMBERSHIP REWARDS POINT \u00b7 MEMBERSHIP REWARDS POINTS \u00b7 MRT \u00b7 PAY + POINTS \u00b7 POLYCLINIC \u00b7 SAM KIOSK \u00b7 SHOPEEPAY \u00b7 SINGPOST \u00b7 SPC \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 UTILITIES"
+            "detail": "BUS \u00b7 BUS/MRT \u00b7 GRABPAY \u00b7 INSURANCE \u00b7 MEMBERSHIP REWARDS POINT \u00b7 MEMBERSHIP REWARDS POINTS \u00b7 MRT \u00b7 PAY + POINTS \u00b7 POLYCLINIC \u00b7 SAM KIOSK \u00b7 SHOPEEPAY \u00b7 SINGPOST \u00b7 SPC \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 UTILITIES \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Institute of Mental Health \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
             "detail": "annual fee \u00b7 balance transfer \u00b7 bill payment \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 tax refund \u00b7 wallet topup"
+          },
+          {
+            "what": "Merchant groups",
+            "emoji": "",
+            "detail": "insurance companies \u00b7 utilities"
           }
         ],
         "excluded_support": {
@@ -1132,7 +1187,7 @@
           {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
-            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Taxicabs/Limousines (4121) \u00b7 Bus Lines (4131) \u00b7 Tolls/Bridge Fees (4784)"
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
           },
           {
             "what": "Other",
@@ -1142,12 +1197,12 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Insurance Underwriting, Premiums (6300)"
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "ATU TRANSIT \u00b7 BUS MRT \u00b7 BUS/MRT \u00b7 CITYLINK BUS \u00b7 EZ LINK \u00b7 EZ LINK PTE LTD \u00b7 EZ LINK PTE LTD (FEVO) \u00b7 EZ-LINK (IMAGINE CARD) \u00b7 EZ-LINK PTE LTD SINGAPORE \u00b7 EZ-LINK TOP-UP KIOSK \u00b7 EZLINK \u00b7 EZLINKS.COM \u00b7 FLASHPAY \u00b7 GRABPAY \u00b7 HIGHFLYER POINT \u00b7 HIGHFLYER POINTS \u00b7 KRISFLYER \u00b7 MRT TRAIN TICKET \u00b7 SHOPEEPAY \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM \u00b7 SINGPOST \u00b7 SMRT BUS \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 TRACER BUS \u00b7 TRANSIT LINK \u00b7 TRANSIT LINK PL \u00b7 TRANSITLINK \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC"
+            "detail": "SPC \u00b7 SAM KIOSK \u00b7 SAM KIOSKS \u00b7 ATU TRANSIT \u00b7 BUS MRT \u00b7 BUS/MRT \u00b7 CITYLINK BUS \u00b7 EZ LINK \u00b7 EZ LINK PTE LTD \u00b7 EZ LINK PTE LTD (FEVO) \u00b7 EZ-LINK (IMAGINE CARD) \u00b7 EZ-LINK PTE LTD SINGAPORE \u00b7 EZ-LINK TOP-UP KIOSK \u00b7 EZLINK \u00b7 EZLINKS.COM \u00b7 FLASHPAY \u00b7 GRABPAY \u00b7 HIGHFLYER POINT \u00b7 HIGHFLYER POINTS \u00b7 KRISFLYER \u00b7 MRT TRAIN TICKET \u00b7 SHOPEEPAY \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM \u00b7 SINGPOST \u00b7 SMRT BUS \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 TRACER BUS \u00b7 TRANSIT LINK \u00b7 TRANSIT LINK PL \u00b7 TRANSITLINK \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGAPORE POST"
           },
           {
             "what": "Kinds of transaction",
@@ -1452,12 +1507,12 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Insurance Underwriting, Premiums (6300)"
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "BUS/MRT \u00b7 GRABPAY \u00b7 KRISFLYER \u00b7 SHOPEEPAY \u00b7 SINGAPORE PETROLEUM \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 ATU TRANSIT \u00b7 BUS MRT \u00b7 CITYLINK BUS \u00b7 EZ LINK \u00b7 EZ LINK PTE LTD \u00b7 EZ LINK PTE LTD (FEVO) \u00b7 EZ-LINK (IMAGINE CARD) \u00b7 EZ-LINK PTE LTD SINGAPORE \u00b7 EZ-LINK TOP-UP KIOSK \u00b7 EZLINK \u00b7 EZLINKS.COM \u00b7 FLASHPAY \u00b7 HIGHFLYER POINT \u00b7 HIGHFLYER POINTS \u00b7 MRT TRAIN TICKET \u00b7 SIMPLYGO \u00b7 SMRT BUS \u00b7 TRACER BUS \u00b7 TRANSIT LINK \u00b7 TRANSIT LINK PL \u00b7 TRANSITLINK \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC"
+            "detail": "BUS/MRT \u00b7 GRABPAY \u00b7 KRISFLYER \u00b7 SHOPEEPAY \u00b7 SINGAPORE PETROLEUM \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 ATU TRANSIT \u00b7 BUS MRT \u00b7 CITYLINK BUS \u00b7 EZ LINK \u00b7 EZ LINK PTE LTD \u00b7 EZ LINK PTE LTD (FEVO) \u00b7 EZ-LINK (IMAGINE CARD) \u00b7 EZ-LINK PTE LTD SINGAPORE \u00b7 EZ-LINK TOP-UP KIOSK \u00b7 EZLINK \u00b7 EZLINKS.COM \u00b7 FLASHPAY \u00b7 HIGHFLYER POINT \u00b7 HIGHFLYER POINTS \u00b7 MRT TRAIN TICKET \u00b7 SIMPLYGO \u00b7 SMRT BUS \u00b7 TRACER BUS \u00b7 TRANSIT LINK \u00b7 TRANSIT LINK PL \u00b7 TRANSITLINK \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 SPC \u00b7 SAM KIOSK \u00b7 SAM KIOSKS \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGAPORE POST"
           },
           {
             "what": "Kinds of transaction",
@@ -1752,7 +1807,7 @@
           {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
-            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131) \u00b7 Tolls/Bridge Fees (4784)"
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
           },
           {
             "what": "Other",
@@ -1762,12 +1817,12 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 category number 6540"
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "BUS/MRT \u00b7 BUS MRT \u00b7 SIMPLYGO \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 SMRT BUS \u00b7 TRANSIT LINK \u00b7 MRT TRAIN TICKET \u00b7 ATU TRANSIT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 SINGAPORE PETROLEUM \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 KRISFLYER \u00b7 SHOPEE PAY \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC"
+            "detail": "BUS/MRT \u00b7 BUS MRT \u00b7 SIMPLYGO \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 SMRT BUS \u00b7 TRANSIT LINK \u00b7 MRT TRAIN TICKET \u00b7 ATU TRANSIT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 SINGAPORE PETROLEUM \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 KRISFLYER \u00b7 SHOPEE PAY \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 SPC \u00b7 SAM KIOSK \u00b7 SAM KIOSKS \u00b7 SINGAPORE POST"
           },
           {
             "what": "Kinds of transaction",
@@ -1782,7 +1837,7 @@
         ],
         "excluded_support": {
           "kind": "asserted",
-          "text": "These earn no KrisFlyer miles. BY TRANSACTION TYPE: cash advances and other cash services (b) and Express Cash (c), the pair the mapping carries as cash_advance AND quasi_cash - quasi-cash being the scheme's own class for cash-equivalent purchases (money orders, gaming chips and the like), which no statement prints by either doc's word but which is not a 'purchase of goods or services' either; finance charges - including Line of Credit charges and Credit Card interest charges (f); dishonoured-cheque charges (e), a `fee` or an unknown label; late payment and collection charges (g); tax refunds from overseas purchases (h); balance transfers (i); instalment plans (j); annual card fees (k); bill payments made through SingPost (m); stored-value loads and wallet top-ups (q). BY CATEGORY NUMBER: 4111 local transport, 4112 passenger rail, 4131 bus lines and 4784 tolls, for public transit (p); 4900 for utilities (r); 5960 direct-marketing insurance and 6300 insurance underwriting (n); 8211/8220/8241/8244/8249/8299 education, and 8398/8641/8651/8661 non-profit and charitable with 8699 membership organisations, for education and other non-profit purposes (t). BY DESCRIPTOR: 'BUS/MRT' (p); traveller's cheques (d); SingPost and its SAM channels (m); SPC service stations (o); GrabPay and ShopeePay wallet top-ups (q), and the clause's own load words from its 'stored value card purchase / load / top-ups' limb, TOPUP, TOP UP, LOAD and RELOAD, with MCC 6540 the stored-value load code (RULINGS 4502; the same carriage DR-175 gave amex_singapore_airlines_pps_club for the identical list; adjudication 2026-10-28, S3-462); KrisFlyer miles top-up purchases (l), on the KRISFLYER needle the corpus's other two Singapore Airlines co-brands carry for this same list; and the public/restructured hospitals, polyclinics and other public/restructured healthcare institutions (s), named one by one on the list owner decisions B1525/B1527 produced for the co-branded Business card, which reads this same doc5 page.",
+          "text": "These earn no KrisFlyer miles. BY TRANSACTION TYPE: cash advances and other cash services (b) and Express Cash (c), the pair the mapping carries as cash_advance AND quasi_cash - quasi-cash being the scheme's own class for cash-equivalent purchases (money orders, gaming chips and the like), which no statement prints by either doc's word but which is not a 'purchase of goods or services' either; finance charges - including Line of Credit charges and Credit Card interest charges (f); dishonoured-cheque charges (e), a `fee` or an unknown label; late payment and collection charges (g); tax refunds from overseas purchases (h); balance transfers (i); instalment plans (j); annual card fees (k); bill payments made through SingPost (m); stored-value loads and wallet top-ups (q). BY CATEGORY NUMBER: 4111 local transport, 4112 passenger rail and 4131 bus lines, for public transit (p); 4900 for utilities (r); 5960 direct-marketing insurance and 6300 insurance underwriting (n); 8211/8220/8241/8244/8249/8299 education, and 8398/8641/8651/8661 non-profit and charitable with 8699 membership organisations, for education and other non-profit purposes (t). BY DESCRIPTOR: 'BUS/MRT' (p); traveller's cheques (d); SingPost and its SAM channels (m); SPC service stations (o); GrabPay and ShopeePay wallet top-ups (q), and the clause's own load words from its 'stored value card purchase / load / top-ups' limb, TOPUP, TOP UP, LOAD and RELOAD, with MCC 6540 the stored-value load code (RULINGS 4502; the same carriage DR-175 gave amex_singapore_airlines_pps_club for the identical list; adjudication 2026-10-28, S3-462); KrisFlyer miles top-up purchases (l), on the KRISFLYER needle the corpus's other two Singapore Airlines co-brands carry for this same list; and the public/restructured hospitals, polyclinics and other public/restructured healthcare institutions (s), named one by one on the list owner decisions B1525/B1527 produced for the co-branded Business card, which reads this same doc5 page.",
           "detail": "doc5 section 1, headed 'For American Express (R) Singapore Airlines Credit Cards', is Amex's own non-eligible-purchases list for THIS card family, captured from go.amex/sgexclusions, and it names each class by its WORDS - 'Cash Advance and other cash services', 'Payments to utilities merchants', 'Transactions relating to education and other non-profit purposes (including charitable donations)'. IT STATES NO MCC NUMBER ANYWHERE, so the codes above are the corpus's existing mapping from those words to scheme codes, not a transcription: rules/groups.py glosses 4900 as 'Payments for utilities (this includes but is not limited to electric, gas, heating oil, sanitary and water utility bill payments)', and the 82xx and 83xx/86xx bands are its education and charitable bands. That is why this block is ASSERTED with a source rather than cited: an ExclusionSet may carry an evidence object or an assertion and never both, and the bank's page gives no code to cite. The DESCRIPTOR NEEDLES for public transit beyond the clause's own 'BUS/MRT' are carried from amex_singapore_airlines_business, the corpus's existing reading of this same page for a co-brand in the same family; each is a brand a Singapore transit charge prints, and a needle that is too broad can only make the cardholder pay LESS, the direction owner ruling #1 permits. ONE ITEM OF THE LIST IS STILL NOT MODELLED AT ALL and is named in blocked_on: (a) charges billed prior to the Enrolment Date. (e) 'Charges for dishonoured cheques' needs no exclusion of its own: doc1 calls the charge a fee ('We may charge a handling fee for any dishonoured payment order'), so a row typed `fee` is barred by the txn_types list above, and a row carrying a label the TxnType enum does not know is unearnable outright by engine ruling S44(b) - measured, a S$100 charge typed dishonoured_cheque paid 0.00 before and after this edit. THE READER'S QUASI-CASH POINT, ANSWERED. The reader is right that the WORD quasi-cash is invented here - neither doc1 nor doc5 prints it, nor casino, money order or gaming - but the MEMBER is not an invention that should be removed, because removing it can only overstate: doc1 awards miles 'only ... for eligible purchases of goods or services at American Express merchants' (doc1.txt[3823:4030], VERBATIM True), and a quasi-cash transaction - the scheme's own class for cash-equivalent purchases such as money orders and gaming chips (rules/enums.py, TxnType.QUASI_CASH) - is not a purchase of goods or services, so barring it pays 0.00 where the terms award nothing (measured: S$100 at CASINO CHIP PURCHASE, MCC 7995, typed quasi_cash paid 0.00 before and after this edit) and un-barring it would pay 1.1 on that class. Both sibling co-brands carry the same member for this same doc5 page (amex_singapore_airlines_business and amex_singapore_airlines_krisflyer_ascend, both of which carry the member; the _ascend card's _txn_type_notes records the (b)/(c) -> cash_advance/quasi_cash mapping). THE (l) AND (s) NEEDLES, AND WHERE THEY COME FROM. (l) is barred by KRISFLYER, the needle the corpus's other two Singapore Airlines co-brands carry for this same list (amex_singapore_airlines_business and amex_singapore_airlines_krisflyer_ascend), and no paying category on THIS card collides with it: the co-brand's own merchants print SINGAPORE AIRLINES, SQ AIRLINES, SINGAPOREAIR, SCOOT, KRISSHOP, PELAGO and GRAB, and none contains the token KRISFLYER. (s) is barred by NAME: owner decisions B1525/B1527 (2026-10-07) removed MCC 8062 from the co-branded Business card - it bars EVERY hospital, private and non-profit included, and the clause bars only the public/restructured ones - and in its place NAMED the public institutions from the Ministry of Health, SingHealth and NUHS lists; this card copies that list whole, and it is why the earlier claim here that (s) 'names no merchant a statement prints' was WRONG and is withdrawn. A public institution whose descriptor is not on the list still earns 1.1 here (the residual is named in blocked_on as merchant_scoped_exclusion_code), and a needle that is too broad can only make the cardholder pay LESS, the direction owner ruling #1 permits. MCC 4121 (taxicabs and limousines) is ALSO deliberately absent, though amex_singapore_airlines_business carries it: THIS card's own terms grant 2 mpd on 'Grab Singapore transactions on the Grab mobile application', a Grab ride posts at 4121, and a taxicab is not public transit by train or bus - MEASURED, a S$100 GRAB charge at 4121 paid 0 miles until 4121 came out of this list.",
           "who": "deepseek-v4.1-flash (device bd_mbp, task ON-09) on 2026-10-12"
         },
@@ -2106,7 +2161,7 @@
           {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
-            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131) \u00b7 Tolls/Bridge Fees (4784)"
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
           },
           {
             "what": "Other",
@@ -2116,12 +2171,12 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 category number 6540"
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "BUS/MRT \u00b7 BUS MRT \u00b7 SIMPLYGO \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 SMRT BUS \u00b7 TRANSIT LINK \u00b7 MRT TRAIN TICKET \u00b7 ATU TRANSIT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 SINGAPORE PETROLEUM \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 KRISFLYER \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY"
+            "detail": "BUS/MRT \u00b7 BUS MRT \u00b7 SIMPLYGO \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 SMRT BUS \u00b7 TRANSIT LINK \u00b7 MRT TRAIN TICKET \u00b7 ATU TRANSIT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 SINGAPORE PETROLEUM \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 KRISFLYER \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 SPC \u00b7 SAM KIOSK \u00b7 SAM KIOSKS \u00b7 SINGAPORE POST"
           },
           {
             "what": "Kinds of transaction",
@@ -2136,7 +2191,7 @@
         ],
         "excluded_support": {
           "kind": "asserted",
-          "text": "These earn no KrisFlyer miles. BY TRANSACTION TYPE: cash advances and other cash services (b) and Express Cash (c), the pair the mapping carries as cash_advance AND quasi_cash - quasi-cash being the scheme's own class for cash-equivalent purchases (money orders, gaming chips and the like), which no statement prints by either doc's word but which is not a 'purchase of goods or services' either; finance charges - including Line of Credit charges and Credit Card interest charges (f); dishonoured-cheque charges (e), a `fee` or an unknown label; late payment and collection charges (g); tax refunds from overseas purchases (h); balance transfers (i); instalment plans (j); annual card fees (k); bill payments made through SingPost (m); stored-value loads and wallet top-ups (q). BY CATEGORY NUMBER: 4111 local transport, 4112 passenger rail, 4131 bus lines and 4784 tolls, for public transit (p); 4900 for utilities (r); 6540 stored-value load, for wallet loads (q); 5960 direct-marketing insurance and 6300 insurance underwriting (n); 8211/8220/8241/8244/8249/8299 education, and 8398/8641/8651/8661 non-profit and charitable with 8699 membership organisations, for education and other non-profit purposes (t). BY DESCRIPTOR: 'BUS/MRT' (p); traveller's cheques (d); SingPost and its SAM channels (m); SPC service stations (o); the load markers the clause prints - TOPUP, TOP UP, LOAD and RELOAD - and its named wallets GrabPay, ShopeePay and Shopee Pay, for wallet loads (q); KrisFlyer miles top-up purchases (l), on the KRISFLYER needle the corpus's other two Singapore Airlines co-brands carry for this same list; and the public/restructured hospitals, polyclinics and other public/restructured healthcare institutions (s), named one by one on the list owner decisions B1525/B1527 produced for the co-branded Business card, which reads this same doc2 page.",
+          "text": "These earn no KrisFlyer miles. BY TRANSACTION TYPE: cash advances and other cash services (b) and Express Cash (c), the pair the mapping carries as cash_advance AND quasi_cash - quasi-cash being the scheme's own class for cash-equivalent purchases (money orders, gaming chips and the like), which no statement prints by either doc's word but which is not a 'purchase of goods or services' either; finance charges - including Line of Credit charges and Credit Card interest charges (f); dishonoured-cheque charges (e), a `fee` or an unknown label; late payment and collection charges (g); tax refunds from overseas purchases (h); balance transfers (i); instalment plans (j); annual card fees (k); bill payments made through SingPost (m); stored-value loads and wallet top-ups (q). BY CATEGORY NUMBER: 4111 local transport, 4112 passenger rail and 4131 bus lines, for public transit (p); 4900 for utilities (r); 6540 stored-value load, for wallet loads (q); 5960 direct-marketing insurance and 6300 insurance underwriting (n); 8211/8220/8241/8244/8249/8299 education, and 8398/8641/8651/8661 non-profit and charitable with 8699 membership organisations, for education and other non-profit purposes (t). BY DESCRIPTOR: 'BUS/MRT' (p); traveller's cheques (d); SingPost and its SAM channels (m); SPC service stations (o); the load markers the clause prints - TOPUP, TOP UP, LOAD and RELOAD - and its named wallets GrabPay, ShopeePay and Shopee Pay, for wallet loads (q); KrisFlyer miles top-up purchases (l), on the KRISFLYER needle the corpus's other two Singapore Airlines co-brands carry for this same list; and the public/restructured hospitals, polyclinics and other public/restructured healthcare institutions (s), named one by one on the list owner decisions B1525/B1527 produced for the co-branded Business card, which reads this same doc2 page.",
           "detail": "doc2 section 1, headed 'For American Express (R) Singapore Airlines Credit Cards', is Amex's own non-eligible-purchases list for THIS card family - the very page doc1 sends the reader to twice, by name ('Please visit go.amex/sgexclusions for a full list of non -eligible purchases or transactions'). It names each class by its WORDS and states NO MCC NUMBER ANYWHERE, so the codes above are the corpus's existing mapping from those words to scheme codes and not a transcription. That is why this block is ASSERTED with a source rather than cited: an ExclusionSet may carry an evidence object or an assertion and never both. THIS PAGE IS BYTE-FOR-BYTE THE ONE THE FAMILY'S OTHER CARDS CITE (sha256 c228cd1bc86a7cef6ff37d92bd1a91bc42d2446a7c0f7dae38349c35d69e42f1, 'Updated 21 August 2025'), so the mapping and the needles are carried across rather than re-derived. ONE DELIBERATE DIFFERENCE FROM THE KRISFLYER SIBLING: MCC 4121 (taxicabs and limousines) is absent there because a Grab ride posts at 4121 and that card pays 2 on Grab; THIS card has no Grab rule at all, and clause (p) bars only 'public transit in Singapore, including transactions on public trains and buses', so 4121 stays out here too and for the same reason - barring it would take miles off a charge the clause does not bar. MCC 8062 stays out: it would bar every hospital, private and non-profit alike, where clause (s) bars only the public/restructured ones, so the public institutions are carried by NAME instead, one by one, from the list owner decisions B1525/B1527 produced for the co-branded Business card, which reads this same page. ONE ITEM OF THE LIST IS NOT MODELLED AT ALL and is named in blocked_on: (a) charges billed prior to the Enrolment Date. (e) 'Charges for dishonoured cheques' needs no exclusion of its own: a row typed `fee` is barred by the txn_types list above, and a row carrying a label the TxnType enum does not know is unearnable outright by engine ruling S44(b). A needle that is too broad can only make the cardholder pay LESS, the direction owner ruling #1 permits.",
           "who": "deepseek-v4.1-flash (device bd_mbp, task NC-04) on 2026-10-21"
         },
@@ -2460,7 +2515,7 @@
           {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
-            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131) \u00b7 Tolls/Bridge Fees (4784)"
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
           },
           {
             "what": "Other",
@@ -2470,12 +2525,12 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Insurance Underwriting, Premiums (6300)"
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "BUS/MRT \u00b7 BUS MRT \u00b7 SIMPLYGO \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 SMRT BUS \u00b7 TRANSIT LINK \u00b7 MRT TRAIN TICKET \u00b7 ATU TRANSIT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 SINGAPORE PETROLEUM \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 KRISFLYER \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC"
+            "detail": "BUS/MRT \u00b7 BUS MRT \u00b7 SIMPLYGO \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 SMRT BUS \u00b7 TRANSIT LINK \u00b7 MRT TRAIN TICKET \u00b7 ATU TRANSIT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 SINGPOST \u00b7 SPC SERVICE STATION \u00b7 SPC SERVICE STATIONS \u00b7 SINGAPORE PETROLEUM \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 KRISFLYER \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 POLYCLINIC \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 SPC \u00b7 SAM KIOSK \u00b7 SAM KIOSKS \u00b7 SINGAPORE POST"
           },
           {
             "what": "Kinds of transaction",
@@ -2490,7 +2545,7 @@
         ],
         "excluded_support": {
           "kind": "asserted",
-          "text": "These earn no KrisFlyer miles. BY TRANSACTION TYPE: cash advances and other cash services (b) and Express Cash (c), carried as cash_advance AND quasi_cash - quasi-cash being the scheme's own class for cash-equivalent purchases, which no statement prints by either document's word but which is not a 'purchase of goods or services' either; finance charges - including Line of Credit charges and Credit Card interest charges (f); dishonoured-cheque charges (e); late payment and collection charges (g); tax refunds from overseas purchases (h); balance transfers (i); instalment plans (j); annual card fees (k); bill payments made through SingPost (m); stored-value loads and wallet top-ups (q). BY CATEGORY NUMBER: 4111 local transport, 4112 passenger rail, 4131 bus lines and 4784 tolls, for public transit (p); 4900 for utilities (r); 5960 direct-marketing insurance and 6300 insurance underwriting (n); 8211/8220/8241/8244/8249/8299 education, and 8398/8641/8651/8661 non-profit and charitable with 8699 membership organisations, for education and other non-profit purposes (t). BY DESCRIPTOR: 'BUS/MRT' (p); traveller's cheques (d); SingPost and its SAM channels (m); SPC service stations (o); GrabPay and ShopeePay wallet top-ups (q).",
+          "text": "These earn no KrisFlyer miles. BY TRANSACTION TYPE: cash advances and other cash services (b) and Express Cash (c), carried as cash_advance AND quasi_cash - quasi-cash being the scheme's own class for cash-equivalent purchases, which no statement prints by either document's word but which is not a 'purchase of goods or services' either; finance charges - including Line of Credit charges and Credit Card interest charges (f); dishonoured-cheque charges (e); late payment and collection charges (g); tax refunds from overseas purchases (h); balance transfers (i); instalment plans (j); annual card fees (k); bill payments made through SingPost (m); stored-value loads and wallet top-ups (q). BY CATEGORY NUMBER: 4111 local transport, 4112 passenger rail and 4131 bus lines, for public transit (p); 4900 for utilities (r); 6540 stored-value load, for wallet loads (q); 5960 direct-marketing insurance and 6300 insurance underwriting (n); 8211/8220/8241/8244/8249/8299 education, and 8398/8641/8651/8661 non-profit and charitable with 8699 membership organisations, for education and other non-profit purposes (t). BY DESCRIPTOR: 'BUS/MRT' (p); traveller's cheques (d); SingPost and its SAM channels (m); SPC service stations (o); GrabPay and ShopeePay wallet top-ups (q).",
           "detail": "doc2 section 1, headed 'For American Express (R) Singapore Airlines Credit Cards', is Amex's own non-eligible-purchases list for THIS card family and it names each class by its WORDS - 'Cash Advance and other cash services', 'Payments to utilities merchants', 'Transactions relating to education and other non-profit purposes (including charitable donations)'. IT STATES NO MCC NUMBER ANYWHERE, so the codes above are the corpus's existing mapping from those words to scheme codes, not a transcription. The mapping is the one the sibling amex_singapore_airlines_krisflyer card already carries for this same document, and the document is byte-identical to the one that card cites (sha256 c228cd1b...) - this draft re-uses it rather than re-deriving it.",
           "who": "NC-05 drafter (bd_mbp, model deepseek-v4.1-flash), 2026-10-21 on 2026-10-21"
         },
@@ -2617,19 +2672,44 @@
         ],
         "excluded": [
           {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
+          },
+          {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
             "detail": "Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Civic, Social, Fraternal Associations (8641) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Membership Organizations (8699)"
           },
           {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 category number 6540"
+          },
+          {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "BUS/MRT \u00b7 GRABPAY \u00b7 INSURANCE \u00b7 PAY + POINTS \u00b7 MEMBERSHIP REWARDS POINT \u00b7 MEMBERSHIP REWARDS POINTS \u00b7 POLYCLINIC \u00b7 SAM KIOSK \u00b7 SHOPEEPAY \u00b7 SINGPOST \u00b7 SPC \u00b7 UTILITIES \u00b7 BUS \u00b7 MRT \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Institute of Mental Health \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES"
+            "detail": "BUS/MRT \u00b7 GRABPAY \u00b7 INSURANCE \u00b7 PAY + POINTS \u00b7 MEMBERSHIP REWARDS POINT \u00b7 MEMBERSHIP REWARDS POINTS \u00b7 POLYCLINIC \u00b7 SAM KIOSK \u00b7 SHOPEEPAY \u00b7 SINGPOST \u00b7 SPC \u00b7 UTILITIES \u00b7 BUS \u00b7 MRT \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Institute of Mental Health \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
             "detail": "annual fee \u00b7 balance transfer \u00b7 bill payment \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 refund \u00b7 wallet topup"
+          },
+          {
+            "what": "Merchant groups",
+            "emoji": "",
+            "detail": "insurance companies \u00b7 utilities"
           }
         ],
         "excluded_support": {
@@ -2915,9 +2995,29 @@
         ],
         "excluded": [
           {
+            "what": "Bills and utilities",
+            "emoji": "\ud83d\udca1",
+            "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Online spending",
+            "emoji": "\ud83d\udecd\ufe0f",
+            "detail": "Direct Marketing - Insurance Services (5960)"
+          },
+          {
+            "what": "Public transport and travel on the ground",
+            "emoji": "\ud83d\ude8c",
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131)"
+          },
+          {
+            "what": "Cash, wallets and money movement",
+            "emoji": "\ud83d\udeab",
+            "detail": "Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6540"
+          },
+          {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "BUS/MRT \u00b7 BUS \u00b7 MRT \u00b7 SINGPOST \u00b7 SAM KIOSK \u00b7 INSURANCE \u00b7 SPC \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 UTILITIES \u00b7 POLYCLINIC \u00b7 PAY + POINTS \u00b7 TRAVELLERS CHEQUE"
+            "detail": "BUS/MRT \u00b7 BUS \u00b7 MRT \u00b7 SINGPOST \u00b7 SAM KIOSK \u00b7 INSURANCE \u00b7 SPC \u00b7 GRABPAY \u00b7 SHOPEEPAY \u00b7 UTILITIES \u00b7 POLYCLINIC \u00b7 PAY + POINTS \u00b7 TRAVELLERS CHEQUE \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY \u00b7 Alexandra Hospital \u00b7 Changi General Hospital \u00b7 KK Women's & Children's Hospital \u00b7 Khoo Teck Puat Hospital \u00b7 Ng Teng Fong General Hospital \u00b7 National University Hospital \u00b7 Singapore General Hospital \u00b7 Sengkang General Hospital \u00b7 Tan Tock Seng Hospital \u00b7 National Centre of Infectious Diseases \u00b7 National Heart Centre \u00b7 Institute of Mental Health \u00b7 SGH \u00b7 NUH \u00b7 TTSH \u00b7 KTPH \u00b7 CGH \u00b7 SKH \u00b7 NTFGH \u00b7 KKH \u00b7 NCID \u00b7 NHCS \u00b7 Eastern General Hospital \u00b7 KK Women's and Children Hospital \u00b7 KK Women's and Children's Hospital \u00b7 KK Womens and Childrens Hospital \u00b7 National Cancer Centre \u00b7 National Dental Centre \u00b7 National Neuroscience Institute \u00b7 Singapore National Eye Centre \u00b7 SingHealth Community Hospitals \u00b7 SingHealth Polyclinics \u00b7 Jurong Community Hospital \u00b7 Tengah General and Community Hospital \u00b7 National University Cancer Institute \u00b7 National University Heart Centre \u00b7 National University Centre for Oral Health \u00b7 National University Polyclinics \u00b7 Polyclinics \u00b7 NHGP \u00b7 JCH \u00b7 TGCH \u00b7 NCIS \u00b7 NUHCS \u00b7 NUCOHS \u00b7 Woodlands Hospital \u00b7 Woodlands Health \u00b7 Yishun Community Hospital \u00b7 TTSH Integrated Care Hub \u00b7 National Skin Centre \u00b7 National Centre for Infectious Diseases \u00b7 Admiralty Medical Centre \u00b7 Ang Mo Kio Specialist Centre \u00b7 YCH \u00b7 ICH \u00b7 IMH \u00b7 NSC \u00b7 AdMC \u00b7 SIMPLYGO \u00b7 SINGAPORE PETROLEUM \u00b7 MEMBERSHIP REWARDS POINT \u00b7 MEMBERSHIP REWARDS POINTS \u00b7 TRAVELLERS CHEQUES \u00b7 SINGAPORE POST"
           },
           {
             "what": "Kinds of transaction",
@@ -2927,7 +3027,7 @@
           {
             "what": "Merchant groups",
             "emoji": "",
-            "detail": "utilities"
+            "detail": "insurance companies \u00b7 utilities"
           }
         ],
         "excluded_support": {
@@ -3086,12 +3186,12 @@
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "GRABPAY \u00b7 SHOPEEPAY \u00b7 SIMPLYGO \u00b7 BUS/MRT \u00b7 BUS \u00b7 MRT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES"
+            "detail": "GRABPAY \u00b7 SHOPEEPAY \u00b7 SIMPLYGO \u00b7 BUS/MRT \u00b7 BUS \u00b7 MRT \u00b7 TRAVELLERS CHEQUE \u00b7 TRAVELLERS CHEQUES \u00b7 TOPUP \u00b7 TOP UP \u00b7 LOAD \u00b7 RELOAD \u00b7 SHOPEE PAY"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 tax refund"
+            "detail": "wallet topup \u00b7 annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 tax refund"
           }
         ],
         "excluded_support": {
@@ -3806,6 +3906,16 @@
               ]
             },
             {
+              "what": "veterinary pet, insurance",
+              "rate": "3%",
+              "gives": "",
+              "conditions": [
+                "the charge is veterinary pet, insurance",
+                "it was paid online, in app",
+                "you reached the minimum called 'min 0' this period"
+              ]
+            },
+            {
               "what": "hospital",
               "rate": "3%",
               "gives": "",
@@ -4108,6 +4218,25 @@
               "you reached the minimum called 'min 0' this period"
             ],
             "rule": "online_purchases_3pct",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "means Card Transactions which are made via the internet,",
+              "url": "https://pic.bankofchina.com/bocappd/singapore/202606/P020260611353473424295.pdf"
+            }
+          },
+          {
+            "what": "veterinary pet, insurance",
+            "rate": 0.03,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "the charge is veterinary pet, insurance",
+              "it was paid online, in app",
+              "you reached the minimum called 'min 0' this period"
+            ],
+            "rule": "online_purchases_overseas_vet_insurance_3pct",
             "promotion": null,
             "stacks_with": null,
             "support": {
@@ -5387,7 +5516,7 @@
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "annual fee \u00b7 interest \u00b7 late payment charge \u00b7 cash advance \u00b7 quasi cash \u00b7 funds transfer \u00b7 balance transfer \u00b7 fee \u00b7 instalment \u00b7 tax payment \u00b7 wallet topup \u00b7 reversal"
+            "detail": "annual fee \u00b7 interest \u00b7 late payment charge \u00b7 cash advance \u00b7 quasi cash \u00b7 funds transfer \u00b7 balance transfer \u00b7 fee \u00b7 instalment \u00b7 tax payment \u00b7 wallet topup \u00b7 reversal \u00b7 preferred payment plan"
           },
           {
             "what": "Merchant groups",
@@ -5860,8 +5989,7 @@
               "rate": "1%",
               "gives": "",
               "conditions": [
-                "the charge is telecommunications",
-                "the merchant category number is one of [4814]"
+                "the charge is telecommunications"
               ]
             },
             {
@@ -5936,8 +6064,7 @@
             "kind": "layer",
             "detail": "",
             "conditions": [
-              "the charge is telecommunications",
-              "the merchant category number is one of [4814]"
+              "the charge is telecommunications"
             ],
             "rule": "telecommunications_1pct",
             "promotion": null,
@@ -8568,7 +8695,7 @@
           {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
-            "detail": "Commuter Transport, Ferries (4111) \u00b7 Bus Lines (4131) \u00b7 Parking Lots, Garages (7523)"
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131) \u00b7 Parking Lots, Garages (7523)"
           },
           {
             "what": "Shops",
@@ -8706,6 +8833,14 @@
               "rate": "0.3%",
               "gives": "",
               "conditions": []
+            },
+            {
+              "what": "any charge",
+              "rate": "0.3%",
+              "gives": "",
+              "conditions": [
+                "it was paid online"
+              ]
             },
             {
               "what": "any charge",
@@ -8881,6 +9016,23 @@
             }
           },
           {
+            "what": "any charge",
+            "rate": 0.003,
+            "kind": "layer",
+            "detail": "",
+            "conditions": [
+              "it was paid online"
+            ],
+            "rule": "online_grabpay_003",
+            "promotion": null,
+            "stacks_with": null,
+            "support": {
+              "kind": "quoted",
+              "text": "Other Qualifying Retail \nSpend NIL 0.3%",
+              "url": "https://www.citibank.com.sg/credit-cards/cashback/smrt-credit-card/pdf/citi-smrt-rewards-program.pdf"
+            }
+          },
+          {
             "what": "everything else",
             "rate": 0.0,
             "kind": "base",
@@ -8915,7 +9067,7 @@
           {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
-            "detail": "Passenger Railways (4112) \u00b7 Bus Lines (4131) \u00b7 Parking Lots, Garages (7523)"
+            "detail": "Commuter Transport, Ferries (4111) \u00b7 Passenger Railways (4112) \u00b7 Bus Lines (4131) \u00b7 Parking Lots, Garages (7523)"
           },
           {
             "what": "Shops",
@@ -8930,7 +9082,7 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
           },
           {
             "what": "Charges described as",
@@ -10114,56 +10266,36 @@
         ],
         "excluded": [
           {
-            "what": "Bills and utilities",
-            "emoji": "\ud83d\udca1",
-            "detail": "Utilities (4900)"
-          },
-          {
             "what": "Going out",
             "emoji": "\ud83c\udfac",
             "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
           },
           {
-            "what": "Online spending",
-            "emoji": "\ud83d\udecd\ufe0f",
-            "detail": "Direct Marketing - Insurance Services (5960)"
-          },
-          {
-            "what": "Public transport and travel on the ground",
-            "emoji": "\ud83d\ude8c",
-            "detail": "Parking Lots, Garages (7523)"
-          },
-          {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
-            "detail": "Funeral Services, Crematories (7261) \u00b7 Advertising Services (7311) \u00b7 Doctors (8011) \u00b7 Hospitals (8062) \u00b7 Medical Services (8099) \u00b7 Legal Services, Attorneys (8111) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Child Care Services (8351) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Civic, Social, Fraternal Associations (8641) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Automobile Associations (8675) \u00b7 Membership Organizations (8699) \u00b7 Accounting/Bookkeeping Services (8931) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+            "detail": "category number 9754"
           },
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6411 \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6532 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6532 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995)"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "AXS \u00b7 SAM \u00b7 eNETS \u00b7 ENETS \u00b7 CARDUP \u00b7 IPAYMY \u00b7 MILESLIFE \u00b7 SMOOVPAY \u00b7 SmoovPay \u00b7 AMAZE \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 EZ LINK \u00b7 GRABPAY \u00b7 NETS FlashPay \u00b7 NETS FLASHPAY \u00b7 FLASHPAY \u00b7 Razer Pay \u00b7 RAZER PAY \u00b7 RAZERPAY \u00b7 ShopeePay \u00b7 SHOPEEPAY \u00b7 SINGTEL DASH"
+            "detail": "EZ-LINK \u00b7 EZLINK \u00b7 EZ LINK \u00b7 GRABPAY \u00b7 NETS FlashPay \u00b7 NETS FLASHPAY \u00b7 FLASHPAY \u00b7 Razer Pay \u00b7 RAZER PAY \u00b7 RAZERPAY \u00b7 ShopeePay \u00b7 SHOPEEPAY \u00b7 SINGTEL DASH \u00b7 TOPUP \u00b7 TOP UP \u00b7 TOP-UP \u00b7 YOUTRIP"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "instalment \u00b7 cash advance \u00b7 balance transfer \u00b7 bill payment \u00b7 fee \u00b7 annual fee \u00b7 late payment charge \u00b7 wallet topup \u00b7 interest \u00b7 tax payment \u00b7 quasi cash \u00b7 funds transfer"
-          },
-          {
-            "what": "Merchant groups",
-            "emoji": "",
-            "detail": "hospitals \u00b7 professional service providers \u00b7 insurance companies \u00b7 non profit organisations \u00b7 payment service providers"
+            "detail": "instalment \u00b7 cash advance \u00b7 balance transfer \u00b7 fee \u00b7 annual fee \u00b7 late payment charge \u00b7 wallet topup \u00b7 interest \u00b7 quasi cash \u00b7 funds transfer"
           }
         ],
         "excluded_support": {
           "kind": "quoted",
-          "text": "7. Cashback will not be awarded for the following:",
-          "detail": "doc2.txt",
-          "who": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/visa-debit-card/tncs-governing-db-wealth-visa-debit-card-cashback-programme-jul-25.pdf"
+          "text": "7. DBS reserves the right to claw -back the Cashback amount without prior notice if it reas onably \ndetermines that the customer is not eligible for the Cashback, including where the Cashback was \nawarded due to an error, cancelled or the transaction is not a retail spend.",
+          "detail": "doc1.txt",
+          "who": "https://www.dbs.com.sg/iwov-resources/media/pdf/cards/dbs-wealth-visa-debit-card-cashback-programme-tnc.pdf"
         },
         "highest_rate": 0.04,
         "unit": "cashback_fraction"
@@ -10357,6 +10489,11 @@
             "detail": "Utilities (4900)"
           },
           {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
+          },
+          {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
             "detail": "Parking Lots, Garages (7523)"
@@ -10364,12 +10501,12 @@
           {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
-            "detail": "Funeral Services, Crematories (7261) \u00b7 Advertising Services (7311) \u00b7 Hospitals (8062) \u00b7 Legal Services, Attorneys (8111) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Accounting/Bookkeeping Services (8931) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+            "detail": "Funeral Services, Crematories (7261) \u00b7 Tax Preparation Services (7276) \u00b7 Advertising Services (7311) \u00b7 Consulting, Public Relations (7392) \u00b7 Hospitals (8062) \u00b7 Legal Services, Attorneys (8111) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Child Care Services (8351) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Automobile Associations (8675) \u00b7 Membership Organizations (8699) \u00b7 Accounting/Bookkeeping Services (8931) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405) \u00b7 category number 9754"
           },
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Financial Institutions (6012) \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6411 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6411 \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6532 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
           },
           {
             "what": "Charges described as",
@@ -10794,7 +10931,7 @@
           {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
-            "detail": "Funeral Services, Crematories (7261) \u00b7 Advertising Services (7311) \u00b7 Doctors (8011) \u00b7 Hospitals (8062) \u00b7 Medical Services (8099) \u00b7 Legal Services, Attorneys (8111) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Child Care Services (8351) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Civic, Social, Fraternal Associations (8641) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Automobile Associations (8675) \u00b7 Membership Organizations (8699) \u00b7 Accounting/Bookkeeping Services (8931) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+            "detail": "Funeral Services, Crematories (7261) \u00b7 Tax Preparation Services (7276) \u00b7 Advertising Services (7311) \u00b7 Consulting, Public Relations (7392) \u00b7 Doctors (8011) \u00b7 Hospitals (8062) \u00b7 Medical Services (8099) \u00b7 Legal Services, Attorneys (8111) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Child Care Services (8351) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Civic, Social, Fraternal Associations (8641) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Automobile Associations (8675) \u00b7 Membership Organizations (8699) \u00b7 Accounting/Bookkeeping Services (8931) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405) \u00b7 category number 9754"
           },
           {
             "what": "Cash, wallets and money movement",
@@ -10809,7 +10946,7 @@
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "interest \u00b7 fee \u00b7 annual fee \u00b7 late payment charge \u00b7 cash advance \u00b7 balance transfer \u00b7 wallet topup \u00b7 quasi cash"
+            "detail": "interest \u00b7 fee \u00b7 annual fee \u00b7 late payment charge \u00b7 cash advance \u00b7 balance transfer \u00b7 wallet topup \u00b7 quasi cash \u00b7 tax payment"
           },
           {
             "what": "Merchant groups",
@@ -11265,7 +11402,7 @@
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "cash advance \u00b7 interest \u00b7 fee \u00b7 balance transfer \u00b7 funds transfer \u00b7 annual fee \u00b7 late payment charge \u00b7 quasi cash \u00b7 tax payment \u00b7 bill payment \u00b7 wallet topup \u00b7 instalment \u00b7 preferred payment plan"
+            "detail": "cash advance \u00b7 interest \u00b7 fee \u00b7 balance transfer \u00b7 funds transfer \u00b7 annual fee \u00b7 late payment charge \u00b7 quasi cash \u00b7 wallet topup \u00b7 instalment \u00b7 preferred payment plan"
           }
         ],
         "excluded_support": {
@@ -11427,6 +11564,11 @@
         ],
         "excluded": [
           {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
+          },
+          {
             "what": "Public transport and travel on the ground",
             "emoji": "\ud83d\ude8c",
             "detail": "Tolls/Bridge Fees (4784) \u00b7 Parking Lots, Garages (7523)"
@@ -11434,17 +11576,17 @@
           {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
-            "detail": "Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Religious Organizations (8661) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+            "detail": "Funeral Services, Crematories (7261) \u00b7 Tax Preparation Services (7276) \u00b7 Advertising Services (7311) \u00b7 Consulting, Public Relations (7392) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Child Care Services (8351) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Religious Organizations (8661) \u00b7 Automobile Associations (8675) \u00b7 Membership Organizations (8699) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405) \u00b7 category number 9754"
           },
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 category number 6411 \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6532 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "IPAYMY \u00b7 MILESLIFE \u00b7 SMOOVPAY \u00b7 AXS \u00b7 SAM \u00b7 ENETS \u00b7 AMAZE \u00b7 NETS \u00b7 EZ-link \u00b7 GrabPay \u00b7 NETS FlashPay \u00b7 Razer Pay \u00b7 ShopeePay \u00b7 Singtel Dash"
+            "detail": "IPAYMY \u00b7 MILESLIFE \u00b7 SMOOVPAY \u00b7 AXS \u00b7 SAM \u00b7 ENETS \u00b7 AMAZE \u00b7 NETS \u00b7 EZ-link \u00b7 GrabPay \u00b7 NETS FlashPay \u00b7 Razer Pay \u00b7 ShopeePay \u00b7 Singtel Dash \u00b7 FLASHPAY"
           },
           {
             "what": "Kinds of transaction",
@@ -14233,6 +14375,11 @@
             "what": "Charges described as",
             "emoji": "",
             "detail": "AMAZE \u00b7 FAVEPAY \u00b7 SINGTEL DASH \u00b7 SHOPEE PAY \u00b7 SHOPBACK \u00b7 ATOME \u00b7 YOUTRIP \u00b7 RAZORPAY \u00b7 KRIS"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "instalment"
           }
         ],
         "excluded_support": {
@@ -14364,6 +14511,11 @@
             "what": "Charges described as",
             "emoji": "",
             "detail": "AMAZE \u00b7 FAVEPAY \u00b7 SINGTEL DASH \u00b7 SHOPEE PAY \u00b7 SHOPBACK \u00b7 ATOME \u00b7 YOUTRIP \u00b7 RAZORPAY \u00b7 KRIS"
+          },
+          {
+            "what": "Kinds of transaction",
+            "emoji": "",
+            "detail": "instalment"
           }
         ],
         "excluded_support": {
@@ -17073,7 +17225,8 @@
               "rate": "1.75%",
               "gives": "",
               "conditions": [
-                "the charge is singtel"
+                "the charge is singtel",
+                "the merchant category number is one of [4814]"
               ]
             },
             {
@@ -17258,7 +17411,8 @@
             "kind": "layer",
             "detail": "",
             "conditions": [
-              "the charge is singtel"
+              "the charge is singtel",
+              "the merchant category number is one of [4814]"
             ],
             "rule": "singtel_bills_1_75pct",
             "promotion": null,
@@ -17308,6 +17462,11 @@
             "what": "Bills and utilities",
             "emoji": "\ud83d\udca1",
             "detail": "Utilities (4900)"
+          },
+          {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
           },
           {
             "what": "Online spending",
@@ -17976,7 +18135,7 @@
           "n": 1,
           "kind": "gate",
           "do": "Check the minimum: min 0",
-          "formula": "S$600.00 of spending in each statement month",
+          "formula": "S$600.00 of spending in each calendar month",
           "note": "if this is not reached, the rates below do not apply",
           "lines": [],
           "support": {
@@ -18647,7 +18806,7 @@
           {
             "what": "Going out",
             "emoji": "\ud83c\udfac",
-            "detail": "Government-Licensed On-Line Casinos (On-Line Gambling) (7801)"
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
           },
           {
             "what": "Online spending",
@@ -18667,17 +18826,22 @@
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6532 \u00b7 category number 6533 \u00b7 category number 6534 \u00b7 category number 6536 \u00b7 category number 6537 \u00b7 category number 6538 \u00b7 category number 6540 \u00b7 category number 6555 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6532 \u00b7 category number 6533 \u00b7 category number 6534 \u00b7 category number 6536 \u00b7 category number 6537 \u00b7 category number 6538 \u00b7 category number 6540 \u00b7 category number 6555 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "GOOGLE ADS \u00b7 FACEBOOK ADS \u00b7 AMAZON WEB SERVICES \u00b7 MEDIA TRAFFIC AGENCY INC \u00b7 AXS"
+            "detail": "GOOGLE ADS \u00b7 FACEBOOK ADS \u00b7 AMAZON WEB SERVICES \u00b7 MEDIA TRAFFIC AGENCY INC \u00b7 AXS \u00b7 CARDUP \u00b7 IPAYMY \u00b7 SMOOVPAY \u00b7 SKRILL.COM \u00b7 FOREX.COM \u00b7 EZ-LINK \u00b7 TRANSITLINK \u00b7 NETS FLASHPAY \u00b7 YOUTRIP \u00b7 TOP UP"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
             "detail": "annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 tax payment \u00b7 wallet topup"
+          },
+          {
+            "what": "Merchant groups",
+            "emoji": "",
+            "detail": "professional service providers \u00b7 non profit organisations \u00b7 payment service providers"
           }
         ],
         "excluded_support": {
@@ -21865,7 +22029,7 @@
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "annual fee \u00b7 balance transfer \u00b7 bill payment \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 tax payment \u00b7 wallet topup"
+            "detail": "annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 tax payment \u00b7 wallet topup"
           },
           {
             "what": "Merchant groups",
@@ -25648,7 +25812,7 @@
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "annual fee \u00b7 balance transfer \u00b7 bill payment \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 tax payment \u00b7 wallet topup \u00b7 quasi cash"
+            "detail": "annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 tax payment \u00b7 wallet topup \u00b7 quasi cash"
           }
         ],
         "excluded_support": {
@@ -25969,7 +26133,8 @@
               "gives": "",
               "conditions": [
                 "the charge is advertising platform",
-                "it is a purchase"
+                "the merchant category number is one of [7311]",
+                "it is a purchase, refund, reversal"
               ]
             },
             {
@@ -25978,6 +26143,7 @@
               "gives": "",
               "conditions": [
                 "the charge is advertising platform",
+                "the merchant category number is one of [7311]",
                 "it is a instalment"
               ]
             },
@@ -26146,15 +26312,16 @@
             "detail": "",
             "conditions": [
               "the charge is advertising platform",
-              "it is a purchase"
+              "the merchant category number is one of [7311]",
+              "it is a purchase, refund, reversal"
             ],
             "rule": "advertising_full_payment_1pct",
             "promotion": null,
             "stacks_with": null,
             "support": {
               "kind": "quoted",
-              "text": "C. 1% cashback on \u201cAdvertising Platform\u201d Card Transactions with Full Payment Made",
-              "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-365-cc-cashback-programme.pdf"
+              "text": "C. 1% cashback on \u201cAdvertising Platform\u201d with full payment made",
+              "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-365-cc-cashback-programme-wef1nov26.pdf"
             }
           },
           {
@@ -26164,6 +26331,7 @@
             "detail": "",
             "conditions": [
               "the charge is advertising platform",
+              "the merchant category number is one of [7311]",
               "it is a instalment"
             ],
             "rule": "advertising_instalment_05pct",
@@ -26171,8 +26339,8 @@
             "stacks_with": null,
             "support": {
               "kind": "quoted",
-              "text": "D. 0.5% cashback on \u201cAdvertising Platform\u201d Card Transactions with Payments Made in Instalments",
-              "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-365-cc-cashback-programme.pdf"
+              "text": "D. 0.5% cashback on \u201cAdvertising Platform\u201d with payments made in instalments",
+              "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/personal/pdf/cards/tncs-governing-365-cc-cashback-programme-wef1nov26.pdf"
             }
           },
           {
@@ -26220,7 +26388,7 @@
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "PAYLITE \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 TRANSIT LINK \u00b7 AXS \u00b7 SAM \u00b7 PAY+EARN \u00b7 MOUNT ELIZABETH SING \u00b7 MOUNT ALVERNIA HOSPITAL \u00b7 FARRER PARK HOSPITAL \u00b7 GLENEAGLES HOSPITAL \u00b7 THOMSON MEDICAL PTE LTD \u00b7 PARKWAY EAST HOSPITAL \u00b7 RAFFLES HOSPITAL"
+            "detail": "PAYLITE \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 TRANSIT LINK \u00b7 AXS \u00b7 SAM \u00b7 PAY+EARN \u00b7 MOUNT ELIZABETH SING \u00b7 MOUNT ALVERNIA HOSPITAL \u00b7 FARRER PARK HOSPITAL \u00b7 GLENEAGLES HOSPITAL \u00b7 THOMSON MEDICAL PTE LTD \u00b7 PARKWAY EAST HOSPITAL \u00b7 RAFFLES HOSPITAL \u00b7 SIMPLYGO TOPUP \u00b7 SIMPLYGO TOP UP"
           },
           {
             "what": "Kinds of transaction",
@@ -28736,6 +28904,11 @@
             "detail": "Utilities (4900)"
           },
           {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
+          },
+          {
             "what": "Online spending",
             "emoji": "\ud83d\udecd\ufe0f",
             "detail": "Direct Marketing - Insurance Services (5960)"
@@ -28748,27 +28921,27 @@
           {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
-            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Miscellaneous General Services (7299) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Miscellaneous General Services (7299) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405) \u00b7 category number 9754"
           },
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 FLASHPAY \u00b7 ATU TRANSIT \u00b7 TRANSIT LINK \u00b7 TRANSITLINK \u00b7 SIMPLYGO \u00b7 EZLINKS.COM \u00b7 BIZCONSULTA \u00b7 CAPITALROYA \u00b7 AXS \u00b7 SAM \u00b7 ATM"
+            "detail": "EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 FLASHPAY \u00b7 ATU TRANSIT \u00b7 TRANSIT LINK \u00b7 TRANSITLINK \u00b7 SIMPLYGO \u00b7 EZLINKS.COM \u00b7 BIZCONSULTA \u00b7 CAPITALROYA \u00b7 AXS \u00b7 SAM \u00b7 ATM \u00b7 TOP UP"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "cash advance \u00b7 balance transfer \u00b7 funds transfer \u00b7 instalment \u00b7 refund \u00b7 reversal \u00b7 fee \u00b7 interest \u00b7 annual fee \u00b7 late payment charge \u00b7 tax refund"
+            "detail": "cash advance \u00b7 balance transfer \u00b7 funds transfer \u00b7 instalment \u00b7 refund \u00b7 reversal \u00b7 fee \u00b7 interest \u00b7 annual fee \u00b7 late payment charge \u00b7 tax refund \u00b7 wallet topup"
           },
           {
             "what": "Merchant groups",
             "emoji": "",
-            "detail": "insurance companies \u00b7 gambling"
+            "detail": "insurance companies \u00b7 gambling \u00b7 payment service providers"
           }
         ],
         "excluded_support": {
@@ -29245,6 +29418,11 @@
             "detail": "Utilities (4900)"
           },
           {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
+          },
+          {
             "what": "Online spending",
             "emoji": "\ud83d\udecd\ufe0f",
             "detail": "Direct Marketing - Insurance Services (5960)"
@@ -29257,17 +29435,17 @@
           {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
-            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Miscellaneous General Services (7299) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Miscellaneous General Services (7299) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405) \u00b7 category number 9754"
           },
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 FLASHPAY \u00b7 ATU TRANSIT \u00b7 TRANSIT LINK \u00b7 TRANSITLINK \u00b7 SIMPLYGO \u00b7 EZLINKS.COM \u00b7 BIZCONSULTA \u00b7 CAPITALROYA \u00b7 AXS \u00b7 SAM \u00b7 ATM"
+            "detail": "EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 FLASHPAY \u00b7 ATU TRANSIT \u00b7 TRANSIT LINK \u00b7 TRANSITLINK \u00b7 SIMPLYGO \u00b7 EZLINKS.COM \u00b7 BIZCONSULTA \u00b7 CAPITALROYA \u00b7 AXS \u00b7 SAM \u00b7 ATM \u00b7 TOP UP"
           },
           {
             "what": "Kinds of transaction",
@@ -29277,7 +29455,7 @@
           {
             "what": "Merchant groups",
             "emoji": "",
-            "detail": "insurance companies \u00b7 gambling"
+            "detail": "insurance companies \u00b7 gambling \u00b7 payment service providers"
           }
         ],
         "excluded_support": {
@@ -30679,7 +30857,7 @@
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "annual fee \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 wallet topup \u00b7 balance transfer \u00b7 bill payment \u00b7 tax payment"
+            "detail": "annual fee \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 wallet topup \u00b7 balance transfer \u00b7 tax payment"
           },
           {
             "what": "Merchant groups",
@@ -31018,6 +31196,11 @@
             "detail": "Utilities (4900)"
           },
           {
+            "what": "Going out",
+            "emoji": "\ud83c\udfac",
+            "detail": "Government-Owned Lotteries (7800) \u00b7 Government-Licensed On-Line Casinos (On-Line Gambling) (7801) \u00b7 Government-Licensed Horse/Dog Racing (7802) \u00b7 category number 9406"
+          },
+          {
             "what": "Online spending",
             "emoji": "\ud83d\udecd\ufe0f",
             "detail": "Direct Marketing - Insurance Services (5960)"
@@ -31030,27 +31213,27 @@
           {
             "what": "Other",
             "emoji": "\ud83e\uddfe",
-            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Miscellaneous General Services (7299) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405)"
+            "detail": "Medical, Dental, Ophthalmic, and Hospital Equipment and Supplies (5047) \u00b7 Nondurable Goods (Not Elsewhere Classified) (5199) \u00b7 Miscellaneous General Services (7299) \u00b7 Cleaning and Maintenance (7349) \u00b7 Truck Stop (7511) \u00b7 Hospitals (8062) \u00b7 Elementary, Secondary Schools (8211) \u00b7 Colleges, Universities (8220) \u00b7 Correspondence Schools (8241) \u00b7 Business/Secretarial Schools (8244) \u00b7 Vocational/Trade Schools (8249) \u00b7 Educational Services (8299) \u00b7 Charitable and Social Service Organizations - Fundraising (8398) \u00b7 Political Organizations (8651) \u00b7 Religious Organizations (8661) \u00b7 Professional Services (8999) \u00b7 Court Costs, Including Alimony and Child Support - Courts of Law (9211) \u00b7 Fines - Government Administrative Entities (9222) \u00b7 Bail and Bond Payments (payment to the surety for the bond, not the actual bond paid to the government agency) (9223) \u00b7 Tax Payments - Government Agencies (9311) \u00b7 Postal Services - Government Only (9402) \u00b7 U.S. Federal Government Agencies or Departments (9405) \u00b7 category number 9754"
           },
           {
             "what": "Cash, wallets and money movement",
             "emoji": "\ud83d\udeab",
-            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
+            "detail": "Wires, Money Orders (4829) \u00b7 Manual Cash Disburse (6010) \u00b7 Automated Cash Disburse (6011) \u00b7 Financial Institutions (6012) \u00b7 category number 6050 \u00b7 Non-FI, Money Orders (6051) \u00b7 Security Brokers/Dealers (6211) \u00b7 Insurance Underwriting, Premiums (6300) \u00b7 Insurance Premiums, (no longer valid for first presentment work) (6381) \u00b7 Insurance - Default (6399) \u00b7 Real Estate Agents and Managers - Rentals (6513) \u00b7 category number 6529 \u00b7 category number 6530 \u00b7 category number 6534 \u00b7 category number 6540 \u00b7 Betting/Casino Gambling (7995) \u00b7 Government Services (Not Elsewhere Classified) (9399)"
           },
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 FLASHPAY \u00b7 ATU TRANSIT \u00b7 TRANSIT LINK \u00b7 TRANSITLINK \u00b7 SIMPLYGO \u00b7 EZLINKS.COM \u00b7 BIZCONSULTA \u00b7 CAPITALROYA \u00b7 AXS \u00b7 SAM \u00b7 ATM"
+            "detail": "EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 FLASHPAY \u00b7 ATU TRANSIT \u00b7 TRANSIT LINK \u00b7 TRANSITLINK \u00b7 SIMPLYGO \u00b7 EZLINKS.COM \u00b7 BIZCONSULTA \u00b7 CAPITALROYA \u00b7 AXS \u00b7 SAM \u00b7 ATM \u00b7 TOP UP"
           },
           {
             "what": "Kinds of transaction",
             "emoji": "",
-            "detail": "annual fee \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 tax refund \u00b7 wallet topup"
+            "detail": "annual fee \u00b7 balance transfer \u00b7 cash advance \u00b7 fee \u00b7 funds transfer \u00b7 instalment \u00b7 interest \u00b7 late payment charge \u00b7 quasi cash \u00b7 refund \u00b7 reversal \u00b7 tax refund \u00b7 wallet topup"
           },
           {
             "what": "Merchant groups",
             "emoji": "",
-            "detail": "insurance companies \u00b7 gambling"
+            "detail": "insurance companies \u00b7 gambling \u00b7 payment service providers"
           }
         ],
         "excluded_support": {
@@ -31151,7 +31334,7 @@
               "gives": "",
               "conditions": [
                 "the charge is fpg spend",
-                "you reached 'min monthly spend 550' in 3 periods running"
+                "this period closes a 3-period cycle counted from the day you opened the card"
               ]
             },
             {
@@ -31160,7 +31343,7 @@
               "gives": "",
               "conditions": [
                 "the charge is fpg spend",
-                "you reached 'min monthly spend 800' in 3 periods running"
+                "this period closes a 3-period cycle counted from the day you opened the card"
               ]
             },
             {
@@ -31281,7 +31464,7 @@
             "detail": "",
             "conditions": [
               "the charge is fpg spend",
-              "you reached 'min monthly spend 550' in 3 periods running"
+              "this period closes a 3-period cycle counted from the day you opened the card"
             ],
             "rule": "quarterly_bonus_5_5pct",
             "promotion": "promotion to 31 Jan 2027",
@@ -31299,7 +31482,7 @@
             "detail": "",
             "conditions": [
               "the charge is fpg spend",
-              "you reached 'min monthly spend 800' in 3 periods running"
+              "this period closes a 3-period cycle counted from the day you opened the card"
             ],
             "rule": "quarterly_bonus_5pct_800",
             "promotion": "promotion to 31 Jan 2027",
@@ -31520,7 +31703,7 @@
               "gives": "",
               "conditions": [
                 "the charge is fpg spend",
-                "you reached 'min monthly spend 500' in 3 periods running"
+                "this period closes a 3-period cycle counted from the day you opened the card"
               ]
             },
             {
@@ -31538,7 +31721,7 @@
               "gives": "",
               "conditions": [
                 "the charge is fpg spend",
-                "you reached 'min monthly spend 300' in 3 periods running"
+                "this period closes a 3-period cycle counted from the day you opened the card"
               ]
             },
             {
@@ -31659,7 +31842,7 @@
             "detail": "",
             "conditions": [
               "the charge is fpg spend",
-              "you reached 'min monthly spend 500' in 3 periods running"
+              "this period closes a 3-period cycle counted from the day you opened the card"
             ],
             "rule": "quarterly_bonus_1_5pct_500",
             "promotion": "promotion to 31 Jan 2027",
@@ -31695,7 +31878,7 @@
             "detail": "",
             "conditions": [
               "the charge is fpg spend",
-              "you reached 'min monthly spend 300' in 3 periods running"
+              "this period closes a 3-period cycle counted from the day you opened the card"
             ],
             "rule": "quarterly_bonus_1pct",
             "promotion": "promotion to 31 Jan 2027",
@@ -33497,7 +33680,7 @@
           {
             "what": "Charges described as",
             "emoji": "",
-            "detail": "AXS \u00b7 AMAZE TRANSIT \u00b7 CITYINDEX \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 EZLINKS \u00b7 WWW.MYEZLINK.COM.SG \u00b7 FLASHPAY \u00b7 NETSFLASHPAY \u00b7 MB MONEYBOOKERS.COM \u00b7 OANDA ASIA PAC \u00b7 OANDAASIAPA \u00b7 PAYPAL PLUS500 \u00b7 PAYPAL PLUS500.COM \u00b7 PAYPAL BIZCONSULTA \u00b7 PAYPAL OANDAASIAPA \u00b7 PAYPAL CAPITALROYA \u00b7 PLUS500 \u00b7 PLUS500UK LIMITED \u00b7 Saxo Cap Mkts Pts Ltd \u00b7 SKR PLUS500CY LTD \u00b7 SKR SKRILL.COM \u00b7 TRANSIT \u00b7 WWW.IGMARKETS.COM.SG \u00b7 IPAYMY \u00b7 RWS-LEVY \u00b7 SMOOVE PAY \u00b7 SINGPOST-SAM \u00b7 CardUp \u00b7 RazerPay \u00b7 NORWDS \u00b7 AMAZE \u00b7 TRANSITLINK"
+            "detail": "AXS \u00b7 AMAZE TRANSIT \u00b7 CITYINDEX \u00b7 EZ LINK \u00b7 EZ-LINK \u00b7 EZLINK \u00b7 EZLINKS \u00b7 WWW.MYEZLINK.COM.SG \u00b7 FLASHPAY \u00b7 NETSFLASHPAY \u00b7 MB MONEYBOOKERS.COM \u00b7 OANDA ASIA PAC \u00b7 OANDAASIAPA \u00b7 PAYPAL PLUS500 \u00b7 PAYPAL PLUS500.COM \u00b7 PAYPAL BIZCONSULTA \u00b7 PAYPAL OANDAASIAPA \u00b7 PAYPAL CAPITALROYA \u00b7 PLUS500 \u00b7 PLUS500UK LIMITED \u00b7 Saxo Cap Mkts Pts Ltd \u00b7 SKR PLUS500CY LTD \u00b7 SKR SKRILL.COM \u00b7 TRANSIT \u00b7 WWW.IGMARKETS.COM.SG \u00b7 IPAYMY \u00b7 RWS-LEVY \u00b7 SMOOVE PAY \u00b7 SINGPOST-SAM \u00b7 CardUp \u00b7 RazerPay \u00b7 NORWDS \u00b7 AMAZE \u00b7 TRANSITLINK \u00b7 MB * MONEYBOOKERS.COM \u00b7 PAYPAL * BIZCONSULTA \u00b7 PAYPAL * CAPITALROYA \u00b7 SKR*PLUS500CY LTD \u00b7 SKR*SKRILL.COM"
           },
           {
             "what": "Kinds of transaction",
